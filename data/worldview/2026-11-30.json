@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-30",
+  "previous": "2026-11-26",
+  "headline": "Tech extended its rebound (Nasdaq +2.3%, Semis ETF +4.2%, VIX 23.5) as Huang's reinstatement and fresh AI memory-demand forecasts outweighed deepening neocloud credit stress, with Huang's Congress testimony and a likely Fed hike still ahead.",
+  "regime": "A relief rally inside a correction: the S&P 500 rose 1.6% and the Semis ETF 4.2% on the day, but semis remain -22.5% on the month and the 10-year rose to 4.94% (2205cb7fed18, 4932a5c208f1). VIX fell below 25 to 23.54 and JPMorgan says hedge-fund net exposure has collapsed 30% from its high (64dba50cff17), so positioning is cleaner. The bounce was led by the beaten-down segments (memory +9.7%, networking +8.5%) while the defensive bottleneck trades (cooling +1.8%, grid +2.7%) lagged on the day but still hold far smaller monthly losses. Neoclouds face Nasdaq-100 removal and CoreWeave bonds near 18% (8134c8ca3f6f, 50dc626dd0d5), so the credit fault line has not healed.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 75,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Cooling -9.3% and grid -12.7% on the month versus compute -27.9% and memory -34.7%; cooling the only segment up on five days besides hyperscalers and software",
+        "Texas lifted its data-centre permit freeze (afbb2cd69f6b); Vertiv expanding 800 VDC power for AI racks (67db8cd03fe5); SpaceX planning 13 GW+ of capacity (ace2e0a86c90)",
+        "Against: Eisman expects AI data-centre construction to slow 10-30% (3d2a356e0a8e); VRT -27% in a month and 53% below its May high (4ff3e5285918)"
+      ],
+      "change": "unchanged",
+      "change_note": "Monday sketch from the digest alone reproduced this thesis: relative strength persists, but a forecast construction slowdown offsets the Texas permit reopening."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 64,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Nomura lifted its 2027 Nvidia rack forecast to 75,000 from 66,000 on SpaceX (ace2e0a86c90); Google seeking more SpaceX compute on a $920m monthly deal (46459a9408de)",
+        "Celestica guided to roughly 90% top- and bottom-line growth next year (813828fc3d40); Amazon building a multibillion-dollar AI chip business (f3aff5f61ad8)",
+        "Against: new US export restrictions in four countries disrupt server shipments (5ebc173b4c36); Eisman sees a 10-30% construction slowdown (3d2a356e0a8e)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a higher rack forecast and a growing Google-SpaceX compute deal are new, concrete demand, though export curbs still cap the addressable market."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 93,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "CoreWeave bonds yielded nearly 18% on Nov 25 (50dc626dd0d5); Eisman: 'I would not trust one word this management says' (85e361f24ac1)",
+        "CoreWeave and Nebius face removal from the Nasdaq-100 (8134c8ca3f6f, b262c7a469aa); Nebius -47% in a month and fair value cut on delays and funding risk (69b2f3615098, 52af971330ba)",
+        "Neocloud segment -7.1% on five days, worst of all segments; CORZ -15.0%",
+        "Against: Goldman keeps a $101 Buy target on CRWV (144768662f79); Nebius funds builds with customer prepayments (50dc626dd0d5)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: index removal adds forced selling to the credit stress, and the segment lagged even on a strong up day."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 38,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "KB expects AI to take 32% of the big three's DRAM wafers in 2027, up from 22% (57b740953247); Goldman sees memory at ~40% of hyperscaler capex in 2028 (07ab6f60b925)",
+        "Samsung turned down Musk's offer to finance new fabs, a sign of supply discipline (fff201c2dd32); SNDK rebounded 16% but is still 71% below its June high (c73e115dd471)",
+        "Memory +9.7% on the day, the best segment",
+        "Against: SK Hynix plans an Ohio DRAM plant (35a4eb2ef15d), new supply; segment still -34.7% on the month; Goldman's capex share falls from 44% in 2027"
+      ],
+      "change": "stronger",
+      "change_note": "+5: two independent demand forecasts plus Samsung's capex restraint support the cycle lasting into 2027; one strong day is not yet a trend."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Eisman says only a slowdown would return hyperscalers 'to positive cash flow by the end of 2027' (3d2a356e0a8e)",
+        "Jurvetson leaves OpenAI off the survivor list, a direct risk to Oracle's backlog (ddf24281c6a1); Amazon spending $7.5bn on chips (f3aff5f61ad8)",
+        "Against: hyperscalers +0.2% on five days, META +5.5%"
+      ],
+      "change": "unchanged",
+      "change_note": "No new credit data today (no Oracle yield or CDS update); Eisman's framing confirms but does not add evidence."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 74,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year up to 4.94% and Treasuries under pressure (4b4aa83c339e); BoJ signalling a December hike (ee7e147c477f)",
+        "Against: hedge-fund net equity exposure down over 30% from its 12-month high (64dba50cff17); VIX 23.54, below 25; Morgan Stanley's Wilson says buy before Fed risks clear (0b36d0dcce77)"
+      ],
+      "change": "weaker",
+      "change_note": "-6: the 'crowded' half is fading as hedge funds have de-grossed and VIX broke below 25; the 'high rates' half got worse."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "The Huang probe puts Nvidia, and China export rules, at risk",
+      "stance": "bearish",
+      "confidence": 72,
+      "segments": ["compute"],
+      "evidence": [
+        "Huang testifies to Congress this week with DOJ and board probes ongoing (f98f8db4c37b, 8092fa03124c); Congress wants answers on chip leaks (166427949fce)",
+        "New US export restrictions in four countries (5ebc173b4c36)",
+        "Against: Huang reinstated as CEO and the stock jumped 32% (f7cd66ad94ee, 300e3541fde5); NVDA the best compute name on five days (+3.1%)"
+      ],
+      "change": "weaker",
+      "change_note": "-4: reinstatement removes the key-person uncertainty, but the hearings and export curbs keep the regulatory half live."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 65,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Samsung declined Musk's offer to finance fabs in exchange for a purchase commitment (fff201c2dd32), showing buyers are trying to pre-fund supply",
+        "Against: Nebius funds its GPU build with customer prepayments, not vendor credit (50dc626dd0d5)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: this thesis survives mainly because it was carried forward; today's digest offered no new vendor-financing case and one counter-example."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "+4.5% on the day but -27.9% on the month; Huang hearings and export curbs this week, AMD -13.2% on five days." },
+    "foundry_equipment": { "stance": "neutral", "note": "+3.7% on the day; JPMorgan sees ASML 2028 sales 10% lower under the Match Act (0dc775d8a403)." },
+    "memory_storage": { "stance": "neutral", "note": "Best day (+9.7%) on KB and Goldman demand forecasts; cheapest earnings in the universe but still -34.7% on the month." },
+    "networking_optical": { "stance": "neutral", "note": "+8.5% on the day; MRVL reports Dec 1 after its worst November since 2000 (6efd12358a23)." },
+    "servers": { "stance": "underweight", "note": "-4.9% on five days, CLS -15.4%; new tariffs and export curbs hit Arista, HPE and SMCI (4412a4d2f95a)." },
+    "power_nuclear": { "stance": "overweight", "note": "-16.0% on the month; CCJ +4.2% on five days; CEG diversifying beyond nuclear (77bc77cca696); avoid cash-burning SMR and OKLO." },
+    "grid_electrical": { "stance": "overweight", "note": "-12.7% on the month, HUBB +3.6% on five days; Texas data-centre permits reopened." },
+    "cooling_thermal": { "stance": "overweight", "note": "Only segment positive on five days apart from hyperscalers and software; MOD +4.7%." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Worst five-day segment (-7.1%); CRWV bonds near 18%, Nasdaq-100 removal." },
+    "hyperscalers": { "stance": "neutral", "note": "+0.2% on five days, META +5.5%; Eisman says cash flow stays negative without a slowdown." },
+    "ai_software": { "stance": "underweight", "note": "-25.7% on the month; PLTR +12.0% on five days, CRWD -10.8% after the $44bn Zscaler deal." }
+  },
+  "risks": [
+    "Huang's Congress testimony or the DOJ probe produces new export curbs or penalties.",
+    "A December Fed hike lifts the 10-year above 5%, ending the relief rally.",
+    "Nasdaq-100 removal triggers forced selling and a funding crunch at CoreWeave or Nebius.",
+    "A 10-30% data-centre construction slowdown (Eisman) hits every supplier segment at once.",
+    "Oil supply shocks from OPEC+ warnings feed inflation and rate expectations."
+  ],
+  "watch": [
+    "Huang's Congress testimony this week and any change to the four-country export restrictions.",
+    "Marvell earnings on Dec 1 as a read on custom silicon and optical demand.",
+    "Whether memory's +9.7% bounce holds after the Dec 1 Nasdaq-100 changes.",
+    "This week's labour data and the 10-year around 4.95%.",
+    "Cooling and grid relative strength now that semis are bouncing."
+  ]
+}

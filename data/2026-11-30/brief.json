@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "session": "US open Mon 30 Nov, 22:30 SGT",
+  "written_at": "2026-11-30T20:10:00+08:00",
+  "lean": "small",
+  "bottom_line": "The Overweight ratings broadly still hold tonight: futures are up (Nasdaq-100 about +1%) after the best week since April 2025, and none of the eight names reports before the open. The main thing to respect is Huang's Congress hearings this week and Friday's jobs report, either of which could reverse a relief rally that the worldview still treats as a bounce within a correction.",
+  "what_changed": [
+    "US futures up premarket: S&P 500 about +0.5-0.8%, Nasdaq-100 about +1-1.2%, Dow +0.2%, after a 5.7% S&P week (Yahoo, TLDR, FXBrokerTrust).",
+    "Huang faces congressional hearings this week and the November jobs report lands Friday; this touches the worldview's export-curb and Fed-hike risks.",
+    "Month-end rebalancing flows may add noise to the open; the S&P is still capped near short-term resistance (FXBrokerTrust).",
+    "Today's TradingAgents run rated SNDK Underweight, a caution on memory that sits against MU's standing Overweight.",
+    "No AI-supplier earnings found after the last close; Marvell reports Dec 1."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 75.05, "last_price": 75.9, "since_rated": 0.011, "catalyst": "", "take": "Near its rated price in an overweight segment; a small starter is consistent with the rating." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-11-16", "rated_price": 197.29, "last_price": 174.73, "since_rated": -0.114, "catalyst": "", "take": "Segment is only neutral and the stock is 11% below its rating; tariff exposure flagged, so wait for Marvell's Dec 1 read." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-18", "rated_price": 337.11, "last_price": 325.92, "since_rated": -0.033, "catalyst": "", "take": "Below its rated price in an overweight segment; the rating stands." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 133.65, "last_price": 140.86, "since_rated": 0.054, "catalyst": "", "take": "Up 5% since rated and the segment is neutral (Match Act risk to tool exports); don't chase a gap-up open." },
+    { "ticker": "MU", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 705.27, "last_price": 646.95, "since_rated": -0.083, "catalyst": "Earnings 17 Dec", "take": "Segment neutral and today's agents rated SNDK Underweight; I'd trust the more cautious segment view and keep any position small." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-17", "rated_price": 585.9, "last_price": 580.6, "since_rated": -0.009, "catalyst": "", "take": "Flat since rated, beating QQQ, overweight segment; rating stands." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-13", "rated_price": 209.64, "last_price": 178.71, "since_rated": -0.148, "catalyst": "", "take": "Three Overweights but down 15% since the first; the segment thesis holds, but the stock itself has not, so keep it small." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 125.58, "last_price": 122.65, "since_rated": -0.023, "catalyst": "", "take": "Slightly below its rated price in an overweight segment; rating stands." }
+  ],
+  "trust": "Only 18 of 77 ratings are graded so far. Picks average -6.3% vs QQQ, roughly level with a random shortlist pick (-6.7%) and the equal-weight universe (-6.1%), so the ratings have not yet shown an edge.",
+  "if_buying": [
+    "Overweight means a small starter position, not full size.",
+    "Use limit orders: futures point to a gap-up open with month-end flows, so avoid market orders in the first 30 minutes.",
+    "Prefer the overweight-segment names (PWR, ETN, VST, AAON); wait on ANET until Marvell reports on Dec 1.",
+    "Hold off adding to compute-adjacent names until Huang's testimony is done."
+  ],
+  "sources": [
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html" },
+    { "title": "US Stock Futures Rise as Tech Rebound Builds on Best Week Since 2025", "url": "https://tldrdailynews.com/news/business/markets/us-stock-futures-rise-as-tech-rebound-builds-on-best-week-since-2025-7bxbxlg3yw" },
+    { "title": "US Stock Futures Rise; Dip Buyers Must Prove the Rebound", "url": "https://www.fxbrokertrust.com/insights/us-stock-futures-rise-dip-buyers-must-prove-the-rebound" }
+  ]
+}

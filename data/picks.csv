@@ -73,3 +73,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-11-26,LITE,new,networking_optical,476.58,633.93,422.46,Sell,Sell,Underweight
 2026-11-26,DELL,recheck,servers,297.06,633.93,422.46,Hold,Hold,Hold
 2026-11-26,LRCX,new,foundry_equipment,185.01,633.93,422.46,,,
+2026-11-30,SNDK,new,memory_storage,85.36,650.99,440.06,Underweight,Sell,Underweight
+2026-11-30,AMAT,recheck,foundry_equipment,322.04,650.99,440.06,Hold,Hold,Hold
+2026-11-30,CIEN,new,networking_optical,256.58,650.99,440.06,,,

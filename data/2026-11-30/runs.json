@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "SNDK",
+    "segment": "memory_storage",
+    "kind": "new"
+  },
+  {
+    "ticker": "AMAT",
+    "segment": "foundry_equipment",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "CIEN",
+    "segment": "networking_optical",
+    "kind": "new"
+  }
+]

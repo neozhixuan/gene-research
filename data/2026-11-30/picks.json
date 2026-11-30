@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "picks": [
+    {
+      "ticker": "SNDK",
+      "segment": "memory_storage",
+      "why": "At 2.4x forward earnings with a 12% FCF yield and 73% operating margins, SanDisk prices in a collapse that today's KB and Goldman forecasts of AI taking a rising share of memory capacity argue against. The watchlist covers memory with MU alone, and SNDK adds NAND exposure at a Buffett-style price that limits downside.",
+      "risk": "Peak margins revert fast if NAND supply (SK Hynix, Kioxia) outruns AI demand, as the -71% drawdown already fears.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "CIEN",
+      "segment": "networking_optical",
+      "why": "Ciena grows revenue 37% with positive FCF and trades 60% off its high, giving optical-networking exposure that the watchlist covers only through ANET. Higher rack forecasts and multi-gigawatt builds need data-centre interconnect regardless of which chip wins.",
+      "risk": "A weak Marvell report on Dec 1 or a 10-30% construction slowdown would cut optical orders first.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Foundry already has AMAT and KLAC on the watchlist; 2% FCF yield at 18x." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin and -15.4% on five days on tariff and export exposure." },
+    { "ticker": "NVDA", "reason": "Cheap at 9x, but Huang's Congress hearings and export curbs this week keep compute underweight." },
+    { "ticker": "ALAB", "reason": "28.6x forward with ~0% FCF yield; CIEN is the cheaper networking pick." },
+    { "ticker": "CAMT", "reason": "Small, no FCF data, and a third foundry name." },
+    { "ticker": "NOW", "reason": "AI software underweight; not a bottleneck name." }
+  ]
+}

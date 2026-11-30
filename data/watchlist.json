@@ -19,14 +19,21 @@
   "AMAT": {
     "segment": "foundry_equipment",
     "added": "2026-11-13",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-11-13",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-11-30",
+        "rating": "Hold",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-11-30",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "ANET": {
     "segment": "networking_optical",
@@ -85,16 +92,16 @@
   },
   "CIEN": {
     "segment": "networking_optical",
-    "added": "2026-11-06",
+    "added": "2026-11-30",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-06",
+        "date": "2026-11-30",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-09",
+    "dropped": "2026-11-30",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "CLS": {
@@ -391,16 +398,16 @@
   },
   "SNDK": {
     "segment": "memory_storage",
-    "added": "2026-11-13",
+    "added": "2026-11-30",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-13",
-        "rating": null,
+        "date": "2026-11-30",
+        "rating": "Underweight",
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-13",
+    "dropped": "2026-11-30",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "STX": {
