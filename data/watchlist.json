@@ -353,16 +353,16 @@
   },
   "POWL": {
     "segment": "grid_electrical",
-    "added": "2026-11-16",
+    "added": "2026-12-01",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-16",
+        "date": "2026-12-01",
         "rating": "Hold",
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-16",
+    "dropped": "2026-12-01",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "PRIM": {
@@ -426,16 +426,16 @@
   },
   "TER": {
     "segment": "foundry_equipment",
-    "added": "2026-11-12",
+    "added": "2026-12-01",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-12",
+        "date": "2026-12-01",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-12",
+    "dropped": "2026-12-01",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "TLN": {
@@ -488,6 +488,11 @@
       },
       {
         "date": "2026-11-13",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-01",
         "rating": "Overweight",
         "kind": "recheck"
       }

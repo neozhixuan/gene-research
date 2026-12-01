@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "session": "US open Tue 1 Dec, 22:30 SGT",
+  "written_at": "2026-12-01T20:10:00+08:00",
+  "lean": "small",
+  "bottom_line": "The ratings mostly still hold: futures point higher (Nasdaq-100 about +1%) and nothing overnight hits the power, grid or cooling names that make up most of the list. The main open question is Huang's closed-door testimony today, a named worldview risk, but it bears on compute more than on these suppliers.",
+  "what_changed": [
+    "Futures up before the open: S&P 500 +0.6-0.7%, Nasdaq-100 +0.9-1.0%, extending the AI rebound after a November when tech fell nearly 10%.",
+    "Huang sits for a closed-door House interview today and a public Senate Banking hearing on Dec 3; three bipartisan chip-export bills are pending (named risk: export curbs).",
+    "Marvell reports after today's close, after the open, a read on networking (ANET) and custom silicon.",
+    "VRT re-rated Overweight today at 187.74, its fourth straight Overweight."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 75.05, "last_price": 79.85, "since_rated": 0.064, "catalyst": "", "take": "Up 6.4% since rated and its data-centre backlog dipped; a small starter only, no chasing." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-11-16", "rated_price": 197.29, "last_price": 182.13, "since_rated": -0.077, "catalyst": "Marvell earnings after today's close", "take": "Below its rated price, but its segment is only neutral; better to wait for Marvell's read tonight." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-18", "rated_price": 337.11, "last_price": 330.46, "since_rated": -0.02, "catalyst": "", "take": "Slightly below its rated price in an overweight segment; the rating holds." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 133.65, "last_price": 145.97, "since_rated": 0.092, "catalyst": "", "take": "Already up 9.2% since rated and its segment is neutral; the agents saw a cheaper price, so wait for a pullback." },
+    { "ticker": "MU", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 705.27, "last_price": 690.46, "since_rated": -0.021, "catalyst": "", "take": "Near its rated price, but its segment is neutral and memory confidence is low (42); keep it small." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-17", "rated_price": 585.9, "last_price": 596.25, "since_rated": 0.018, "catalyst": "", "take": "Modestly above its rated price in an overweight segment; the rating holds." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01", "rated_price": 187.74, "last_price": 187.74, "since_rated": 0.0, "catalyst": "", "take": "Freshly rated today at the last close, the most current rating on the list." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 125.58, "last_price": 126.87, "since_rated": 0.01, "catalyst": "", "take": "Flat since rated and it just raised its EBITDA outlook; the rating holds." }
+  ],
+  "trust": "Only 20 ratings are graded and Overweight calls hit 17%. Picks lag QQQ by 3.1 points: about level with a random shortlist pick (-3.2) but well ahead of the screen's #1 (-12.9).",
+  "if_buying": [
+    "Overweight means a small starter position, not a full one.",
+    "Favour the overweight-segment names near their rated price: ETN, PWR, VST and VRT.",
+    "Wait on KLAC (already +9%) and ANET (Marvell after the close).",
+    "Futures point to a gap up; use limit orders rather than buying at the open."
+  ],
+  "sources": [
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html" },
+    { "title": "Stock market today: Live updates (CNBC)", "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html" },
+    { "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing (NPR)", "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings" },
+    { "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal (CNBC)", "url": "https://cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html" }
+  ]
+}

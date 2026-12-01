@@ -718,7 +718,7 @@ The 5-day alpha of -3.1% shows a poor immediate directional outcome, though this
 
 <!-- ENTRY_END -->
 
-[2026-11-19 | MU | Overweight | pending]
+[2026-11-19 | MU | Overweight | +16.1% | +9.9% | 5d | resolved:2026-11-30]
 
 DECISION:
 **Rating**: Overweight
@@ -731,9 +731,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of +9.9% validates the directional call, though this window remains too short to fully confirm the 3-6 month thesis. This outperformance supports the view that structural HBM demand provides a strong floor against technical volatility, even if broader semiconductor sector risks persist. Moving forward, I will prioritize scaling entries more aggressively when high ATR readings align with oversold technical conditions to capture the immediate momentum from supply-constrained catalysts.
+
 <!-- ENTRY_END -->
 
-[2026-11-19 | VST | Overweight | pending]
+[2026-11-19 | VST | Overweight | +10.1% | +3.8% | 5d | resolved:2026-11-30]
 
 DECISION:
 **Rating**: Overweight
@@ -745,6 +748,9 @@ DECISION:
 **Price Target**: 196.0
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 3.8% alpha over the five-day window validates the immediate bullish directional call, though this period remains far too short to confirm the structural thesis. This rapid outperformance highlights the market's acute sensitivity to the AI-driven power demand narrative, effectively overshadowing the debt-related concerns for now. I should focus future initial tranches on catching momentum breakouts rather than purely defensive support levels to better capitalize on these sharp volatility shifts.
 
 <!-- ENTRY_END -->
 
@@ -906,6 +912,36 @@ DECISION:
 **Executive Summary**: Maintain a cash-only position in AMAT with no active equity allocation to avoid ongoing technical downside momentum. Avoid bottom-fishing until the price stabilizes near the 299.07 support level or reclaims key moving averages over a 3-6 month horizon.
 
 **Investment Thesis**: The decision to rate AMAT as a Hold is anchored in the balance between attractive fundamental valuation and overwhelming technical and regulatory risk, as highlighted across the analysts' debate. While the aggressive analyst points to robust metrics including record revenues over $10 billion, a forward P/E of ~13.00, and an elite operating margin of 33%, these are counterweighted by severe technical deterioration. Specifically, the stock trades well below its 50-day and 200-day moving averages with a negative MACD of -25.78 and a high ATR volatility of 27.07, signaling confirmed institutional de-risking and falling knife momentum. Furthermore, legitimate regulatory concerns surrounding the MATCH Act and potential U.S. export restrictions to China introduce severe multiple-compression risks that prevent an aggressive long entry. While past lessons on similar technical setups (such as ETN and PWR) demonstrate that falling momentum often overpowers fundamental value in the short term, a complete exit is unwarranted given AMAT's underlying secular AI tailwinds. Thus, waiting for confirmation near the 299.07 support or a breakout above the 10-day EMA at 335.18 is the most prudent path. The thesis would change if the stock decisively reclaims its technical pivot levels or if trade policy clarity neutralizes regulatory overhang.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-01 | POWL | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain a Hold on POWL with $10,000 cash remaining on the sidelines. Do not deploy fresh capital until the stock breaks and confirms above its 50-day and 200-day moving averages or shows a clear structural reversal over a 3-6 month horizon.
+
+**Investment Thesis**: The debate reflects a profound tension between stellar fundamentals—such as 21% operating margins, a pristine balance sheet with negligible debt, and robust exposure to grid modernization—and severe technical headwinds, including trading below the 50-day and 200-day moving averages, persistent insider selling, and high volatility with an ATR of 11.17. While the aggressive analyst champions these growth tailwinds, the conservative analyst correctly highlights that entering before a confirmed trend reversal risks catching a falling knife amidst elevated treasury yields and technical resistance. Although the neutral analyst proposes a partial scale-in approach, the ongoing technical fragility and lack of clear price support warrant maintaining a fully liquid cash position. The evidence remains balanced between multi-year secular growth and near-term technical distribution, requiring a Hold until the price action confirms structural stability.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-01 | VRT | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a phased accumulation in VRT with an initial 0.5x standard allocation tranche at the current price of 187.74, reserving the remaining half for a confirmed daily close above the 193.07 Bollinger middle band. Manage downside risk with a stop-loss at 154.44 over a 3-6 month holding horizon.
+
+**Investment Thesis**: The investment thesis is driven by VRT's exceptional fundamental positioning in the AI infrastructure and data center cooling power bottleneck, supported by an attractive forward P/E of 19.01, a PEG ratio of 0.49, and strong TTM free cash flow of $2.96 billion. While the conservative analyst correctly highlights severe technical damage with the stock trading below its 200-day SMA at 270.43 and high macro interest rate friction, the aggressive analyst's view—supported by the neutral analyst's balanced execution path—proves that a 53% correction has largely priced in these near-term headwinds. By adopting the neutral analyst's staged accumulation strategy (splitting the initial tranche and waiting for a 193.07 daily close before scaling further), we effectively manage the extreme 16.65 ATR volatility without missing the asymmetric long-term value. This thesis would be invalidated if the stock breaks decisively below the 154.44 stop-loss level, confirming sustained institutional distribution and macro-driven demand destruction.
 
 **Price Target**: not provided
 

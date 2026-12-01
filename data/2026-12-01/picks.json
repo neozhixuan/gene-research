@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "picks": [
+    {
+      "ticker": "POWL",
+      "segment": "grid_electrical",
+      "why": "Powell's switchgear sits directly on the grid bottleneck, with revenue +33%, a 21% operating margin and a 6% FCF yield at 17x forward earnings. It is 50% off its high despite the grid thesis strengthening, so the price limits the downside.",
+      "risk": "A data-centre construction slowdown like AAON's backlog dip would hit its order book with only four analysts covering it.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "TER",
+      "segment": "foundry_equipment",
+      "why": "Teradyne reports record backlog with customer plans unchanged into 2027 (12f35a2c2bfc), backed by +70% revenue growth and a 33% operating margin. At 19.5x forward and 52% off its high, AI test demand is not priced as durable.",
+      "risk": "A semis rebound that fades with the 10-year above 5% would re-rate it lower regardless of backlog.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "WDC", "reason": "Cheapest on the list (8x) but memory is already covered by MU and the memory thesis is only at 42." },
+    { "ticker": "CLS", "reason": "Servers rated underweight; 8% operating margin and export curbs." },
+    { "ticker": "NVDA", "reason": "Huang testifies today and a US stake is floated; key-person and export thesis at 72." },
+    { "ticker": "ALAB", "reason": "30x forward with no free cash flow fails the Buffett test." },
+    { "ticker": "CAMT", "reason": "Second foundry name and no FCF data; TER has the stronger evidence." },
+    { "ticker": "NOW", "reason": "AI software underweight." }
+  ]
+}

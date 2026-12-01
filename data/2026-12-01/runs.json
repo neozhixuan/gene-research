@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "POWL",
+    "segment": "grid_electrical",
+    "kind": "new"
+  },
+  {
+    "ticker": "VRT",
+    "segment": "cooling_thermal",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "TER",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

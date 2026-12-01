@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-01",
+  "previous": "2026-11-30",
+  "headline": "The AI rebound broadened (Nasdaq +1.5%, Semis ETF +2.1%, VIX down to 20.3) with neoclouds and memory leading, while Huang faces two House committees today and Marvell reports after the close.",
+  "regime": "A relief rally that is now a week old: the Semis ETF is +12.3% on five days but still -11.6% on the month, and VIX fell 22.9% on five days to 20.31. The bounce is led by the most beaten-down segments (neocloud +6.6% and memory +6.2% on the day), while cooling is the only supplier segment positive on the month (+4.3%). The 10-year sits at 4.92% ahead of a Dec 9 Fed decision that strategists frame as a 'Fed put trap' capping the S&P near 7,500 (67328a6486b5), and neocloud credit (CoreWeave bonds near 18%) has not healed (4b8b10ae0ec8).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 77,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Cooling +4.3% on the month, the only supplier segment positive; grid -7.6% and power -7.0% versus compute -12.1% and memory -14.3%",
+        "Vistra raised its 2026 EBITDA midpoint on record summer demand (406af73baffb); CEG closed its 4.4-GW PJM asset sale, removing an overhang (9dff217284bc); Bloom Energy +18% Monday (3b310da3fe1d)",
+        "Against: AAON's data-centre backlog declined (57e634a935b5); VRT still less than half its high (da97077834e1)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: Vistra's raised outlook and CEG's completed sale are company-level confirmations; the AAON backlog dip keeps this from a larger move."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 67,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Teradyne reports record backlog with customer plans unchanged into 2027 (12f35a2c2bfc); Seagate sees a widening storage gap with no change in customer demand (67bf018e0cb9)",
+        "Google has signed $561bn of cloud contracts (ff0a9c15c03b); Nvidia and partners expanding US manufacturing (64bb7b7ac617)",
+        "Against: BCA warns of AI capex overinvestment (14ac8014f9a1); Gavin Baker says a fast capacity expansion would be 'terrible' (59c898ac1037)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: two suppliers (TER, STX) independently report unchanged customer plans and record backlog, the most direct demand evidence this week."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 90,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "CoreWeave bonds yielding nearly 18% (4b8b10ae0ec8); its $4.3bn Meta-linked loan read as a warning (f221a41632c0); CoreWeave may exit the Nasdaq-100 (4cfeb473e14f)",
+        "Against: Nebius makes the Nasdaq-100 cut (4cfeb473e14f) and signed a new data-centre lease (7654805d60d2); neocloud segment +14.9% on five days, the best segment"
+      ],
+      "change": "weaker",
+      "change_note": "-3: Nebius staying in the index removes half the forced-selling case and the segment bounced hardest; CoreWeave's credit remains stressed."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 42,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Morningstar sees memory prices peaking only in 2028 at 7-8x 2024 levels (93032c605e3c); SNDK +40% in three sessions on AI demand (1ea8f31a4542)",
+        "Seagate plans bigger buybacks (67bf018e0cb9); Micron buybacks set to accelerate (8cfab3150ed4); WDC at 8x forward earnings",
+        "Against: Micron capex expected +78% (59c898ac1037); Morningstar sees prices -75% by 2031 (93032c605e3c); segment still -14.3% on the month"
+      ],
+      "change": "stronger",
+      "change_note": "+4: a third forecast puts the peak in 2028, not now, and the bounce held a second day; Micron's capex surge is the supply-side warning."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Oracle under pressure on rising debt and CDS prices (e56375084af6); Alphabet-backed Crux AI seeks to lift a chip loan to $29bn (335ff7b5e9c5)",
+        "Against: Google's $561bn of signed cloud contracts (ff0a9c15c03b); Alphabet +7% Monday (d8199c17aa9d); hyperscalers +0.9% on the month"
+      ],
+      "change": "unchanged",
+      "change_note": "Oracle credit and off-balance-sheet borrowing confirm the squeeze, but Google's contract backlog shows the spending has paying customers."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year at 4.92% with a Dec 9 Fed decision; 'Fed put trap' may stall the S&P at 7,500 (67328a6486b5); BCA says rebounds are a trap (14ac8014f9a1)",
+        "Against: Nvidia's forward P/E fell to 8.7x, chips 'trade like car dealerships' (bf3b6659eeb6); VIX 20.31, -22.9% on five days"
+      ],
+      "change": "weaker",
+      "change_note": "-4: single-digit multiples on NVDA, MU and WDC argue against 'crowded'; the rates half is unchanged."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "The Huang probe puts Nvidia, and China export rules, at risk",
+      "stance": "bearish",
+      "confidence": 72,
+      "segments": ["compute"],
+      "evidence": [
+        "Huang goes before two House committees today (9f5636c188f3, 4bdfcc8e911e); Trump 'serious' about a US stake in Nvidia (2d950b9853a8)",
+        "Against: NVDA +21.5% on five days, best compute name; GTC D.C. launched Nemotron 4 (3d2627e1851a)"
+      ],
+      "change": "unchanged",
+      "change_note": "Hearings not yet held; a possible government stake adds a new policy risk but offsets nothing, so confidence holds until testimony lands."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 68,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Crux AI, backed by Blackstone and Alphabet, seeks to expand a $22bn AI chip loan to $29bn (335ff7b5e9c5)",
+        "CoreWeave's $4.3bn Meta-linked loan (f221a41632c0)",
+        "Against: Nebius funds builds with customer prepayments (prior evidence)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: two fresh debt-funded chip purchases give this thesis new evidence after it survived yesterday only by being carried forward."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "+12.0% on five days led by NVDA, but Huang hearings today and a possible US stake keep policy risk high." },
+    "foundry_equipment": { "stance": "neutral", "note": "+11.6% on five days; Teradyne record backlog (12f35a2c2bfc) is the strongest company news in the segment." },
+    "memory_storage": { "stance": "neutral", "note": "+6.2% on the day, SNDK +40% in three sessions; Morningstar sees a 2028 peak but Micron capex +78%." },
+    "networking_optical": { "stance": "neutral", "note": "+20.0% on five days, COHR +29.6%; Marvell reports after today's close." },
+    "servers": { "stance": "underweight", "note": "+11.0% on five days but -14.1% on the month; export curbs and tariffs unresolved." },
+    "power_nuclear": { "stance": "overweight", "note": "Vistra raised EBITDA guidance, CEG closed its PJM sale; avoid cash-burning SMR names." },
+    "grid_electrical": { "stance": "overweight", "note": "+9.4% on five days, POWL +11.1%; MasTec refinancing with $1.5bn of notes (cda7dbb73880)." },
+    "cooling_thermal": { "stance": "overweight", "note": "Only supplier segment up on the month (+4.3%); watch AAON's data-centre backlog." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Best five-day bounce (+14.9%) but CoreWeave bonds near 18% and possible Nasdaq-100 exit." },
+    "hyperscalers": { "stance": "neutral", "note": "+0.9% on the month; Google's $561bn contracts versus Oracle CDS stress." },
+    "ai_software": { "stance": "underweight", "note": "-8.7% on the month; PLTR +17.3% on five days on analyst calls, not new earnings." }
+  },
+  "risks": [
+    "Huang's testimony or a US government stake brings new export curbs or governance overhang to Nvidia.",
+    "A Dec 9 Fed hike lifts the 10-year above 5% and ends the relief rally.",
+    "CoreWeave's Nasdaq-100 exit and 18% bonds turn into a funding crunch that hits its suppliers.",
+    "Memory capex (Micron +78%) restarts the boom-bust supply cycle sooner than 2028.",
+    "A data-centre construction slowdown shows up in supplier backlogs, as it already has at AAON."
+  ],
+  "watch": [
+    "Huang's House committee testimony today and any detail on a US stake in Nvidia.",
+    "Marvell's results after today's close as a read on custom silicon and optical.",
+    "Whether neocloud's +14.9% five-day bounce holds once the Nasdaq-100 changes take effect.",
+    "The 10-year near 4.92% into the Dec 9 Fed decision.",
+    "Cooling's monthly lead and any further backlog updates from AAON or Vertiv."
+  ]
+}
