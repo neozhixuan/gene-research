@@ -754,7 +754,7 @@ The 3.8% alpha over the five-day window validates the immediate bullish directio
 
 <!-- ENTRY_END -->
 
-[2026-11-20 | HPE | Hold | pending]
+[2026-11-20 | HPE | Hold | -2.8% | -5.1% | 5d | resolved:2026-12-01]
 
 DECISION:
 **Rating**: Hold
@@ -767,9 +767,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -5.1% alpha indicates that the decision to remain on the sidelines was correct, though the five-day window is too brief to confirm the long-term thesis. This underperformance supports the decision to avoid catching a falling knife during the ongoing regulatory and technical downtrend. Moving forward, I will explicitly define quantitative "reversal signals" to avoid paralysis when fundamental value conflicts with negative price action.
+
 <!-- ENTRY_END -->
 
-[2026-11-20 | ASML | Hold | pending]
+[2026-11-20 | ASML | Hold | -3.7% | -6.0% | 5d | resolved:2026-12-01]
 
 DECISION:
 **Rating**: Hold
@@ -781,6 +784,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The -6.0% alpha against the SPY confirms the directional caution was correct, though the five-day window is too short to validate the full three-month thesis. This outcome supports the assessment that high-beta assets under technical breakdown should be avoided to prevent immediate capital impairment. For future analyses, I will incorporate a sharper focus on short-term oversold indicators to determine if an intraday bounce might have justified a tactical trade rather than a rigid hold.
 
 <!-- ENTRY_END -->
 
@@ -944,6 +950,36 @@ DECISION:
 **Investment Thesis**: The investment thesis is driven by VRT's exceptional fundamental positioning in the AI infrastructure and data center cooling power bottleneck, supported by an attractive forward P/E of 19.01, a PEG ratio of 0.49, and strong TTM free cash flow of $2.96 billion. While the conservative analyst correctly highlights severe technical damage with the stock trading below its 200-day SMA at 270.43 and high macro interest rate friction, the aggressive analyst's view—supported by the neutral analyst's balanced execution path—proves that a 53% correction has largely priced in these near-term headwinds. By adopting the neutral analyst's staged accumulation strategy (splitting the initial tranche and waiting for a 193.07 daily close before scaling further), we effectively manage the extreme 16.65 ATR volatility without missing the asymmetric long-term value. This thesis would be invalidated if the stock breaks decisively below the 154.44 stop-loss level, confirming sustained institutional distribution and macro-driven demand destruction.
 
 **Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-02 | HUBB | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a gradual long position in HUBB by scaling in near the 50-day SMA support ($447.72) to build a slightly overweight allocation. Maintain a disciplined ATR-based stop-loss at $432.18 to manage high volatility, with a target horizon of 3-6 months.
+
+**Investment Thesis**: The investment thesis for HUBB is anchored in strong fundamental performance and powerful structural tailwinds, notably robust operating margins of 20.10%, a 23.43% ROE, and an attractive forward P/E of 19.53 driven by AI data center and grid modernization demand. While the conservative and neutral analysts correctly highlight valid macroeconomic hurdles, including a 4.93% 10-year Treasury yield, a debt-to-equity ratio of 1.29, and trading below the 200-day SMA ($478.30) near the upper Bollinger Band ($452.86), these risks are adequately managed through a staged entry and disciplined stop-loss rather than avoiding the asset entirely. Building on recent momentum and lessons learned about capturing strong thematic catalysts rather than waiting for perfect support, the aggressive and neutral constructive perspectives outweigh the macro friction. A thesis invalidation trigger would be a breakdown below the $432.18 stop-loss alongside compression in operating margins or downward revisions to growth forecasts.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-02 | ANET | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a structured Overweight position in ANET using a phased entry near the $190–$192 zone to manage the $13.08 ATR volatility. Allocate 5% of the portfolio while setting a widened stop loss around $179.00 and monitoring price action against a 3-6 month time horizon.
+
+**Investment Thesis**: The bull case decisively wins on the strength of structural data center demand, a reaffirmed $18.5 billion 2027 revenue outlook, exceptional 43.83% operating margins, and a Zacks Rank #1. While the conservative analyst correctly highlights valid risks such as a trailing P/E of 52.47 and macroeconomic rate pressures, these are outweighed by the immense fundamental tailwinds and institutional accumulation. To address the conservative and neutral warnings regarding high volatility and an aggressive entry price at $195.71, we implement a scaled entry near the 50-day SMA ($189.63) and widen the stop loss to $179.00 to prevent premature shakeouts. The thesis would change to bearish if the stock breaks decisively below its 200-day moving average and invalidates the multi-year support structure.
+
+**Price Target**: 206.8
 
 **Time Horizon**: 3-6 months
 

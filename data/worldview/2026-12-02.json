@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-02",
+  "previous": "2026-12-01",
+  "headline": "AI suppliers rallied hard (Semis ETF +4.0%, grid +8.0%) even as Huang conceded under oath that Nvidia chips reached China, the DOJ subpoenaed Nvidia and the 10-year broke 5% to 5.05%.",
+  "regime": "The relief rally extended into its second week: the Semis ETF is +4.0% on the day but still -8.1% on the month, and VIX holds near 19.6 after a 30.6% five-day drop. Leadership has rotated toward the physical bottleneck: grid +8.0% on the day and +8.1% on five days, networking +9.0% on five days, while hyperscalers lagged (+0.4%). The risk is the rate tape: the 10-year is now 5.05% (+3.3% on the month) into the Dec 9 Fed, crude is $87.5 on Hormuz attacks, and Kepler downgraded US equities to underweight (401693d58963).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 80,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "House passed sweeping permitting reform that streamlines energy and data-centre projects (ea1491156357, 30b105623875)",
+        "Morgan Stanley: access to electricity increasingly determines when data-centre money can be deployed (ee91e04f9ab0); OpenAI negotiating 300 MW at SB Energy's Texas site (dc2e51395d96)",
+        "AAON backlog +40.5% to $1.9bn on data-centre cooling (460b6e8920a9), reversing yesterday's backlog worry; Trane backlog $12.5bn (4f855eea7df1); grid segment +8.0% on the day",
+        "Against: BofA and UBS halved Oklo and NuScale targets, Aurora slips to 2029 (670a6dbdb050, 5d0ac274a366); Bloom lost a third of its value in a month (bf322e6ddf2a)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: permitting reform and AAON's backlog jump are hard evidence for grid and cooling; the SMR target cuts argue only against cash-burning power names, which the screen already excludes."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 70,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Marvell guided to a $22bn AI opportunity (2e014172f229); Arista reaffirmed its $18.5bn 2027 outlook with AI fabric revenue doubling (49a07bd56b37)",
+        "South Korea's chip exports +264.9% in November to a record (17556b123360); HSBC cites 50% higher GPU prices (7a8def6a511f)",
+        "Against: Marvell fell 8% despite the beat (0f7bf3b9dccc); falling Nvidia chip rents threaten unsigned neocloud contracts (c8053c7778e4)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: record Korean exports and two supplier outlooks (MRVL, ANET) confirm demand; the chip-rent data point is the counter-signal to watch."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 90,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Falling Nvidia chip rents threaten IREN's not-yet-signed contracts (c8053c7778e4); Core Scientific slid despite its AMD deal (5db6d8a28a3c)",
+        "Every neocloud on the screen (IREN, NBIS, CORZ, CIFR, WULF, APLD, CRWV) failed the cash-burn quality gate today",
+        "Against: Hut 8 signed a $7.2bn AI lease (8d56d1e33623); neocloud segment +6.2% on the day, +6.9% on five days"
+      ],
+      "change": "unchanged",
+      "change_note": "New leases support revenue but not balance sheets; falling chip rents add risk while the rally adds offset, so confidence holds."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 48,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Micron CEO: memory shortage lasts into 2028 (4899fcbe858c); Micron has deals past 2031 and says even minimum prices beat past peak margins (da4b71a40c62)",
+        "SK hynix doubled its buyback (868848a61eef); Korean chip exports record on HBM pricing (17556b123360); WDC at 8.5x forward earnings",
+        "Against: SNDK -19.4% on five days; analysts trimmed Micron fair value (86e4a0c399df); segment -10.6% on the month"
+      ],
+      "change": "stronger",
+      "change_note": "+6: long-dated contracts with price floors are the first evidence that addresses the 'peak' worry directly rather than by forecast."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "OpenAI's plan to burn about $45bn this year (d87f40b5c9f9); Microsoft warns a November outage costs up to 2 points of cloud growth (9e7f742652f8)",
+        "Against: Scotiabank upgraded Meta to outperform (4d91128cdc53); hyperscalers +1.3% on the month"
+      ],
+      "change": "unchanged",
+      "change_note": "No new capex or cash-flow disclosure today; the Microsoft warning is an operations miss, not a capex one."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 73,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year crossed 5% to 5.05% (+3.3% on the month); Kepler cut US equities to underweight (401693d58963); warnings of sticky inflation and tightening (e22a505c984e)",
+        "Druckenmiller exited Nvidia (26f936838063)",
+        "Against: HSBC says AI valuations are at 2022 lows (7a8def6a511f); insiders bought in November at the fastest rate in three years (4f08941f6b95)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: the 10-year breaking 5% strengthens the rates half; cheap multiples still argue against 'crowded'."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "The Huang probe puts Nvidia, and China export rules, at risk",
+      "stance": "bearish",
+      "confidence": 80,
+      "segments": ["compute"],
+      "evidence": [
+        "Huang acknowledged under oath that some Nvidia chips were diverted to China, contradicting his 2025 statement (300d9e62808b, e55ef74d93bc)",
+        "DOJ subpoenaed Nvidia as lawmakers prepare a wider export investigation (008685f94d85); Senate testimony Thursday (39bd3a855a12); scrutiny of 1789 Capital overlaps (d65ab74e4644)",
+        "Against: NVDA rose during the testimony (3e507bdba77e); compute +5.5% on the day"
+      ],
+      "change": "stronger",
+      "change_note": "+8: the testimony produced an admission and a DOJ subpoena, turning a hearing risk into an active investigation."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Huang's charitable foundation pledged $350m of compute to CoreWeave (0cd4fab750bc)",
+        "Blackstone trust raising $720m to fund a data-centre stake (b19324b7b9e9); OpenAI burning ~$45bn (d87f40b5c9f9)",
+        "Against: Micron's multi-year contracts are customer-funded demand (da4b71a40c62)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: money from Nvidia's CEO's charity flowing to an Nvidia customer is a fresh, circular example."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "+5.5% on the day but DOJ subpoenas and Huang's diversion admission make Nvidia a policy story." },
+    "foundry_equipment": { "stance": "neutral", "note": "+2.8% on five days, CAMT +9.2%; record Korean exports support tool demand." },
+    "memory_storage": { "stance": "neutral", "note": "Micron contracts past 2031 and a shortage into 2028; SNDK -19.4% on five days shows the volatility." },
+    "networking_optical": { "stance": "neutral", "note": "+9.0% on five days, COHR +23.2%; ANET reaffirmed, MRVL fell despite a beat." },
+    "servers": { "stance": "underweight", "note": "-9.1% on the month; thin margins and export probe spillover to SMCI." },
+    "power_nuclear": { "stance": "overweight", "note": "Permitting reform helps; avoid SMR names after Oklo and NuScale target cuts." },
+    "grid_electrical": { "stance": "overweight", "note": "Best segment: +8.0% on the day, MTZ +14.1% on five days; permitting bill passed the House." },
+    "cooling_thermal": { "stance": "overweight", "note": "+7.5% on the month; AAON backlog +40.5%, Trane backlog $12.5bn." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "All names fail the cash-burn gate; falling chip rents threaten unsigned contracts." },
+    "hyperscalers": { "stance": "neutral", "note": "Lagged today (+0.4%); Meta upgrade versus Microsoft cloud growth warning." },
+    "ai_software": { "stance": "underweight", "note": "+8.7% on five days on GitLab's beat, but MongoDB fell on slowing growth (3d0635899234)." }
+  },
+  "risks": [
+    "The DOJ probe or Thursday's Senate testimony leads to tighter export rules or penalties for Nvidia.",
+    "The 10-year above 5% and $87 crude push the Dec 9 Fed to hike, ending the relief rally.",
+    "Falling GPU rental rates hit neocloud contract renewals and then their suppliers.",
+    "Memory capex catches up and breaks the 2028 shortage narrative early.",
+    "The permitting bill stalls in the Senate, delaying grid and power projects."
+  ],
+  "watch": [
+    "Huang's Senate testimony on Thursday and any DOJ follow-up.",
+    "Whether the 10-year holds above 5% into the Dec 9 Fed decision.",
+    "Senate action on the permitting reform bill.",
+    "Grid's +8% day: does it hold or fade with the broader rally?",
+    "Micron results on Dec 17 and buybacks starting Dec 9."
+  ]
+}

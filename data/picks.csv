@@ -79,3 +79,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-01,POWL,new,grid_electrical,164.56,658.15,449.22,Hold,Hold,Hold
 2026-12-01,VRT,recheck,cooling_thermal,187.74,658.15,449.22,Overweight,Buy,Overweight
 2026-12-01,TER,new,foundry_equipment,236.6,658.15,449.22,,,
+2026-12-02,HUBB,new,grid_electrical,449.47,670.01,467.13,Overweight,Buy,Overweight
+2026-12-02,ANET,recheck,networking_optical,195.71,670.01,467.13,Overweight,Buy,Overweight
+2026-12-02,WDC,new,memory_storage,337.22,670.01,467.13,,,

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "session": "US open Wed 2 Dec, 22:30 SGT",
+  "written_at": "2026-12-02T20:30:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The ratings still point the right way for grid and cooling, but tonight is a poor entry: Nasdaq 100 futures were down about 0.9-1% as the AI rebound faltered on the Huang testimony fallout and Marvell's post-earnings slide. Several names have already run 8-14% since they were rated, so waiting for the open to settle costs little.",
+  "what_changed": [
+    "Nasdaq 100 futures fell about 0.9% and S&P 500 futures 0.1-0.4% early Wednesday, led by tech after lawmakers criticised Jensen Huang; this is the worldview's Nvidia/export-probe risk landing.",
+    "Marvell posted record revenue of $3.16bn (+52%) and raised its data-centre outlook, yet fell up to ~6% after hours; Monolithic Power fell ~3.5% in sympathy. Supports 'demand exceeds supply' but shows the tape is selling good news.",
+    "A Dec 9 Fed hike is widely expected, with the 10-year already at 5.05%: the 'crowded at high rates' thesis.",
+    "Grid and cooling were the strongest segments at the last close (grid +8.0% on the day), so a tech-led pullback may hit them less, but they have the most gains to give back."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-25",
+      "rated_price": 75.05, "last_price": 82.15, "since_rated": 0.095, "catalyst": "Earnings 1 Mar",
+      "take": "Up 9.5% since rated and backlog +40.5% backs the call; wait for a calmer open rather than chase." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-02",
+      "rated_price": 195.71, "last_price": 195.71, "since_rated": 0.0, "catalyst": "Earnings 9 Feb",
+      "take": "Fresh rating at today's price, but networking is only neutral in the worldview and Marvell's slide hits the same optical trade; trust the segment caution tonight." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-18",
+      "rated_price": 337.11, "last_price": 351.36, "since_rated": 0.042, "catalyst": "Earnings 2 Feb",
+      "take": "Modest gain since rated in an overweight segment; a reasonable small starter if the open dips." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02",
+      "rated_price": 449.47, "last_price": 449.47, "since_rated": 0.0, "catalyst": "Earnings 2 Feb",
+      "take": "New Overweight at today's price and the least extended grid name; the cleanest candidate for a small position on weakness." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25",
+      "rated_price": 133.65, "last_price": 152.66, "since_rated": 0.142, "catalyst": "Earnings 28 Jan",
+      "take": "Up 14.2% since rated and the segment is only neutral; the agents saw a much lower price, so wait." },
+    { "ticker": "MU", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-11-19",
+      "rated_price": 705.27, "last_price": 731.58, "since_rated": 0.037, "catalyst": "Earnings 17 Dec",
+      "take": "Memory is neutral and MU slid with chips pre-market; with earnings on 17 Dec, a small position at most." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-11-17",
+      "rated_price": 585.9, "last_price": 652.43, "since_rated": 0.114, "catalyst": "Earnings 18 Feb",
+      "take": "Up 11.4% since rated after grid's +8% day; the call is working but the entry is stretched, so wait." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01",
+      "rated_price": 187.74, "last_price": 202.65, "since_rated": 0.079, "catalyst": "Earnings 10 Feb",
+      "take": "Up 7.9% in one day since rated; four straight Overweights, but let a tech-led dip come to you." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-11-19",
+      "rated_price": 125.58, "last_price": 131.01, "since_rated": 0.043, "catalyst": "Earnings 25 Feb",
+      "take": "Raised EBITDA guidance and modest run since rated; less exposed to the chip selloff, a fair small starter." }
+  ],
+  "trust": "Only 22 ratings are graded so far, and Overweight calls hit 17% at the last monthly review. Picks are about level with QQQ (+0.1%) and Buy/Overweight picks slightly ahead (+0.6%), well ahead of the no-AI screen's #1 (-10.4%).",
+  "if_buying": [
+    "Overweight means a small starter position only; no name tonight is rated Buy.",
+    "Prefer the least extended overweight-segment names (HUBB, ETN, VST) and wait on KLAC, PWR and VRT, which have run 8-14% since rated.",
+    "Use limit orders below the last close; a ~1% Nasdaq futures drop can mean a volatile first 30 minutes."
+  ],
+  "sources": [
+    { "title": "Stock Market Today: Dow, S&P Live Updates for December 2 - Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates" },
+    { "title": "Nasdaq Futures Drop 1% as AI Trade Wobbles After Rally", "url": "https://www.tradingandinvestmentnews.co.uk/nasdaq-futures-drop-1-percent-ai-trade/" },
+    { "title": "Stocks stop moving as one - Options Brief - 2 December 2026 (Saxo)", "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-stop-moving-as-one---options-brief---2-december-2026-02122026" },
+    { "title": "Marvell Posts a Record $3.16 Billion Quarter, but Its Stock Slips After Hours", "url": "https://conservativedailynews.com/2026/12/marvell-posts-a-record-3-16-billion-quarter-but-its-stock-slips-after-hours/" },
+    { "title": "Monolithic Power Systems slides after hours as Marvell's selloff reaches AI suppliers", "url": "https://startupfortune.com/monolithic-power-systems-slides-after-hours-as-marvells-selloff-reaches-ai-suppliers/" }
+  ]
+}

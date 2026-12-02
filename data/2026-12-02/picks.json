@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "picks": [
+    { "ticker": "HUBB", "segment": "grid_electrical",
+      "why": "Hubbell grows revenue 25% at a 20% operating margin and sits only 20% off its high at 19.5x forward earnings, the least stretched quality name in the overweight grid segment. The House permitting bill and power-gated data-centre timing support utility and data-centre electrical demand.",
+      "risk": "The permitting bill stalls and utility capex slows, leaving 19.5x earnings with no catalyst.",
+      "thesis_ids": ["power-is-the-binding-constraint"] },
+    { "ticker": "WDC", "segment": "memory_storage",
+      "why": "WDC trades at 8.5x forward earnings with 56% revenue growth and a 41% operating margin, 58% below its high. Micron's contracts past 2031 and a shortage into 2028 argue storage pricing is not at its peak.",
+      "risk": "Industry capex surges and HDD/flash pricing rolls over in 2027, making 8.5x a peak-earnings multiple.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak", "ai-demand-exceeds-supply"] }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "DOJ subpoenas and Huang's diversion admission; compute rated underweight." },
+    { "ticker": "CLS", "reason": "Servers underweight and an 8% operating margin leaves little cushion." },
+    { "ticker": "AVGO", "reason": "Compute underweight; 17.7x is fair but only 7% below its 200-day." },
+    { "ticker": "ALAB", "reason": "31x forward earnings with near-zero FCF yield." },
+    { "ticker": "CAMT", "reason": "Small cap with no FCF data; KLAC already covers foundry equipment." },
+    { "ticker": "NOW", "reason": "AI software underweight and not a bottleneck supplier." }
+  ]
+}

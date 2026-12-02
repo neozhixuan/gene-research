@@ -49,6 +49,11 @@
         "date": "2026-11-16",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-02",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },
@@ -189,17 +194,15 @@
   },
   "HUBB": {
     "segment": "grid_electrical",
-    "added": "2026-11-17",
-    "status": "dropped",
+    "added": "2026-12-02",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-17",
-        "rating": "Hold",
+        "date": "2026-12-02",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-11-17",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "JBL": {
     "segment": "servers",
@@ -517,16 +520,16 @@
   },
   "WDC": {
     "segment": "memory_storage",
-    "added": "2026-11-16",
+    "added": "2026-12-02",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-16",
+        "date": "2026-12-02",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-16",
+    "dropped": "2026-12-02",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   }
 }
