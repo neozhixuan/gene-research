@@ -125,16 +125,16 @@
   },
   "CRDO": {
     "segment": "networking_optical",
-    "added": "2026-11-18",
+    "added": "2026-12-03",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-18",
+        "date": "2026-12-03",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-18",
+    "dropped": "2026-12-03",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "DELL": {
@@ -328,17 +328,15 @@
   },
   "NVT": {
     "segment": "grid_electrical",
-    "added": "2026-11-18",
-    "status": "dropped",
+    "added": "2026-12-03",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-18",
-        "rating": "Hold",
+        "date": "2026-12-03",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-11-18",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "ONTO": {
     "segment": "foundry_equipment",
@@ -394,6 +392,11 @@
       },
       {
         "date": "2026-11-17",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-03",
         "rating": "Overweight",
         "kind": "recheck"
       }

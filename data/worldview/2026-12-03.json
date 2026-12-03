@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-03",
+  "previous": "2026-12-02",
+  "headline": "Chips gave back ground (Semis ETF -2.5%, NVDA -3%) ahead of Huang's Senate hearing while grid (+1.9%) kept rising after Congress passed permitting reform, and the 10-year climbed to 5.08% into a likely Dec 9 Fed hike.",
+  "regime": "The two-week relief rally is splitting: chips and memory fell (compute -1.5%, memory -2.8%, foundry -3.0%) while the physical bottleneck held up (grid +1.9%, neocloud +1.6%, power and cooling +0.6%). Risk appetite cracked at the edges: VIX +14.1% to 21.0, Bitcoin -10.6% on the NSA's cryptography warning, and Salesforce -13% on AI disruption fears. Rates are the overhang: the 10-year is 5.08% and markets expect a December hike (de7d7179b406), so stocks priced on far-off growth are most exposed.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 82,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Congress passed the permitting overhaul on Dec 1, speeding data-centre and grid projects (b3bf67f11a2a, ec7f7274c496)",
+        "GE Vernova backlog $197bn (5892d0662d61); Eaton electrical backlog +46% (bd50c351dec5); Goldman added Talen and Williams to its conviction list (ddeb66076ec6)",
+        "Grid +1.9% on a day semis fell 2.5%; PRIM +27.7% on five days",
+        "Against: voters and local opposition are redrawing the data-centre map (ef9f1cdd468a); Vertiv's slide questions valuation (52bb24df1dd8)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: the permitting bill is now law-bound rather than a House vote, and two large backlogs confirm orders; local opposition is the new counter-signal."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 72,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "CoreWeave is re-renting old Hopper and Ampere GPUs at 30-50% above original deals (2c1cdca7558c)",
+        "AMD CFO expects 2027 revenue +80% (ca1a8f021ce4); Korea chip exports record $63bn (c25790b450f1); Snowflake accelerated a fourth straight quarter on AI workloads (c0c03f5564bc)",
+        "Against: semis -2.5% on the day, -12.2% on the month; Credo fell despite beating (c20fa52a35a4)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: rising rents on old GPUs directly answers yesterday's worry about falling chip rents."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Core Scientific drew $925m of a $1.125bn loan for AI build-out (7ff6cee4fdd1); CoreWeave fair value trimmed on dilution and funding risk (6aa9dec345ad)",
+        "Nebius and CoreWeave face Nasdaq-100 removal and forced selling (7ea31813f24b); IREN target cut 22% (83432820360c)",
+        "All seven neoclouds failed the cash-burn gate again",
+        "Against: segment +19.5% on five days; Hopper re-rents at higher prices (2c1cdca7558c)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: fresh loan draws, dilution and index-removal risk are balance-sheet evidence; the price rally does not change the funding picture."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 45,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Korea chip exports +265% in November (5661dc9bcbce); SanDisk says data centres are ~50% of NAND demand (ddb77f6afed5)",
+        "Against: IDC says memory price rises are slowing and the crunch's end may be in sight (96019e02296e)",
+        "Against: Tesla cut its next chip's memory 25% because RAM is too expensive, an early sign of demand destruction (b9165df42dba); segment -2.8% on the day, -15.1% on the month"
+      ],
+      "change": "weaker",
+      "change_note": "-3: IDC's slowing-price call and Tesla designing memory out are the first demand-side signs of the cycle turning."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Microsoft AI CEO dismisses overbuild fears, signalling no capex slowdown (bc56ae861bae)",
+        "Chinese cloud giants steering AI budgets toward domestic chips (12a86559cd79)",
+        "Against: META +9.6% on five days; no new cash-flow disclosure"
+      ],
+      "change": "unchanged",
+      "change_note": "Microsoft's comments confirm spending continues but give no new cash-flow numbers."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 75,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year 5.08% and markets expect a December hike under Warsh (de7d7179b406); Treasuries still under pressure (55f4afebeeac)",
+        "VIX +14.1%; Bitcoin -10.6% to a two-year low (699666a52bfb); Salesforce -13% on AI disruption fears (cbc28910a226)",
+        "Against: NVDA at 9.1x forward earnings on the shortlist; Mizuho cut Broadcom's target on falling multiples, not earnings (6ace4698a17b)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: higher yields, a likely hike and a VIX jump; cheap multiples on chips keep it from being higher."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "The Huang probe puts Nvidia, and China export rules, at risk",
+      "stance": "bearish",
+      "confidence": 82,
+      "segments": ["compute"],
+      "evidence": [
+        "NVDA -3% before Thursday's Senate hearing (861d35eb0a81); down ~25% in a month with Huang away (90d6fcf3ea2b)",
+        "New US rules limit Chinese designers' access to TSMC; Chinese clouds shift to domestic chips (12a86559cd79)",
+        "Against: Huang made a pledge ahead of the hearing (91f9765d71a4); NVDA at 9.1x forward earnings"
+      ],
+      "change": "stronger",
+      "change_note": "+2: new TSMC curbs show export rules tightening in practice, not just in hearings."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 70,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Bernstein: frontier labs will be ~75% of Broadcom's AI revenue by 2028 (3725200f2381)",
+        "Astera, Credo and Marvell filings show heavy reliance on a single buyer (a1d45806c0ed, 65a46e96373a)",
+        "Against: Snowflake and Microsoft show paying end-customer demand (c0c03f5564bc, bc56ae861bae)"
+      ],
+      "change": "unchanged",
+      "change_note": "Today's news is about customer concentration rather than new vendor financing; it supports the fragility point but not a confidence change."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "-1.5% on the day; TSMC curbs and the Huang hearing keep Nvidia a policy story despite a 9x multiple." },
+    "foundry_equipment": { "stance": "neutral", "note": "Worst segment today (-3.0%); ASML tool delays and China export risk (843cb8df4ad0, 880858ae2edc)." },
+    "memory_storage": { "stance": "neutral", "note": "-15.1% on the month; record Korean exports versus IDC's slowing-price call." },
+    "networking_optical": { "stance": "neutral", "note": "+17.6% on five days; Credo and Astera show single-customer risk." },
+    "servers": { "stance": "underweight", "note": "-12.3% on the month; Citi sees Dell upside but margins remain thin." },
+    "power_nuclear": { "stance": "overweight", "note": "Permitting reform passed; Goldman added Talen; avoid cash-burning SMRs." },
+    "grid_electrical": { "stance": "overweight", "note": "Led again (+1.9%); GEV $197bn and Eaton +46% backlogs." },
+    "cooling_thermal": { "stance": "overweight", "note": "Only segment up on the month (+5.8%); VRT +16.8% on five days." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Loan draws, dilution and Nasdaq-100 removal risk; all fail the cash-burn gate." },
+    "hyperscalers": { "stance": "neutral", "note": "-0.9%; Microsoft keeps spending, META leads on five days." },
+    "ai_software": { "stance": "underweight", "note": "Split: Salesforce -13% on AI disruption, Snowflake up on AI workloads." }
+  },
+  "risks": [
+    "Huang's Senate hearing or the DOJ probe leads to tighter export rules or penalties for Nvidia.",
+    "A Dec 9 Fed hike with the 10-year above 5% ends the relief rally.",
+    "Memory price rises stall and demand destruction (Tesla) spreads, hitting MU and SNDK.",
+    "Local opposition slows data-centre siting even with federal permitting reform.",
+    "Customer concentration at Broadcom, Credo and Astera turns one lab's budget cut into a sector shock."
+  ],
+  "watch": [
+    "Huang's Senate testimony today and any DOJ follow-up.",
+    "Whether the 10-year holds above 5% into the Dec 9 Fed and Broadcom's Dec 9 report.",
+    "Whether grid's leadership holds if chips keep falling.",
+    "Neocloud Nasdaq-100 rebalance and any further loan draws.",
+    "Memory spot prices and Micron results on Dec 17."
+  ]
+}

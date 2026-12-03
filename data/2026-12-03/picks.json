@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "picks": [
+    {
+      "ticker": "NVT",
+      "segment": "grid_electrical",
+      "why": "nVent grows revenue 44% with an 18% operating margin and a 3% FCF yield at 16.6x forward earnings, selling the enclosures and liquid-cooling gear that permitting reform and record grid backlogs pull forward. It sits 37% off its high, so the price limits the downside more than the grid names already on the watchlist.",
+      "risk": "If data-centre siting stalls on local opposition or a Fed hike, its premium to industrials compresses before orders slow.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "CRDO",
+      "segment": "networking_optical",
+      "why": "Credo doubles revenue with a 31% operating margin at only 11.4x forward earnings after a 63% fall from its high, cheap for a supplier to a demand curve that still outruns supply. Networking has only ANET on the watchlist.",
+      "risk": "Its filings show reliance on a single buyer, so one hyperscaler pausing orders would break the growth case (a1d45806c0ed).",
+      "thesis_ids": ["ai-demand-exceeds-supply", "vendor-financed-ai-demand"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "Cheap at 9.1x, but the Huang probe and TSMC curbs make it a policy bet; compute is underweight." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin is thin." },
+    { "ticker": "AVGO", "reason": "~75% of AI revenue tied to frontier labs by 2028; wait for the Dec 9 report." },
+    { "ticker": "ALAB", "reason": "Same customer-concentration risk as CRDO at 28.7x and no FCF yield." },
+    { "ticker": "CAMT", "reason": "Foundry was the worst segment today; no FCF data." },
+    { "ticker": "NOW", "reason": "ai_software underweight after Salesforce's AI-disruption slide." }
+  ]
+}

@@ -82,3 +82,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-02,HUBB,new,grid_electrical,449.47,670.01,467.13,Overweight,Buy,Overweight
 2026-12-02,ANET,recheck,networking_optical,195.71,670.01,467.13,Overweight,Buy,Overweight
 2026-12-02,WDC,new,memory_storage,337.22,670.01,467.13,,,
+2026-12-03,NVT,new,grid_electrical,116.56,666.26,455.42,Overweight,Buy,Overweight
+2026-12-03,PWR,recheck,grid_electrical,679.75,666.26,455.42,Overweight,Buy,Overweight
+2026-12-03,CRDO,new,networking_optical,113.02,666.26,455.42,,,
