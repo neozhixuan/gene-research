@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "picks": [
+    {
+      "ticker": "TT",
+      "segment": "cooling_thermal",
+      "why": "Trane offers cooling exposure with a 4% FCF yield, 18% operating margin and 18% revenue growth at 24x forward earnings, only 14% off its high while the segment is +25% on the month. The Cancoil heat-transfer acquisition deepens its data-centre thermal position, the power-and-cooling bottleneck the worldview rates overweight.",
+      "risk": "Margin pressure flagged in the fair-value trim (c341bb98bfe8) or a slowdown in data-centre orders after OpenAI's revenue stall would undercut a multiple that already prices in growth.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "TSM",
+      "segment": "foundry_equipment",
+      "why": "TSMC earns a 58% operating margin on 51% revenue growth at 16x forward earnings, and every AI accelerator, whoever buys it, runs through its fabs. It adds foundry depth to a watchlist that holds only KLAC there, at a price 23% off its high.",
+      "risk": "If OpenAI's stall turns into cut 2027 orders, or US curbs on Chinese designers widen, advanced-node utilisation and pricing would fall.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "Cheap at 9x, but the smuggling probe and OpenAI's stall make it a policy and customer-risk story." },
+    { "ticker": "AVGO", "reason": "Heavy frontier-lab concentration ahead of its Dec 9 report right after OpenAI's revenue miss." },
+    { "ticker": "CLS", "reason": "Servers rated underweight; 8% operating margin leaves little room." },
+    { "ticker": "ALAB", "reason": "30x forward with ~0% FCF yield and single-customer risk." },
+    { "ticker": "CAMT", "reason": "No FCF data and small cap; TSM is the stronger foundry pick." },
+    { "ticker": "NOW", "reason": "AI software rated underweight on disruption fears." }
+  ]
+}

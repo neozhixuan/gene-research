@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "TT",
+    "segment": "cooling_thermal",
+    "kind": "new"
+  },
+  {
+    "ticker": "ETN",
+    "segment": "grid_electrical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "TSM",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

@@ -175,6 +175,11 @@
         "date": "2026-11-18",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-04",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },
@@ -465,17 +470,29 @@
   },
   "TSM": {
     "segment": "foundry_equipment",
-    "added": "2026-11-19",
+    "added": "2026-12-04",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-19",
+        "date": "2026-12-04",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-19",
+    "dropped": "2026-12-04",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
+  },
+  "TT": {
+    "segment": "cooling_thermal",
+    "added": "2026-12-04",
+    "status": "active",
+    "checks": [
+      {
+        "date": "2026-12-04",
+        "rating": "Overweight",
+        "kind": "new"
+      }
+    ]
   },
   "VRT": {
     "segment": "cooling_thermal",

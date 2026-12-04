@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-04",
+  "previous": "2026-12-03",
+  "headline": "A WSJ report that OpenAI's revenue stalled around $50bn, below its internal target, knocked AI chip futures down Friday, a day after semis bounced 3.0% through Huang's Senate testimony.",
+  "regime": "Thursday's tape was a broad rebound (Semis ETF +3.0%, compute +3.1%, foundry +3.8%) with every bottleneck segment up on five days and grid still the strongest on the month (+9.4%), while hyperscalers slipped 1.2%. Friday's OpenAI report (62d016c9081f, 470b21319f4f) moves the question from supply to who pays: Datadog's largest customer is cutting spend (bb00aedcae26) and JPMorgan warns that Fortune 500 companies are not the buyers (7c426b7f5f72). Rates remain the overhang, with the 10-year at 5.08%, a possible December hike (a3fb2b9291c3) and Bitcoin down 36% on the month as a risk-off gauge.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 83,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Trump signed the BAAJA permitting bill for energy and data-centre projects (7448549c41b9)",
+        "ERock to supply generators for a 486 MW Texas campus (ff29d0561142); nVent backlog $2.6bn with pricing discipline (8a6f5ad9eba3); Quanta $64bn backlog (00190003ea93)",
+        "Grid +9.4% and cooling +25.3% on the month while compute is -4.8%",
+        "Against: PWR flagged ~10% overvalued (00190003ea93); TT fair value trimmed on margin pressure (c341bb98bfe8)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the permitting bill is now signed, and new generator and backlog evidence; valuation is the counterweight."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Dell sees $60bn of AI orders and a 2027 supply crunch (9fbe945379f8); Western Digital sees no slowdown and is discussing supply deals through 2031 (647ea9010a82)",
+        "Snowflake revenue +43% on AI workloads, raised FY27 outlook (de3f1559a3bd)",
+        "Against: OpenAI revenue reportedly stalled at ~$50bn below internal targets after a weak GPT-6.2 launch (62d016c9081f, f82eda4854d0); Datadog's largest customer cutting spend (bb00aedcae26)"
+      ],
+      "change": "weaker",
+      "change_note": "-6: supply is still tight at Dell and WDC, but the largest AI buyer's revenue stalling is a direct hit to the demand side of the claim."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "TeraWulf seeking ~$5bn in bonds; shares -4% overnight, ~30% short interest (5161df8914cf, 4372df17e10c, 2686e41b41a8)",
+        "A $3.1bn Nvidia-backed chip loan has stalled; CoreWeave leans on a $6.3bn backstop (3f73dc2d1c78)",
+        "Seven neoclouds again failed the cash-burn gate",
+        "Against: segment +23.1% on five days; Nebius won Snowflake expansion (16a753909a7b); APLD sees demand rise (dd0a1b5c59fc)"
+      ],
+      "change": "unchanged",
+      "change_note": "New bond and loan stress offsets the price rally; already at 92, no change."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 50,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Goldman upgraded Micron to Buy, seeing tight DRAM despite sentiment (457f7347948e); WDC supply deals through 2031 (647ea9010a82)",
+        "MU +26.6% on five days",
+        "Against: Goldman downgraded Seagate on Toshiba supply (05b1ee23b231); Tesla cut memory content (211de0bfc101); SNDK -19.4% on five days"
+      ],
+      "change": "stronger",
+      "change_note": "+5: Goldman's upgrade and multi-year WDC supply deals argue demand is durable, partly reversing yesterday's cut."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 72,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Hyperscalers -1.2% on a day semis rose 3.0%; MSFT 16% below its November record (8b559f030554)",
+        "OpenAI's stalled revenue raises the question of returns on the capex it drives (44af3046b106)",
+        "Against: Goldman sees value in META (36b3eed2a65b)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: the market punished the spenders, not the suppliers, and the biggest AI customer's revenue is lagging its spending."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 75,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year 5.08%; a December hike is possible (a3fb2b9291c3); Bitcoin near $50k with $3bn liquidations (34b72846dd17)",
+        "~40% of the S&P 500 rides on the AI build-out (5e3e39a4e42b)",
+        "Against: Treasuries rallied Friday (fa5b3f03a0d1); NVDA at 9.1x forward earnings"
+      ],
+      "change": "unchanged",
+      "change_note": "Yields flat on the day and a Friday Treasury rally balance the crowding evidence; jobs data decides the next move."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "The Huang probe puts Nvidia, and China export rules, at risk",
+      "stance": "bearish",
+      "confidence": 80,
+      "segments": ["compute"],
+      "evidence": [
+        "Huang acknowledged that computers with Nvidia chips are being smuggled (25f647f2a3b3); the hearing shows the Washington pressure continues (35b621cd0275)",
+        "US and Singapore regulators probing smuggling (5f94d1fa197d); NVDA -3% premarket Friday (8c44030df81a)",
+        "Against: Huang is back in charge; the market rose on his testimony; new stock awards for retention (4154f13c5f79)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: the hearing passed without new penalties and the tape rallied, but the smuggling admission keeps the probe alive."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 75,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "The 'Bank of Nvidia' chip loan stalled at banks (3f73dc2d1c78); Nvidia's cash flow statement questions how the boom is funded (c8337122b34d)",
+        "OpenAI's revenue stalled below targets, and it is the end-customer for much of this financing (62d016c9081f)",
+        "JPMorgan: who is buying AI is a red flag, not the Fortune 500 (7c426b7f5f72)",
+        "Against: Snowflake and Dell show paying enterprise demand (de3f1559a3bd, 9fbe945379f8)"
+      ],
+      "change": "stronger",
+      "change_note": "+5: a stalled vendor loan plus the lead AI lab missing its revenue target is the financing chain showing strain."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "+3.1% Thursday but OpenAI's stall hits the core customer; NVDA still a policy story." },
+    "foundry_equipment": { "stance": "neutral", "note": "Best day (+3.8%); TSMC's pricing power offsets China curbs." },
+    "memory_storage": { "stance": "neutral", "note": "Goldman upgraded MU but downgraded STX; split segment." },
+    "networking_optical": { "stance": "neutral", "note": "+21.6% on five days; single-customer risk persists." },
+    "servers": { "stance": "underweight", "note": "Dell $60bn orders, but thin margins and a 2027 supply squeeze." },
+    "power_nuclear": { "stance": "overweight", "note": "Permitting bill signed; on-site generation deals; avoid cash-burning SMRs." },
+    "grid_electrical": { "stance": "overweight", "note": "+9.4% on the month; large backlogs, but PWR looks stretched." },
+    "cooling_thermal": { "stance": "overweight", "note": "+25.3% on the month; TT margin pressure is the caveat." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "TeraWulf $5bn bonds and a stalled Nvidia-backed loan; all fail the cash-burn gate." },
+    "hyperscalers": { "stance": "neutral", "note": "Only segment down Thursday (-1.2%); capex vs returns questioned." },
+    "ai_software": { "stance": "underweight", "note": "Datadog guide cut on its largest customer; Snowflake the exception." }
+  },
+  "risks": [
+    "OpenAI's revenue stall leads labs and hyperscalers to trim 2027 GPU and data-centre orders.",
+    "A strong jobs report and a December Fed hike push the 10-year further above 5%.",
+    "Vendor and bond financing for neoclouds dries up (TeraWulf, the stalled Nvidia loan), forcing project delays.",
+    "Smuggling probes lead to tighter export rules or penalties for Nvidia.",
+    "Bottleneck stocks are priced for perfection after a 25% monthly run in cooling."
+  ],
+  "watch": [
+    "November jobs report and its effect on the 10-year and Dec 9 Fed odds.",
+    "Whether OpenAI's stall shows up in Broadcom's Dec 9 guidance.",
+    "Pricing and take-up of TeraWulf's $5bn bond.",
+    "Whether grid and cooling hold if chips sell off on the OpenAI report.",
+    "Micron results on Dec 17 after Goldman's upgrade."
+  ]
+}

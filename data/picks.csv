@@ -85,3 +85,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-03,NVT,new,grid_electrical,116.56,666.26,455.42,Overweight,Buy,Overweight
 2026-12-03,PWR,recheck,grid_electrical,679.75,666.26,455.42,Overweight,Buy,Overweight
 2026-12-03,CRDO,new,networking_optical,113.02,666.26,455.42,,,
+2026-12-04,TT,new,cooling_thermal,433.52,672.16,469.17,Overweight,Hold,Hold
+2026-12-04,ETN,recheck,grid_electrical,356.01,672.16,469.17,Overweight,Buy,Overweight
+2026-12-04,TSM,new,foundry_equipment,376.05,672.16,469.17,,,
