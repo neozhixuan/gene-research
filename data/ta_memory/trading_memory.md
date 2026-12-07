@@ -844,7 +844,7 @@ The 8.8% alpha against the SPY confirms significant near-term momentum, though t
 
 <!-- ENTRY_END -->
 
-[2026-11-25 | AAON | Overweight | pending]
+[2026-11-25 | AAON | Overweight | +3.3% | +3.4% | 5d | resolved:2026-12-04]
 
 DECISION:
 **Rating**: Overweight
@@ -857,9 +857,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of +3.4% confirms the immediate directional call, though the window remains too brief to validate the 3-6 month secular growth thesis. This performance supports the decision to enter at technical consolidation levels, proving that the market responded favorably to the identified risk-reward setup. I will prioritize checking for high-volatility event triggers in the immediate post-entry period to better time entries in stocks with elevated ATRs in future analyses.
+
 <!-- ENTRY_END -->
 
-[2026-11-25 | KLAC | Overweight | pending]
+[2026-11-25 | KLAC | Overweight | +3.4% | +3.4% | 5d | resolved:2026-12-04]
 
 DECISION:
 **Rating**: Overweight
@@ -872,9 +875,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of +3.4% confirms the directional bias, though this window remains too short to validate the long-term thesis. The immediate price appreciation supports the view that the stock’s fundamental quality and market leadership could overcome short-term technical friction. Future analyses should better incorporate local volatility metrics to refine entry timing, as the reliance on wide stop-losses may still be suboptimal during sector contagion events.
+
 <!-- ENTRY_END -->
 
-[2026-11-26 | LITE | Sell | pending]
+[2026-11-26 | LITE | Sell | +12.3% | +12.3% | 5d | resolved:2026-12-04]
 
 DECISION:
 **Rating**: Sell
@@ -887,9 +893,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 12.3% alpha loss over five days indicates the directional call was incorrect, though the short-term window is insufficient to invalidate the 3-6 month thesis. This price movement highlights how high-beta volatility can trigger stop-losses despite a deteriorating fundamental outlook. Future analyses must incorporate a wider buffer for extreme volatility to avoid being squeezed out of a fundamentally sound short thesis by temporary momentum spikes.
+
 <!-- ENTRY_END -->
 
-[2026-11-26 | DELL | Hold | pending]
+[2026-11-26 | DELL | Hold | +12.1% | +12.1% | 5d | resolved:2026-12-04]
 
 DECISION:
 **Rating**: Hold
@@ -901,6 +910,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 12.1% alpha generated over five days underscores that the neutral stance missed a significant tactical move, though the window remains too short to validate the long-term structural thesis. This rapid appreciation undercuts the insistence on waiting for technical confirmation, suggesting the market priced in fundamental resilience faster than moving averages could signal. For future high-beta setups, I will assign greater weight to the risk-reward of a small probe entry when valuation is at an extreme discount, rather than waiting for lagging indicators.
 
 <!-- ENTRY_END -->
 

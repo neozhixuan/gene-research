@@ -1,0 +1,21 @@
+{
+  "rating": null,
+  "error": "RemoteProtocolError: Server disconnected without sending a response.",
+  "seconds": 854,
+  "attempts": 1,
+  "gemini_usage": {
+    "gemini-3.1-flash-lite": {
+      "calls": 13,
+      "input_tokens": 62907,
+      "output_tokens": 4795
+    },
+    "gemini-3.5-flash-lite": {
+      "calls": 1,
+      "input_tokens": 2096,
+      "output_tokens": 223
+    }
+  },
+  "ticker": "HPE",
+  "date": "2026-12-07",
+  "kind": "new"
+}

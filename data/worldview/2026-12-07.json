@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-07",
+  "previous": "2026-12-04",
+  "headline": "Friday's OpenAI sales report turned into a full AI rout (Semis ETF -6.0%, every bottleneck segment down 5-8%), and Monday adds a delayed Nvidia filing, a DOJ probe and a likely Fed hike.",
+  "regime": "Risk-off: Nasdaq -2.4%, Semis ETF -6.0%, compute -7.9% and neoclouds -8.2% on the day, with tech's steepest slide in nearly two decades (7411a8832d0e) and Bitcoin -37% on the month. The 10-year eased to 5.02% but a Fed hike this week is the base case (07e6f38db9a3). Bottleneck segments still lead on five days and the month (grid +8.6%/+14.7%, cooling +29.2% on the month), so the selloff hit everything but has not yet broken the power-over-chips ranking; hyperscalers are the only segment down on five days (-2.8%) as MSFT posts its worst week since 2020 (10cba01c4896).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 83,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Goldman warns of 'not enough data center shells' by 2028 (cda5ec40b1d0)",
+        "Samsung reportedly in talks to buy cooling firm Modexus, shares +50% (28da4b4fe2db); APLD signs an 18-year $5.4bn lease (60c96e8e5488)",
+        "Grid +8.6% and cooling +4.0% on five days despite Friday's 5% drops",
+        "Against: VRT is 50% off its May high and BMO cut its target (f08c0d26e277); CEG's added Google power is years away (0cd42dfd0aaf)"
+      ],
+      "change": "unchanged",
+      "change_note": "Monday sketch from the digest alone reproduced this thesis: shell scarcity and cooling M&A support it, while Friday's broad selloff shows it is not immune to AI-wide de-risking."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Micron has 75% of 2027 sold (cda5ec40b1d0); SK Hynix shipped 40% more server DDR5 q/q (f70da3b660e6)",
+        "Against: AI stocks sold off on word that OpenAI's sales were lagging (bf2d78df1217); Morgan Stanley cuts its neocloud spending forecast 40% (6bba9f31a5d3, 338e6e486711)",
+        "Against: MSFT's worst week since March 2020, tied to OpenAI's slowdown (419f9c58f492)"
+      ],
+      "change": "weaker",
+      "change_note": "-6: a 40% cut to forecast neocloud spending plus the market pricing OpenAI's slowdown into MSFT and ORCL outweighs memory sell-outs."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "CoreWeave ~65% below its high and -12% Friday (5d63a408c607, bf2d78df1217); APLD -10.4% (3a2e94dbd695)",
+        "Morgan Stanley neocloud spending forecast -40% (6bba9f31a5d3)",
+        "All neoclouds again failed the cash-burn gate",
+        "Against: CoreWeave's $4.3bn raise drew >$10bn of bids (9803d032a3fc); APLD backlog tops $41bn (60c96e8e5488)"
+      ],
+      "change": "unchanged",
+      "change_note": "Spending forecast cut confirms the thesis, but the oversubscribed CoreWeave raise shows credit is still open; held at 92."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 50,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Micron 75% of 2027 sold (cda5ec40b1d0) and exiting mobile NAND for data-centre SSDs (ae57f2e2d1fd)",
+        "Memory the best segment on five days (+11.8%, SNDK +20%)",
+        "Against: Bernstein warns Micron's DRAM advantage could flip (6d9968d66913); a Chinese rival tops AI memory yield estimates (f70da3b660e6)"
+      ],
+      "change": "unchanged",
+      "change_note": "Bernstein's bear note balances Micron's mix shift and sell-out; Micron's results are the test."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 75,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "MSFT -9% last week, worst since March 2020; Nadella's essay reads as a hedge on OpenAI (10cba01c4896)",
+        "ORCL -9.4% Friday and nearing a death cross on its biggest customer (2881a8d66d21, 2579b7e66900)",
+        "Hyperscalers the only segment down on five days (-2.8%)",
+        "Against: TD Cowen names AMZN its top 2027 mega-cap pick (c5cec4ac4af0)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: the market is now punishing the spenders most exposed to OpenAI as the end-customer."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Fed widely expected to hike again (07e6f38db9a3, 55b37498ff0a); European shares flat in a rate-hike week (a80a9d904ce9)",
+        "Tech's steepest slide in nearly two decades (7411a8832d0e); Semis ETF -6.0%",
+        "Against: Jefferies and UBS see the worst as over (aec458e064a1, 7411a8832d0e); 10-year eased to 5.02%"
+      ],
+      "change": "stronger",
+      "change_note": "+3: Friday's de-risking shows how crowded the trade was, and a hike into it raises the bar."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 86,
+      "segments": ["compute"],
+      "evidence": [
+        "Nvidia delayed its quarterly filing and is investigating its former sales chief (0a59f83a9bd2, 6cd0ef9b66b9)",
+        "DOJ probe of a former Megaspeed executive (2dc0d8c38d93); Taiwan joins US probe of illegal server shipments (19f34bb53060)",
+        "Citi cuts target to $190 on governance and stricter export controls (2ad01e3502fe); Lutnick testifies Dec 17 (597e2348c970)",
+        "Against: NVDA at 8.4x forward earnings after a 42% fall (c5e00cc91e8a)"
+      ],
+      "change": "stronger",
+      "change_note": "+6: a delayed filing and a new DOJ probe are fresh, material governance news, reversing Friday's easing."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 74,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "OpenAI's lagging sales sit at the end of the financing chain (bf2d78df1217)",
+        "Neocloud spending forecast cut 40% (338e6e486711)",
+        "Against: CoreWeave's raise drew >$10bn of bids (9803d032a3fc)"
+      ],
+      "change": "weaker",
+      "change_note": "-1: Monday sketch did not produce this thesis from today's digest alone; it survives mainly on carried-forward evidence, and the oversubscribed CoreWeave raise argues financing is still available."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "-7.9% Friday; Nvidia governance probes and OpenAI's slowdown; Broadcom results the next test." },
+    "foundry_equipment": { "stance": "neutral", "note": "+7.3% on the month; ASML and peers fell with chips but have pricing power." },
+    "memory_storage": { "stance": "neutral", "note": "Best five days (+11.8%); Bernstein bear note vs Micron sell-out." },
+    "networking_optical": { "stance": "neutral", "note": "+12.3% on the month; COHR -9.5% Friday, CRDO -11.5% on five days." },
+    "servers": { "stance": "underweight", "note": "Thin margins; Dell fair value cut; HPE the cheap cash-generative exception." },
+    "power_nuclear": { "stance": "overweight", "note": "Contracted nuclear and on-site power; avoid cash-burning SMRs like NuScale." },
+    "grid_electrical": { "stance": "overweight", "note": "+14.7% on the month and +8.6% on five days; leadership intact." },
+    "cooling_thermal": { "stance": "overweight", "note": "+29.2% on the month; Samsung-Modexus talks show strategic value; VRT valuation reset." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "-8.2% Friday; spending forecast cut 40%; all fail the cash-burn gate." },
+    "hyperscalers": { "stance": "underweight", "note": "Only segment down on five days; MSFT and ORCL hit by OpenAI exposure." },
+    "ai_software": { "stance": "underweight", "note": "NOW -49% on the year; CRWD the exception." }
+  },
+  "risks": [
+    "A Fed hike this week pushes the 10-year back above 5% and extends the de-rating of long-duration AI names.",
+    "Nvidia's delayed filing reveals accounting or sales issues, dragging the whole supply chain.",
+    "OpenAI's slowdown leads MSFT, ORCL and neoclouds to trim 2027 orders, reaching power and cooling backlogs.",
+    "Neocloud financing closes despite CoreWeave's raise, stranding data-centre projects.",
+    "Bottleneck names still price perfection after a 29% monthly run in cooling."
+  ],
+  "watch": [
+    "The Fed decision this week and the 10-year's reaction.",
+    "Broadcom's results and AI guidance (095616aa9c19).",
+    "Whether Nvidia files its 10-Q and what the Puri investigation finds.",
+    "Whether grid and cooling hold their monthly gains if chips fall again.",
+    "Micron results and Lutnick's Dec 17 Senate hearing."
+  ]
+}

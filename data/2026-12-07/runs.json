@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "HPE",
+    "segment": "servers",
+    "kind": "new"
+  },
+  {
+    "ticker": "MU",
+    "segment": "memory_storage",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "ASML",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

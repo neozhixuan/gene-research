@@ -88,3 +88,5 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-04,TT,new,cooling_thermal,433.52,672.16,469.17,Overweight,Hold,Hold
 2026-12-04,ETN,recheck,grid_electrical,356.01,672.16,469.17,Overweight,Buy,Overweight
 2026-12-04,TSM,new,foundry_equipment,376.05,672.16,469.17,,,
+2026-12-07,HPE,new,servers,46.22,654.41,440.79,,,
+2026-12-07,ASML,new,foundry_equipment,1323.35,654.41,440.79,,,

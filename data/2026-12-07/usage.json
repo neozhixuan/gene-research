@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "claude": {
+    "input_tokens": 42,
+    "output_tokens": 12963,
+    "cache_read_tokens": 1219782,
+    "cache_write_tokens": 56597,
+    "model_calls": 17,
+    "source": "transcript",
+    "brief": {
+      "input_tokens": 6,
+      "output_tokens": 3617,
+      "cache_read_tokens": 236029,
+      "cache_write_tokens": 8781,
+      "model_calls": 3
+    }
+  },
+  "gemini": {
+    "calls": 19,
+    "input_tokens": 93800,
+    "output_tokens": 7064
+  },
+  "tradingagents_runs": 2
+}

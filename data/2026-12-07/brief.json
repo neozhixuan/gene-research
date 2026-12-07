@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "session": "US open Mon 7 Dec, 22:30 SGT",
+  "written_at": "2026-12-07T20:20:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The Overweight ratings mostly hold on their numbers, but tonight opens straight into two of the worldview's named risks: Nvidia's filing deadline on Wednesday and a likely Fed hike the same day. Futures are only modestly lower, so this is not a panic. It is still a poor night to start new positions ahead of Wednesday's binary events.",
+  "what_changed": [
+    "Nasdaq 100 futures about -0.5%, S&P 500 futures about -0.3% early Monday after Friday's -1.5% S&P close (CNBC, Yahoo); this touches the 'AI trade is crowded and rates are high' thesis.",
+    "The Fed decides Wednesday and November CPI is due this week; a hike is the named risk that would extend the de-rating (Yahoo).",
+    "Nvidia's extended 10-Q deadline is Wed 9 Dec after Friday's -7.8% on the delay; this is the 'delayed filing drags the supply chain' risk (financefeeds).",
+    "Broadcom reports Wed 9 Dec and Oracle around 14 Dec, both tests of AI demand after OpenAI's sales miss.",
+    "No AI-supplier earnings after Friday's close; the Gemini agent re-checks failed today, so ratings were not refreshed."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 75.05, "last_price": 78.44, "since_rated": 0.045, "catalyst": "Earnings 1 Mar", "take": "Overweight segment and a modest gain since rated; a small start can wait for Wednesday." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 195.71, "last_price": 196.05, "since_rated": 0.002, "catalyst": "Earnings 9 Feb", "take": "Segment now neutral while rated Overweight; trust the neutral stance tonight given Broadcom on Wednesday." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 342.78, "since_rated": -0.037, "catalyst": "Earnings 2 Feb", "take": "Fresh rating, now below the rated price in an overweight segment; the better grid entry if buying after Wednesday." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 449.47, "last_price": 442.85, "since_rated": -0.015, "catalyst": "Earnings 2 Feb", "take": "Slightly below the rated price; thesis intact, no rush." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 133.65, "last_price": 145.65, "since_rated": 0.09, "catalyst": "Earnings 28 Jan", "take": "Up 9% since rated and in a neutral segment with chips under pressure; the agents saw a lower price, so don't chase." },
+    { "ticker": "MU", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 705.27, "last_price": 727.08, "since_rated": 0.031, "catalyst": "Earnings 17 Dec", "take": "Neutral segment, a Bernstein bear note and earnings in ten days; today's re-check failed, so wait for results." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 112.09, "since_rated": -0.038, "catalyst": "Earnings 5 Feb", "take": "Below the rated price in an overweight segment; a small start is reasonable after the Fed." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 654.85, "since_rated": -0.037, "catalyst": "Earnings 18 Feb", "take": "Cheaper than rated but flagged as stretched on valuation; size small." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 422.35, "since_rated": -0.026, "catalyst": "Earnings 28 Jan", "take": "Below the rated price; margin pressure is the known caveat." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01", "rated_price": 187.74, "last_price": 191.54, "since_rated": 0.02, "catalyst": "Earnings 10 Feb", "take": "Four Overweights in a row, but it trades with AI beta; most exposed if Nvidia's filing disappoints." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-11-19", "rated_price": 125.58, "last_price": 129.05, "since_rated": 0.028, "catalyst": "Earnings 25 Feb", "take": "Overweight segment, small gain since rated; rate-sensitive into a hike, so wait." }
+  ],
+  "trust": "Only 26 of 91 ratings are graded so far. Picks rated Buy/Overweight are flat against QQQ (0.0%), better than the no-AI screen's #1 (-11.8%) and a random shortlist pick (-4.0%), but not yet ahead of simply owning QQQ.",
+  "if_buying": [
+    "Overweight means a small starter only; nothing tonight rates Buy.",
+    "Wait for Wednesday's Fed decision and Nvidia filing before starting anything; ETN and NVT are the cleaner grid entries below their rated prices.",
+    "Skip KLAC (up 9% since rated) and MU (earnings 17 Dec) for now.",
+    "Use limit orders: Nasdaq futures are down and 23-hour trading may make the open choppy."
+  ],
+  "sources": [
+    { "title": "Stock market futures today live (CNBC)", "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" },
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed ahead of busy week (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html" },
+    { "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week's Agenda (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-nasdaq-035227776.html" },
+    { "title": "Sandisk Stock $102.46: After a 20% Week, Fed and CPI Next (FinanceFeeds)", "url": "https://financefeeds.com/sandisk-sndk-stock-102-monday-after-20-percent-week-fed-cpi-next-bull-111-bear-94" }
+  ]
+}

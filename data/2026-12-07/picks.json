@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "picks": [
+    {
+      "ticker": "HPE",
+      "segment": "servers",
+      "why": "At 7.8x forward earnings with a 7% FCF yield and +50% revenue growth, HPE is the shortlist's best Buffett-style price, and the watchlist has no server name. It is a cash-generating way to own AI demand outrunning supply without paying a premium, 37% below its high.",
+      "risk": "If OpenAI's slowdown cuts 2027 AI server orders, thin hardware margins would compress and the low multiple would prove a value trap.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "ASML",
+      "segment": "foundry_equipment",
+      "why": "ASML has a 39% operating margin and +55% revenue growth at 20.7x forward earnings, 34% off its high, with monopoly lithography pricing power. Foundry is +7.3% on the month and only KLAC covers it on the watchlist.",
+      "risk": "Stricter China export controls or a cut in 2027 chip capex would hit orders while the multiple is still above peers.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "Cheap at 8.4x but the delayed filing and DOJ/Taiwan probes make the downside unknowable." },
+    { "ticker": "CLS", "reason": "Second server name; 3% FCF yield, 8% margin and 37% below its 200-day." },
+    { "ticker": "AVGO", "reason": "Compute is underweight and results are due this week; wait for guidance." },
+    { "ticker": "ALAB", "reason": "Near-zero FCF yield at 27.8x forward earnings." },
+    { "ticker": "MRVL", "reason": "1% FCF yield and 18% margin; compute underweight." },
+    { "ticker": "CAMT", "reason": "Small cap with no FCF data; ASML is the higher-quality foundry exposure." }
+  ]
+}
