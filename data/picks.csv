@@ -90,3 +90,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-04,TSM,new,foundry_equipment,376.05,672.16,469.17,,,
 2026-12-07,HPE,new,servers,46.22,654.41,440.79,,,
 2026-12-07,ASML,new,foundry_equipment,1323.35,654.41,440.79,,,
+2026-12-08,TLN,new,power_nuclear,368.77,644.16,423.32,Overweight,Buy,Overweight
+2026-12-08,MU,recheck,memory_storage,678.12,644.16,423.32,Hold,Hold,Hold
+2026-12-08,JBL,new,servers,236.45,644.16,423.32,,,

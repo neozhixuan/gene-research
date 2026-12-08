@@ -201,16 +201,16 @@
   },
   "JBL": {
     "segment": "servers",
-    "added": "2026-11-23",
+    "added": "2026-12-08",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-23",
-        "rating": "Hold",
+        "date": "2026-12-08",
+        "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-23",
+    "dropped": "2026-12-08",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "KLAC": {
@@ -284,14 +284,21 @@
   "MU": {
     "segment": "memory_storage",
     "added": "2026-11-19",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-11-19",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-08",
+        "rating": "Hold",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-12-08",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "NRG": {
     "segment": "power_nuclear",
@@ -441,22 +448,15 @@
   },
   "TLN": {
     "segment": "power_nuclear",
-    "added": "2026-11-11",
-    "status": "dropped",
+    "added": "2026-12-08",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-11",
+        "date": "2026-12-08",
         "rating": "Overweight",
         "kind": "new"
-      },
-      {
-        "date": "2026-11-23",
-        "rating": "Hold",
-        "kind": "recheck"
       }
-    ],
-    "dropped": "2026-11-23",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "TSM": {
     "segment": "foundry_equipment",

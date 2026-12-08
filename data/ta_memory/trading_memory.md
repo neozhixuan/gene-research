@@ -1066,3 +1066,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-08 | TLN | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate exposure to TLN using a moderate, phased approach to manage volatility and balance sheet risks. Allocate the position via staged tranches to capture structural AI-driven power demand while respecting technical support near the 50-day and 200-day SMAs over a 3-6 month time horizon.
+
+**Investment Thesis**: The investment thesis is anchored in the structural shift of the energy super-cycle, where Talen Energy Corporation provides critical nuclear baseload power to AI hyperscalers, supported by a strong $941.6 million TTM Free Cash Flow and institutional backing such as Goldman Sachs Conviction List inclusion. While the conservative analyst rightly identifies a high debt-to-equity ratio of ~596% and insider selling as significant macro headwinds in a 5% interest rate environment, the bull argument prevails due to tangible cash generation and overwhelming market demand that outweigh rearview-mirror metrics. To address the financial fragility without missing the momentum, we adopt a phased entry strategy and disciplined risk management. What would change this thesis is an adverse regulatory ruling on data center power sharing, an unsustainable spike in interest rates that compromises debt service, or a decisive technical breakdown below key moving average supports.
+
+**Price Target**: 367.31
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-08 | MU | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain a Hold stance on MU while preserving the remaining $10,000 in cash reserves. Refrain from deploying new capital until the stock demonstrates concrete stabilization and reclaims the key technical moving averages or lower Bollinger band support.
+
+**Investment Thesis**: The investment thesis is built on resolving the intense conflict between the aggressive analyst's view of deep fundamental value—highlighted by a forward P/E of 3.31, a PEG ratio of 0.14, and 64% profit margins—and the conservative and neutral warnings regarding a clear technical breakdown and cyclical risks. While the fundamental metrics are exceptional, MU is trading significantly below its 10-day EMA, 50-day SMA, and 200-day moving average amid a high ATR of 63.90, reflecting active institutional distribution and semiconductor sector headwinds. Past lessons across similar high-beta setups show that ignoring active distribution and lagging technical confirmation can lead to severe capital drawdowns, validating the need for disciplined patience. Consequently, the evidence remains balanced between fundamental strength and near-term technical vulnerability, warranting a Hold stance until trend stability is proven. This thesis would change upon a verified bullish momentum reversal and reclamation of immediate overhead resistance levels.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+

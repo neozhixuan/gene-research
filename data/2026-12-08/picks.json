@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "picks": [
+    {
+      "ticker": "TLN",
+      "segment": "power_nuclear",
+      "why": "Talen sells nuclear-backed power that hyperscalers are contracting for (6e24a1252df3), and it trades at 11.5x forward earnings with a 6% FCF yield and revenue up 96%. It sits only 18% off its high and above its 200-day while the power segment fell 14.7% on the month, which suggests contracted cash flow is holding up.",
+      "risk": "If JPMorgan's peak-power-orders view spreads to IPPs or a nuclear offtake falls through, the 96% growth could stall while debt from its expansion remains.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "JBL",
+      "segment": "servers",
+      "why": "Jabil trades at 10.7x forward earnings with a 5% FCF yield and 29% revenue growth, so the price already limits the downside after a 45% fall. Its diversified manufacturing base gives exposure to continued AI hardware demand without depending on a single neocloud or Nvidia.",
+      "risk": "Low 5% operating margins leave little room if AI server orders are cut after OpenAI's revenue shortfall.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "Cheap at 7.9x, but the China and filing probes are unresolved and compute is underweight." },
+    { "ticker": "AVGO", "reason": "Compute is underweight and results are due; FCF yield only 2%." },
+    { "ticker": "MRVL", "reason": "Compute underweight; 1% FCF yield and a pending Lumentum deal." },
+    { "ticker": "CLS", "reason": "Highest score but -60% from its high with 3% FCF; JBL is the cheaper, more cash-generative server pick." },
+    { "ticker": "ALAB", "reason": "No free cash flow at 25.8x forward earnings." },
+    { "ticker": "CAMT", "reason": "FCF data missing; foundry already covered by KLAC." }
+  ]
+}
