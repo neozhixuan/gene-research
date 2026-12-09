@@ -93,3 +93,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-08,TLN,new,power_nuclear,368.77,644.16,423.32,Overweight,Buy,Overweight
 2026-12-08,MU,recheck,memory_storage,678.12,644.16,423.32,Hold,Hold,Hold
 2026-12-08,JBL,new,servers,236.45,644.16,423.32,,,
+2026-12-09,NRG,new,power_nuclear,97.07,649.73,422.91,Hold,Hold,Hold
+2026-12-09,VST,recheck,power_nuclear,131.05,649.73,422.91,Hold,Hold,Hold
+2026-12-09,ONTO,new,foundry_equipment,178.71,649.73,422.91,,,

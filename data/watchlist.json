@@ -302,16 +302,16 @@
   },
   "NRG": {
     "segment": "power_nuclear",
-    "added": "2026-11-24",
+    "added": "2026-12-09",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-24",
+        "date": "2026-12-09",
         "rating": "Hold",
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-24",
+    "dropped": "2026-12-09",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "NVDA": {
@@ -342,16 +342,16 @@
   },
   "ONTO": {
     "segment": "foundry_equipment",
-    "added": "2026-11-24",
+    "added": "2026-12-09",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-24",
+        "date": "2026-12-09",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-24",
+    "dropped": "2026-12-09",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "POWL": {
@@ -514,7 +514,7 @@
   "VST": {
     "segment": "power_nuclear",
     "added": "2026-11-10",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-11-10",
@@ -525,8 +525,15 @@
         "date": "2026-11-19",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-09",
+        "rating": "Hold",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-12-09",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "WDC": {
     "segment": "memory_storage",

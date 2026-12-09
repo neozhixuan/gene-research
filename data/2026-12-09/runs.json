@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "NRG",
+    "segment": "power_nuclear",
+    "kind": "new"
+  },
+  {
+    "ticker": "VST",
+    "segment": "power_nuclear",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "ONTO",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

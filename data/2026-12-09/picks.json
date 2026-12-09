@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "picks": [
+    {
+      "ticker": "NRG",
+      "segment": "power_nuclear",
+      "why": "NRG trades at 10.1x forward earnings with a 7% FCF yield and 24% revenue growth, the cheapest cash generator in the overweight power segment after falling 49% from its high. It fits the power-constraint thesis as utilities forecast data-centre demand up 60% by 2031 and ERCOT approves 5 GW of large loads.",
+      "risk": "An 8% operating margin and Texas retail exposure leave little cushion if power prices fall or the 'peak orders' view reaches IPP contracts.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "ONTO",
+      "segment": "foundry_equipment",
+      "why": "Onto grows revenue 88% with a 23% operating margin yet trades at 13.9x forward earnings, 54% below its high. It is an advanced-packaging inspection supplier whose sales follow AI chip volumes, which Crusoe's rising GPU rents suggest are still short of demand.",
+      "risk": "A 2% FCF yield and dependence on a few packaging customers mean a capex pause would hit earnings hard.",
+      "thesis_ids": ["ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "CLS", "reason": "Servers underweight; 8% margin and -17% on five days." },
+    { "ticker": "NVDA", "reason": "Cheap, but indictments, export rule and pending 10-Q." },
+    { "ticker": "AVGO", "reason": "Compute underweight; results due, wait for guidance." },
+    { "ticker": "ALAB", "reason": "25x forward with no FCF; networking weakest segment." },
+    { "ticker": "CAMT", "reason": "Same segment as ONTO with slower growth and no FCF data." },
+    { "ticker": "MRVL", "reason": "Compute underweight; 1% FCF yield at 17x." }
+  ]
+}

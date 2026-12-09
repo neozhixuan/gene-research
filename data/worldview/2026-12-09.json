@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-09",
+  "previous": "2026-12-08",
+  "headline": "Samsung signed for Modexus at $267.35 a share in cash, putting a strategic price on AI cooling just as JPMorgan cut Vertiv on capex doubts, while chips stayed flat into an expected Fed hike.",
+  "regime": "A fragile pause in a risk-off tape: S&P +0.5% and Nasdaq +0.8% broke a three-day losing streak (e1c22ba4a0ef), but the Semis ETF is -9.5% on five days, VIX 22.7 (+23% on the week) and the 10-year sits at 5.0% ahead of a Fed hike (2200546542c1). Money is moving from suppliers to the spenders and software: hyperscalers +1.7% and ai_software +5.1% on the day, while networking -1.5% and neoclouds -1.0%. Cooling leads (+29% on the month) on a takeover rather than broad buying, with VRT -11.7% on five days.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 76,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Samsung signs a definitive deal for Modexus at $267.35 a share in cash, Korea's largest overseas takeover (99750fec8fd9, 7ace2b520fa4)",
+        "EMCOR data-centre mechanical sales up ~130% on AI cooling demand (36f043c647d3); Alliant expects power demand +60% by 2031 (5b8000cae9e5); ERCOT approves the first 5 GW of its large-load batch (c5ad76669128)",
+        "Against: JPMorgan cuts VRT's target on AI capex doubts, stock -8.8% (b9376f2ab68e); JPMorgan warns GEV gas-turbine orders may fall in 2027 (91bbf0100656); analysts trim ETN multiples (7fdf84be7e68)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: the Modexus price confirms strategic value, but the 'peak orders' view spread from GEV to VRT and ETN targets, as yesterday's risk list flagged."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 61,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Crusoe raises on-demand H100 rents 15% to $4.50 an hour; SemiAnalysis: 'not really what a GPU glut looks like' (48837d015ee6)",
+        "Synopsys reports strong AI chip-design demand from hyperscalers (f82024fffce5); Western Digital sees no demand slowdown, with customers seeking deals through 2031 (b9006e69893f)",
+        "Against: 'Meta up 6%, chipmakers down 4%. AI spending slowing?' (8f8a839059ce); Josh Brown says the build-out's best days are behind it (ef253b41a352)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: rising GPU rental prices are direct evidence of scarcity, offset partly by louder 'peak capex' commentary."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Applied Digital prices $1.49bn of senior secured notes for one Louisiana site; stock falls (e8a9934cb0f6, 63615a03ee17)",
+        "Bain: neoclouds face a costlier build-out than Big Tech on permitting, power and equipment (b71915e09ebf); Nebius only targets breakeven in Q4 2027 (c5ad76669128)",
+        "All neoclouds again fail the cash-burn gate (shortlist)",
+        "Against: Citi initiates IREN at Buy, calling its $4bn ARR target well financed (97c83fd69e7f)"
+      ],
+      "change": "unchanged",
+      "change_note": "More secured debt and a distant breakeven confirm the thesis; Citi's IREN call is one dissent. Held at 92."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 52,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Western Digital: no change in demand from its largest customers, deals sought through 2031 (b9006e69893f)",
+        "Micron promises 'strong shareholder return' from Dec 9 as CHIPS Act limits expire; market cap down to $852bn from $1.37tn (c692f3d8a1cd, 0a6741eae628)",
+        "Against: MU -8.5% in one session (93699f53d9c9); analysts turn cautious on Seagate (20c4703ee7a8)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: first fresh fundamental evidence in days (WDC's multi-year demand, Micron's buyback) while prices kept falling; Micron's Dec 17 results remain the test."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 73,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Big Tech AI spending on track to top $1tn, rivalling the telecom boom whose stocks peaked a year before spending did (942508e1071d)",
+        "Sarah Guo: you can be right on AI and still overpay, Oracle holders know it (411fd04bcc10); EU names AWS and Azure DMA gatekeepers (9eb27e9aa7b6)",
+        "Against: Meta +6% and hyperscalers +1.7% on the day (8f8a839059ce); JPMorgan sees 40% upside in Amazon (a495b77355e8)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: the market keeps rewarding the cash-rich spenders, so the thesis holds for ORCL and MSFT but not the group."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 80,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Fed expected to hike now and again in spring (e1c22ba4a0ef); 10-year at 5.0%, VIX +23% on five days",
+        "Semis ETF -9.5% on five days and -13.2% on the month despite the index bounce",
+        "Against: a well-known bear says a new bull market began in November (f30ce5dda8b5); stocks broke a three-day losing streak (e1c22ba4a0ef)"
+      ],
+      "change": "unchanged",
+      "change_note": "The bounce skipped chips entirely; the Fed decision is the next test. Held at 80."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 90,
+      "segments": ["compute"],
+      "evidence": [
+        "DOJ's superseding indictment charges a Chinese CEO with buying Nvidia chips for Megaspeed; three charged with diverting chips to China (4c37f72753cf, cec6d9e4929c, a43f831142d8)",
+        "Nov 19 rule gives offshore data centres 90 days to license or drop Chinese tenants, who use ~60% of Southeast Asia's compute (53749654566f)",
+        "Nvidia has lost more than $2tn of value since October (15811ccc2060); 10-Q filing pending (dc668b901fc7)",
+        "Against: NVDA at 7.8x forward earnings, -47% from its high (shortlist)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the indictment widened and the export rule threatens Southeast Asian demand; the price already discounts much of it."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 76,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Jane Street puts $3bn into a beaten-down AI company carrying $46.9bn of debt (ee0362aef46f)",
+        "APLD's $1.49bn secured notes for a single site (e8a9934cb0f6); global debt at a record $372tn as AI firms compete for capital (5f01fa48eadf)",
+        "Against: Crusoe can raise GPU rents, so end demand is paying (48837d015ee6)"
+      ],
+      "change": "unchanged",
+      "change_note": "More debt-funded capacity, but rising rents show real buyers; held at 76."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "underweight", "note": "-14.0% on the month; Nvidia indictments and export rule; cheap but no catalyst before the 10-Q." },
+    "foundry_equipment": { "stance": "neutral", "note": "-11.0% on the month; ASML flat on five days; ONTO and CAMT now trade at half their highs." },
+    "memory_storage": { "stance": "neutral", "note": "MU -8.5% in a day yet WDC sees demand through 2031; Micron results Dec 17." },
+    "networking_optical": { "stance": "neutral", "note": "Worst on five days (-13.1%); CRDO -22%, ANET held up." },
+    "servers": { "stance": "underweight", "note": "SMCI indictment fallout; CLS -17% on five days; thin margins." },
+    "power_nuclear": { "stance": "overweight", "note": "-14.3% on the month but demand forecasts keep rising (5b8000cae9e5); prefer cash-generative IPPs." },
+    "grid_electrical": { "stance": "overweight", "note": "On watch: GEV and ETN target cuts; flat today; EMCOR data-centre sales +130%." },
+    "cooling_thermal": { "stance": "overweight", "note": "Modexus takeout sets a strategic price; VRT target cut shows the rest are not immune." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Secured-debt funding and distant breakeven; all fail the cash-burn gate." },
+    "hyperscalers": { "stance": "underweight", "note": "+1.7% today as money rotates to spenders; ORCL still -11% on five days." },
+    "ai_software": { "stance": "underweight", "note": "+5.1% today led by CRWD, but Burry is short cybersecurity winners (1843a410f9f2)." }
+  },
+  "risks": [
+    "A hawkish Fed hike with guidance for more lifts the 10-year above 5% and extends the de-rating.",
+    "JPMorgan's capex-doubt calls spread from GEV and VRT to the rest of power and grid.",
+    "Nvidia's 10-Q or the export rule reveals Southeast Asian sales tied to Chinese tenants.",
+    "Micron's Dec 17 results disappoint and break the last bullish semis thesis.",
+    "Cooling after the Modexus takeout is the most crowded segment and has no second bidder."
+  ],
+  "watch": [
+    "The Fed decision and the 10-year's reaction.",
+    "Whether Nvidia files its 10-Q and what it says about China and Southeast Asia.",
+    "Whether VRT, AAON and TT hold up now the Modexus deal is signed.",
+    "Further GPU rental price moves after Crusoe's 15% increase.",
+    "Broadcom results and Micron's Dec 17 report."
+  ]
+}

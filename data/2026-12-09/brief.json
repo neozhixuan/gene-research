@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-09",
+  "session": "US open Wed 9 Dec, 22:30 SGT",
+  "written_at": "2026-12-09T20:20:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The ratings are not broken, but tonight is a poor night to start positions: Nasdaq-100 futures are down about 0.8-1.1% before a Fed decision widely expected to be a hike, the worldview's first named risk. Broadcom reports after the close, so the AI-capex read changes again before tomorrow's open.",
+  "what_changed": [
+    "Nasdaq-100 futures -1.1% and S&P 500 -0.6% early Wednesday, later -0.8% and -0.4%, ahead of the 2 p.m. ET Fed decision; a 25 bp hike is widely expected (risk: hawkish Fed).",
+    "Chair Warsh's press conference follows the decision, and US inflation data is due Thursday.",
+    "Broadcom reports fiscal Q4 after tonight's close, guided to ~$34.8bn revenue and $21.7bn AI chip sales; its 2027 outlook is the main test of the 'AI demand outruns supply' thesis.",
+    "Since the ratings, JPMorgan's capex-doubt calls hit GEV and VRT (worldview risk two); grid names ETN, NVT and PWR are 6-9% below their rated prices."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 75.05, "last_price": 86.49, "since_rated": 0.152, "catalyst": "Earnings 1 Mar", "take": "Up 15% since rated on the Modexus bid; the agents saw a much lower price, so don't chase tonight." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 195.71, "last_price": 193.62, "since_rated": -0.011, "catalyst": "Earnings 9 Feb", "take": "Segment is only neutral in the worldview and Broadcom's report tonight moves networking; wait for it." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 329.02, "since_rated": -0.076, "catalyst": "Earnings 2 Feb", "take": "Cheaper than rated but analysts are trimming targets; a small start only after the Fed." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 449.47, "last_price": 433.18, "since_rated": -0.036, "catalyst": "Earnings 2 Feb", "take": "No new news; fine to wait a day for the Fed reaction." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 133.65, "last_price": 139.71, "since_rated": 0.045, "catalyst": "Earnings 28 Jan", "take": "Segment neutral in the worldview and chip futures lead the decline; trust the worldview tonight and wait." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 109.35, "since_rated": -0.062, "catalyst": "Earnings 5 Feb", "take": "Below the rated price; exposed to the same capex-doubt calls as VRT. Wait." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 621.05, "since_rated": -0.086, "catalyst": "Earnings 18 Feb", "take": "Down 8.6% since rated, the worst on the list; let the Fed and Broadcom settle before starting." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 365.52, "since_rated": -0.009, "catalyst": "Earnings 25 Feb", "take": "Freshest rating, near its rated price; the best candidate for a small start once the open settles." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 408.69, "since_rated": -0.057, "catalyst": "Earnings 28 Jan", "take": "Did not join the Modexus bounce; no new news, so no urgency tonight." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01", "rated_price": 187.74, "last_price": 178.85, "since_rated": -0.047, "catalyst": "Earnings 10 Feb", "take": "JPMorgan cut its target on AI capex doubts since the rating; wait for Broadcom's guidance." }
+  ],
+  "trust": "Only 30 of 97 picks are graded so far. Buy/Overweight picks average -1.9% vs QQQ, better than all picks (-4.5%), the screen alone (-15.1%) and SMH (-8.2%), but still behind QQQ and the equal-weight universe (-3.9%) is close.",
+  "if_buying": [
+    "Overweight means a small starter position only; no full sizes tonight.",
+    "Do nothing before the 2 p.m. ET Fed decision (03:00 SGT); the open is a weak signal tonight.",
+    "If you must act, TLN is nearest its rated price; skip AAON after its 15% run.",
+    "Use limit orders; VIX is near 23 and futures are already lower."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, Dec. 9: Futures Waver Ahead of Fed's Interest Rate Decision - TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision" },
+    { "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision - TradingView", "url": "https://www.tradingview.com/news/stocktwits:bcd6534d2094b:0-dow-s-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/" },
+    { "title": "Dow Jones futures decline as traders brace for Fed rate decision - FXStreet", "url": "https://www.fxstreet.com/news/dow-jones-futures-decline-as-traders-brace-for-fed-rate-decision-202612090846" },
+    { "title": "Broadcom earnings put AI spending back in focus - FXStreet", "url": "https://www.fxstreet.com/news/broadcom-earnings-put-ai-spending-back-in-focus-202612090322" },
+    { "title": "Broadcom Earnings Due Dec 9, AI Sales Guided to $21.7B", "url": "https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/" }
+  ]
+}
