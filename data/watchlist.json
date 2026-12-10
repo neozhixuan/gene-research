@@ -13,6 +13,11 @@
         "date": "2026-11-25",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-10",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },
@@ -73,16 +78,16 @@
   },
   "AVGO": {
     "segment": "compute",
-    "added": "2026-11-17",
+    "added": "2026-12-10",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-17",
+        "date": "2026-12-10",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-17",
+    "dropped": "2026-12-10",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "CIEN": {
@@ -420,17 +425,15 @@
   },
   "STX": {
     "segment": "memory_storage",
-    "added": "2026-11-25",
-    "status": "dropped",
+    "added": "2026-12-10",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-25",
-        "rating": null,
+        "date": "2026-12-10",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-11-25",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "TER": {
     "segment": "foundry_equipment",

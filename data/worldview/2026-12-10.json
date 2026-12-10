@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-10",
+  "previous": "2026-12-09",
+  "headline": "AI demand and AI financing split: Broadcom more than doubled AI chip sales and guided higher, while Nscale paused a $45bn Anthropic data centre for lack of funding and Nvidia's 10-Q flagged financing risk.",
+  "regime": "The Fed hiked to 4-4.25% and signalled more (a4b0fd79af2b, 5f01fa48eadf), but stocks erased the losses (429fcafb2dcf): S&P flat, Semis ETF +3.0% on the day yet -4.3% on five days and -9.9% on the month, VIX 21.3, 10-year eased to 4.94%. The market now rewards cash-paid demand (Broadcom, TSMC, memory +6.4%, cooling +7.8%) and punishes borrowed demand (neoclouds fell after hours on Nscale, Oracle's debt priced like junk). Hyperscalers -0.9% and ai_software -1.8% reversed yesterday's rotation.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 77,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "GE Vernova expects about $250bn of unfilled orders by end-2027 (6109411268eb); LCI to build a 400 MW plant supplying Google (4d55405bc863)",
+        "Samsung's $14.5bn Modexus bet framed as 'the AI bottleneck is no longer just chips' (8dbcf77d8ccf); Vertiv opens a second UAE plant (b6726d07a1db); cooling +7.8% on the day",
+        "Against: Romania drops NuScale and BofA cuts SMR to Underperform (9b23605c3134, 46bcec753574); Nscale's pause shows sites stall when funding does (1404a8368f2f)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: GEV's backlog outlook answers yesterday's 'peak orders' worry; NuScale's loss is a single unfunded SMR story, not a demand signal."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 65,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Broadcom AI semiconductor revenue +245% to $22.3bn, guiding $26bn next quarter (7a8910b599e8, 5c1e70eaa6ce)",
+        "TSMC November revenue +63.5% y/y and about 20 new fabs planned (f460575adffe, 8530e67e0ae0); Dell works through a $132bn AI backlog (af86a6f00317)",
+        "Marvell sees AI growth through 2028 (bcf3f16532cd)",
+        "Against: Nscale pauses a $45bn Anthropic project (38b87d028ec4); Apollo's CEO warns the boom leans on Nvidia beyond chips (1c4697960276)"
+      ],
+      "change": "stronger",
+      "change_note": "+4: two hard data points (Broadcom's guide, TSMC's monthly sales) show demand from cash-paying buyers is still accelerating."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Nscale halts its West Virginia site for lack of funding; CoreWeave, Nebius and Oracle fall (1404a8368f2f, 359c6c72e2d2, 96e15b41c8c7)",
+        "Nvidia's 10-Q warns adverse markets could further constrain neocloud financing (9ff3e62d4452); APLD's Meta site debt priced at 8.5%, junk-grade (7849c9223c8c)",
+        "Core Scientific needs a $1.125bn bridge loan (e9073b2eab45); all neoclouds fail the cash-burn gate (shortlist)",
+        "Against: Canaccord initiates Nebius at Buy, $190 target, stock +6% (4bc157ca2d83, 5d2e7a700343)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: the first major project pause for funding is the break this thesis predicted."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 52,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Micron jumps as the CHIPS Act buyback limit ends (ebb2f7b8a6ee); memory +6.4% on the day",
+        "Western Digital growing sales 64% at 11x earnings (8877923f08ab); STX at 8.4x forward with a 40% operating margin (shortlist)",
+        "Against: Bernstein downgrades Micron, saying prices are near a peak (65a1c1e19bdf); YMTC plans four new fabs (fcb24434c59d); Seagate targets trimmed (2fbb97770dd2)"
+      ],
+      "change": "unchanged",
+      "change_note": "A buyback catalyst offset by a peak-pricing downgrade and new Chinese supply; Micron's Dec 17 results remain the test. Held at 52."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 75,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Insuring Oracle's debt costs twice the 2008-crisis peak (92df11b5be2c)",
+        "Musk: when a company with huge cash flow struggles to borrow, what happens to everyone else? (297110135234)",
+        "Against: Apple and Amazon lead the Magnificent Seven this year (e7e7de3498be); META +0.8% on five days"
+      ],
+      "change": "stronger",
+      "change_note": "+2: Oracle's credit pricing and the Nscale pause show the strain where capex is debt-funded; cash-rich spenders still look fine."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 80,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Fed hikes to 4-4.25% under Warsh, economists split on one to three more (a4b0fd79af2b, 489d4edf1198)",
+        "Semis ETF -9.9% on the month; Bitcoin -34.7% on the month",
+        "Against: stocks erased Fed losses and semis rose 3% (429fcafb2dcf); Sløk says higher rates have not slowed AI investment (09f8db7abc6c)"
+      ],
+      "change": "unchanged",
+      "change_note": "The hike arrived with more to come, but the tape shrugged and the 10-year eased; held at 80."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["compute"],
+      "evidence": [
+        "10-Q says Jensen Huang resigned last month over code-of-conduct violations and returned at a $1 salary, forfeiting ~$189m of awards (026fed0c1568, 1b5afde79f69)",
+        "Filing discloses possible export-control fines and financing risks, and warns of volatility and lawsuits (84f64182d5aa, e249c0df2dc8)",
+        "Against: Munster calls the 10-Q a 'material positive' (305e0225ec5b); NVDA at 8x forward earnings, -45% from its high (21dde61e9399, shortlist)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a CEO resignation over conduct is a key-person event the market had not priced; the low multiple limits further downside."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Nvidia's 10-Q details AI financing risks (1b5afde79f69); Burry probes Nvidia's 'pay-later' arrangements (305e0225ec5b)",
+        "Nscale, Nvidia-backed, cannot fund its build (1404a8368f2f)",
+        "Against: Broadcom's growth comes from hyperscalers and SpaceX paying cash (5c1e70eaa6ce)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: Nvidia's own filing names financing risk and an Nvidia-backed customer ran out of money."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "Broadcom's guide and TSMC's sales offset Nvidia's governance shock; prefer AVGO's cash buyers over NVDA's." },
+    "foundry_equipment": { "stance": "neutral", "note": "TSMC plans ~20 fabs, supportive; Needham cuts LRCX target; CAMT -16.5% on five days." },
+    "memory_storage": { "stance": "neutral", "note": "+6.4% today on Micron's buyback; Bernstein peak call and YMTC supply; Dec 17 Micron results." },
+    "networking_optical": { "stance": "neutral", "note": "+4.1% today but -7.7% on five days; Marvell defends the Lumentum deal." },
+    "servers": { "stance": "underweight", "note": "Dell's $132bn backlog, but thin margins and CLS -11.8% on five days." },
+    "power_nuclear": { "stance": "overweight", "note": "Demand intact; prefer cash-generative IPPs and BWXT (+6.7% on five days) over unfunded SMRs like NuScale." },
+    "grid_electrical": { "stance": "overweight", "note": "GEV sees $250bn of backlog by 2027; Quanta record $63.7bn backlog (1b1cf7d1e3f8)." },
+    "cooling_thermal": { "stance": "overweight", "note": "+17.9% on five days on the Modexus takeout; crowded, so add only on pullbacks like VRT." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Nscale's funding pause; junk-priced debt; all fail the cash-burn gate." },
+    "hyperscalers": { "stance": "underweight", "note": "Oracle CDS above 2008 levels; ORCL -7.3% on five days." },
+    "ai_software": { "stance": "underweight", "note": "Adobe's weak 2027 outlook (184c022ee2ef); -1.8% today." }
+  },
+  "risks": [
+    "Nscale's pause spreads: other neocloud or hyperscaler projects slip and orders to suppliers are cut.",
+    "The Fed hikes again and the 10-year returns above 5%.",
+    "Nvidia's governance disclosure leads to lawsuits, more departures or a regulator response.",
+    "Micron's Dec 17 results confirm Bernstein's peak-pricing call.",
+    "Cooling is crowded after the Modexus takeout and has no second bidder."
+  ],
+  "watch": [
+    "Whether Anthropic or another lender rescues the Nscale project, and neocloud credit spreads.",
+    "Today's CPI print and the 10-year's reaction.",
+    "Broadcom's follow-through after the open and whether it lifts the rest of compute.",
+    "Nvidia's reaction to the 10-Q over a full session.",
+    "Micron's Dec 17 report and memory price commentary."
+  ]
+}

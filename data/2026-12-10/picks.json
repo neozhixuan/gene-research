@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "picks": [
+    { "ticker": "STX", "segment": "memory_storage", "why": "Seagate trades at 8.4x forward earnings with revenue +61% and a 40% operating margin, 53% below its high, and no memory name is on the watchlist. Western Digital's multi-year customer demand supports the memory-priced-as-peak thesis.",
+      "risk": "Bernstein's peak-pricing call proves right and Micron's Dec 17 results confirm falling storage prices.", "thesis_ids": ["memory-supercycle-priced-as-peak", "ai-demand-exceeds-supply"] },
+    { "ticker": "AVGO", "segment": "compute", "why": "Broadcom just grew AI chip revenue 245% to $22.3bn and guided to $26bn, with a 52% operating margin and 16.4x forward earnings after a 36% fall. Its customers pay cash, so it carries the demand thesis without Nvidia's governance or vendor-financing exposure.",
+      "risk": "Hyperscaler capex cuts or customer concentration (one mystery client) reverse the guide.", "thesis_ids": ["ai-demand-exceeds-supply"] }
+  ],
+  "passed_on": [
+    { "ticker": "NVDA", "reason": "Cheap at 8x, but the CEO resignation and export-fine disclosures are unresolved." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin limits the downside cushion." },
+    { "ticker": "ALAB", "reason": "26.6x forward and ~0% FCF yield; no price discipline." },
+    { "ticker": "CAMT", "reason": "Small, no FCF data, and -16.5% on five days without a catalyst." },
+    { "ticker": "MRVL", "reason": "Second compute name; Lumentum deal integration risk and 1% FCF yield." },
+    { "ticker": "PRIM", "reason": "Only overweight-segment name, but revenue -10% and 3% operating margin fail the Buffett test." }
+  ]
+}

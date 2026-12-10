@@ -952,7 +952,7 @@ The 5-day alpha of -6.5% confirms the immediate validity of the bearish technica
 
 <!-- ENTRY_END -->
 
-[2026-12-01 | POWL | Hold | pending]
+[2026-12-01 | POWL | Hold | -8.0% | -6.1% | 5d | resolved:2026-12-09]
 
 DECISION:
 **Rating**: Hold
@@ -965,9 +965,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of -6.1% confirms immediate weakness, though this window is far too short to judge a 3-6 month structural thesis. This sharp drop directly validates the conservative stance of waiting for a confirmed moving average breakout rather than catching a falling knife. Future analyses must incorporate tighter volatility-adjusted stop triggers to protect capital against immediate momentum decay during technical downtrends.
+
 <!-- ENTRY_END -->
 
-[2026-12-01 | VRT | Overweight | pending]
+[2026-12-01 | VRT | Overweight | -8.8% | -6.9% | 5d | resolved:2026-12-09]
 
 DECISION:
 **Rating**: Overweight
@@ -979,6 +982,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of -6.9% reflects immediate downward momentum, though this short window is far too brief to fairly judge a multi-month thesis predicated on long-term AI infrastructure tailwinds. This initial drawdown directly validates the severe technical damage and high volatility cited by the conservative view, showing that our phased entry was too early against prevailing macro friction. Future analyses must enforce stricter momentum confirmation, requiring the price to actually reclaim key moving averages before initiating long exposure in high-ATR names.
 
 <!-- ENTRY_END -->
 
@@ -1125,6 +1131,36 @@ DECISION:
 **Executive Summary**: Maintain a Hold rating on NRG with no capital deployment ahead of upcoming ERCOT regulatory clarity. Keep the 10,000.00 USD portfolio entirely in cash while monitoring the $96.00 support level and the upcoming December 10 regulatory updates.
 
 **Investment Thesis**: The debate presents a clear conflict between compelling valuation metrics—such as a forward P/E of 10.13x against $9.58 forward EPS and $1.38 billion in free cash flow—and substantial structural risks, including a 438.73% debt-to-equity ratio in a 5.01% Treasury yield environment and acute regulatory friction regarding ERCOT data center grid approvals. While the neutral analyst proposed initiating a small starter position near the $96.00 support floor to balance these forces, the conservative analyst's insistence on waiting for concrete regulatory clarity before exposing the portfolio to heavy leverage and a $4.67 ATR volatility profile remains the more prudent stance. Entering a high-beta asset before the December 10 regulatory catalyst is an uncompensated risk, justifying a Hold until the operational and macro uncertainties are resolved.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-10 | STX | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate an incremental, staged exposure in STX using a reduced tranche size to manage the high volatility indicated by the $46.55 ATR. Build the position gradually while monitoring key support above moving averages and overhead resistance over a 3-6 month horizon.
+
+**Investment Thesis**: The bull case wins on valuation disconnect and elite structural earnings power, supported by a forward P/E of 8.36x, operating margins above 40%, and multi-year contract visibility through 2027. Although the conservative analyst correctly highlights severe technical damage with the price trading below the 50 SMA ($624.00) and 200 SMA ($710.12), alongside heavy insider selling, waiting for full textbook confirmation would forfeit the initial value-arbitrage window. Past lessons emphasize that while bottom-fishing carries risks, the underlying fundamental cash generation and early momentum indicators (RSI at 47.33 and positive MACD histogram of +9.06) justify a disciplined, scaled entry rather than total inaction. The thesis would be invalidated if support fails decisively and selling pressure overwhelms the fundamental cash floor.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-10 | AAON | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate long exposure to AAON with a standard 1.0x allocation. Accumulate on pullbacks toward the 10 EMA support level at $82.67 rather than chasing the current breakout near the upper Bollinger Band at $89.95, while managing downside risk with a protective stop-loss placed below the 50 SMA at $76.97 over a 3-6 month time horizon.
+
+**Investment Thesis**: The investment thesis is driven by the powerful secular tailwinds of AAON's BASX segment in the AI and hyperscale data center thermal management super-cycle, which outweigh the near-term concerns of negative free cash flow (-$122.4M) and a rich trailing P/E of 35.41x. While the conservative analyst highlights valid macro friction, including a 5.01% 10-year Treasury yield and heavy resistance near the 200 SMA ($94.69), the aggressive and neutral analysts successfully demonstrate that this cash burn is funding strategic capacity expansions rather than signaling operational distress. Adopting the neutral analyst's balanced perspective, we forego an oversized 1.25x allocation and instead take a standard 1.0x position, utilizing a structured entry at the 10 EMA ($82.67) to mitigate mean-reversion risk following the recent Bollinger Band breakout. This thesis would be invalidated if macroeconomic headwinds or supply chain constraints cause a decisive technical breakdown below structural support at the 50 SMA.
 
 **Price Target**: not provided
 

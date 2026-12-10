@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "session": "US open Thu 10 Dec, 22:30 SGT",
+  "written_at": "2026-12-10T20:30:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The ratings mostly still stand on fundamentals, but tonight's open looks poor for fresh buying: Nasdaq 100 futures were down about 1.2% pre-market after the Fed hike and Nscale's funding pause, with November CPI due at 8:30 ET. Let CPI and the first hour settle before starting any Overweight position.",
+  "what_changed": [
+    "Futures fell before the open: Dow about -0.8%, S&P about -0.75%, Nasdaq 100 about -1.2%, ahead of November CPI (expected 3.7% headline). This touches the 'crowded at high rates' thesis.",
+    "The Fed hiked to 4.00-4.25% on Dec 9 in a 12-0 vote, the rate risk the worldview names.",
+    "Nscale paused its West Virginia data centre on financing; this is the named risk that the pause spreads to supplier orders (grid and cooling names).",
+    "Broadcom beat: revenue +97% to $35.4bn, AI chips $22.3bn, guiding to $38.7bn; shares +3-4% after hours, and Asian chip stocks added about $71bn. That supports the 'demand outruns supply' thesis, though one report flags residual-value guarantee exposure rising from $1.5bn to about $50bn."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 89.95, "since_rated": 0.0, "catalyst": "Earnings 1 Mar", "take": "Re-rated Overweight today; cooling is crowded after Modexus, so wait for a weak open rather than chase." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 195.71, "last_price": 195.0, "since_rated": -0.004, "catalyst": "Earnings 9 Feb", "take": "Rating says Overweight but the worldview rates networking neutral; trust the worldview tonight and hold off." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 336.56, "since_rated": -0.055, "catalyst": "Earnings 2 Feb", "take": "5.5% below the rated price; a reasonable small start after CPI if Nscale doesn't drag grid lower." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 449.47, "last_price": 442.48, "since_rated": -0.016, "catalyst": "Earnings 2 Feb", "take": "Close to the rated price; nothing new, so it can wait for a calmer open." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-11-25", "rated_price": 133.65, "last_price": 143.6, "since_rated": 0.074, "catalyst": "Earnings 28 Jan", "take": "Up 7.4% since rated and its segment is neutral; the agents saw a cheaper price, so don't chase it." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 113.9, "since_rated": -0.023, "catalyst": "Earnings 5 Feb", "take": "Slightly below the rated price; exposed to data-centre build delays like Nscale's, so it's a candidate after CPI, not before." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 640.31, "since_rated": -0.058, "catalyst": "Earnings 18 Feb", "take": "5.8% below the rated price with a record $63.7bn backlog; the best grid entry if the open is weak." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 537.92, "since_rated": 0.0, "catalyst": "Earnings 26 Jan", "take": "New Overweight, but the worldview rates memory neutral and Micron reports Dec 17; I'd trust the worldview and wait for Micron." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 378.56, "since_rated": 0.026, "catalyst": "Earnings 25 Feb", "take": "Up 2.6% since rated; still in range, but use a limit near the rated price." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 413.26, "since_rated": -0.047, "catalyst": "Earnings 28 Jan", "take": "4.7% below the rated price; diversified HVAC cushions a data-centre slowdown, so it's a fair small start after CPI." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01", "rated_price": 187.74, "last_price": 185.03, "since_rated": -0.014, "catalyst": "Earnings 10 Feb", "take": "Rated Overweight four times; most exposed to neocloud funding stress, so wait for the open to show how Nscale is digested." }
+  ],
+  "trust": "Only 32 of 100 ratings are graded so far. Picks rated Buy/Overweight are +0.7% vs QQQ, ahead of the screen-only (-12.2%) and random (-5.6%) baselines, but all picks together are -2.1%, so the edge is thin.",
+  "if_buying": [
+    "Overweight means a small starter position only; don't size up tonight.",
+    "Wait for the 8:30 ET CPI print and the first 30-60 minutes; Nasdaq futures were about -1.2% pre-market.",
+    "Prefer names below their rated price (PWR, ETN, TT); skip KLAC, which is up 7.4%, and STX until Micron reports Dec 17.",
+    "Use limit orders at or below the last close on a volatile open."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, December 10, 2026: Stocks Set to Open Lower as Nscale Pause Rattles AI Trade", "url": "https://eurasiabusinessnews.com/2026/12/10/stock-market-today-december-10-2026-stocks-set-to-open-lower-as-nscale-pause-rattles-ai-trade/" },
+    { "title": "S&P 500 futures at 7,221 as November CPI follows Fed hike, Dec 10", "url": "https://premarketdaily.com/2026/12/10/sp-500-futures-test-7221-as-cpi-arrives-to-settle-the-fed-debate/" },
+    { "title": "Stocks set to open lower: 5 movers to watch before CPI", "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/" },
+    { "title": "Broadcom surges as AI chip growth drives stronger-than-expected outlook", "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html" },
+    { "title": "Asia's AI Chip Stocks Add $71B After Broadcom's AI Beat", "url": "https://fourweekmba.com/ai-asia-chip-stocks-at-the-open-10-dec-after-broadcom-beat" },
+    { "title": "Broadcom Earnings: AI Hardware Guarantee Exposure Forecast to Jump From $1.5B to $50B in One Year", "url": "https://www.techtimes.com/articles/332448/20261210/broadcom-earnings-ai-hardware-guarantee-exposure-forecast-jump-15b-50b-one-year.htm" }
+  ]
+}
