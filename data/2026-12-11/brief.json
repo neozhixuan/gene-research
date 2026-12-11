@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "session": "US open Fri 11 Dec, 22:30 SGT",
+  "written_at": "2026-12-11T20:20:00+08:00",
+  "lean": "wait",
+  "bottom_line": "All 11 Overweight names are below the price they were rated at, and the risk the worldview named first (more project pauses after Nscale hitting grid and cooling suppliers) is now happening. Futures were roughly flat by early morning in New York after falling about 1% overnight, so the selling has paused rather than reversed. Wait for a calmer session before adding.",
+  "what_changed": [
+    "Thursday: S&P -2.9%, Nasdaq -3.0%, Semis ETF -5.1% on Nscale's Anthropic ramp-down, Nvidia's neocloud funding warning and 3.7% November CPI; this hits the 'more project pauses' and 'Fed hikes again' risks.",
+    "Overnight, Nasdaq-100 futures fell 1.2% by about 4am ET, then recovered to roughly flat (+0.1-0.2%) by about 6:30am ET (Bloomberg, Company Chronicle).",
+    "No AI-supplier earnings after Thursday's close; Broadcom's Dec 9 beat is already in the price.",
+    "Grid names (PWR -11.9%, ETN -10.1% since rated) fell hardest on the ramp-down, though the worldview still rates grid overweight."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 82.69, "since_rated": -0.081, "catalyst": "Earnings 1 Mar", "take": "Cooling is now neutral, so the segment view and the rating disagree; trust the worldview and wait." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 195.71, "last_price": 188.07, "since_rated": -0.039, "catalyst": "Earnings 9 Feb", "take": "Held up best and is ahead of QQQ, but the segment is neutral; a small starter is fine only on a calm open." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 319.93, "since_rated": -0.101, "catalyst": "Earnings 2 Feb", "take": "Cheaper than the rated price and the segment is still overweight, but the ramp-down is a direct hit to grid; wait." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 449.47, "last_price": 418.48, "since_rated": -0.069, "catalyst": "Earnings 2 Feb", "take": "Same grid exposure as ETN; wait for the selling to stop." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 136.25, "since_rated": 0.0, "catalyst": "Earnings 28 Jan", "take": "Rated again today at Thursday's close; equipment is neutral and down 14.8% on five days, so only a small starter, with a limit order." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 109.13, "since_rated": -0.064, "catalyst": "Earnings 5 Feb", "take": "Best of the grid names over five days; still wait for the open to settle." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 598.57, "since_rated": -0.119, "catalyst": "Earnings 18 Feb", "take": "Named in the Nscale fallout and the worst since rated; wait." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 504.57, "since_rated": -0.062, "catalyst": "Micron reports 17 Dec", "take": "Micron's Dec 17 results set the tone for memory; wait for them." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 357.98, "since_rated": -0.029, "catalyst": "Earnings 25 Feb", "take": "Overweight segment, cash-generating IPP, held up well; the one name where a small starter fits tonight." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 394.93, "since_rated": -0.089, "catalyst": "Earnings 28 Jan", "take": "Cooling cut to neutral today; trust the worldview over the rating and wait." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-01", "rated_price": 187.74, "last_price": 170.46, "since_rated": -0.092, "catalyst": "Earnings 10 Feb", "take": "Fell 8% on Nvidia's delay warning; cooling is neutral now, so wait." }
+  ],
+  "trust": "34 ratings graded so far. Buy/Overweight ratings average -1.7% vs QQQ, ahead of the no-AI screen (-13.9%) and random picks (-7.3%) and the equal-weight universe (-3.4%), but behind QQQ itself; all 103 picks average -4.4% vs QQQ.",
+  "if_buying": [
+    "Overweight means a small starter position only; no full positions tonight.",
+    "If anything, TLN or ANET, the two that held up best; skip cooling while it is rated neutral.",
+    "Use limit orders: VIX is 25 and the open could swing either way.",
+    "Wait for Micron on Dec 17 before adding STX."
+  ],
+  "sources": [
+    { "title": "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday" },
+    { "title": "Before the bell: Oil sinks 5% and US futures steady after a global chip rout", "url": "https://thecompanychronicle.com/story/before-the-bell-december-11-2026" },
+    { "title": "Stock Market Today, Dec. 11: AI Concerns and Rising Rates Rattle Investors - TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors" }
+  ]
+}

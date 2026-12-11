@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "picks": [
+    {
+      "ticker": "NVDA",
+      "segment": "compute",
+      "why": "At 7.5x forward earnings with a 66% operating margin and 103% revenue growth, the stock is 48% off its high and prices in much of the governance and financing risk. Compute has no watchlist coverage, and cash-paying hyperscaler demand still supports the ai-demand-exceeds-supply thesis.",
+      "risk": "Further governance fallout, export fines, or neocloud partner defaults on vendor-financed orders cut earnings faster than the multiple already assumes.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "nvidia-key-person-and-export-risk", "vendor-financed-ai-demand"]
+    },
+    {
+      "ticker": "LRCX",
+      "segment": "foundry_equipment",
+      "why": "Lam trades at 14.5x forward with a 37% operating margin and 54% revenue growth, 59% off its high after a 16% weekly drop that Citi sees as 88% upside. TSMC's fab plans and memory capex give it demand from cash-rich buyers rather than leveraged neoclouds.",
+      "risk": "If OpenAI's demand stall feeds into foundry and memory capex cuts in 2027, equipment orders fall and the low multiple is a trap.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "memory-supercycle-priced-as-peak"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "DELL", "reason": "Servers underweight; 11% op margin on a debt-sensitive buyer base." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% op margin." },
+    { "ticker": "ALAB", "reason": "24.8x forward with ~0% FCF yield; least downside protection." },
+    { "ticker": "MRVL", "reason": "Compute already taken by NVDA, which is cheaper on every metric." },
+    { "ticker": "CAMT", "reason": "Small cap, -20.4% on five days, no FCF data; LRCX is the higher-quality equipment pick." },
+    { "ticker": "LITE", "reason": "~0% FCF yield; networking sold off hardest." }
+  ]
+}

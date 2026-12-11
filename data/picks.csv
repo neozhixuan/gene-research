@@ -99,3 +99,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-10,STX,new,memory_storage,537.92,653.69,435.76,Overweight,Buy,Overweight
 2026-12-10,AAON,recheck,cooling_thermal,89.95,653.69,435.76,Overweight,Buy,Overweight
 2026-12-10,AVGO,new,compute,316.37,653.69,435.76,,,
+2026-12-11,NVDA,new,compute,125.57,632.6,413.49,Hold,Hold,Underweight
+2026-12-11,KLAC,recheck,foundry_equipment,136.25,632.6,413.49,Overweight,Buy,Overweight
+2026-12-11,LRCX,new,foundry_equipment,177.87,632.6,413.49,,,

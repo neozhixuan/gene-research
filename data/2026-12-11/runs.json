@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "NVDA",
+    "segment": "compute",
+    "kind": "new"
+  },
+  {
+    "ticker": "KLAC",
+    "segment": "foundry_equipment",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "LRCX",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

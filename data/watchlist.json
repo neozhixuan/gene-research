@@ -227,6 +227,11 @@
         "date": "2026-11-25",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-11",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },
@@ -246,16 +251,16 @@
   },
   "LRCX": {
     "segment": "foundry_equipment",
-    "added": "2026-11-26",
+    "added": "2026-12-11",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-26",
+        "date": "2026-12-11",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-26",
+    "dropped": "2026-12-11",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "MRVL": {
@@ -321,16 +326,16 @@
   },
   "NVDA": {
     "segment": "compute",
-    "added": "2026-11-10",
+    "added": "2026-12-11",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-10",
-        "rating": null,
+        "date": "2026-12-11",
+        "rating": "Hold",
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-11",
+    "dropped": "2026-12-11",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "NVT": {
