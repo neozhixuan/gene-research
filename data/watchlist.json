@@ -21,6 +21,18 @@
       }
     ]
   },
+  "ALAB": {
+    "segment": "networking_optical",
+    "added": "2026-12-14",
+    "status": "active",
+    "checks": [
+      {
+        "date": "2026-12-14",
+        "rating": "Overweight",
+        "kind": "new"
+      }
+    ]
+  },
   "AMAT": {
     "segment": "foundry_equipment",
     "added": "2026-11-13",
@@ -265,16 +277,16 @@
   },
   "MRVL": {
     "segment": "compute",
-    "added": "2026-11-20",
+    "added": "2026-12-14",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-20",
+        "date": "2026-12-14",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-20",
+    "dropped": "2026-12-14",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "MTZ": {
@@ -514,6 +526,11 @@
       },
       {
         "date": "2026-12-01",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-14",
         "rating": "Overweight",
         "kind": "recheck"
       }

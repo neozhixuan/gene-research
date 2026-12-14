@@ -102,3 +102,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-11,NVDA,new,compute,125.57,632.6,413.49,Hold,Hold,Underweight
 2026-12-11,KLAC,recheck,foundry_equipment,136.25,632.6,413.49,Overweight,Buy,Overweight
 2026-12-11,LRCX,new,foundry_equipment,177.87,632.6,413.49,,,
+2026-12-14,ALAB,new,networking_optical,187.07,640.57,427.03,Overweight,Buy,Overweight
+2026-12-14,VRT,recheck,cooling_thermal,172.29,640.57,427.03,Overweight,Buy,Overweight
+2026-12-14,MRVL,new,compute,148.86,640.57,427.03,,,
