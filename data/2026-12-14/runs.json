@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "ALAB",
+    "segment": "networking_optical",
+    "kind": "new"
+  },
+  {
+    "ticker": "VRT",
+    "segment": "cooling_thermal",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "MRVL",
+    "segment": "compute",
+    "kind": "new"
+  }
+]

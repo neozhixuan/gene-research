@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "ticker": "ALAB",
+      "segment": "networking_optical",
+      "why": "Revenue is up 154% with a 26% operating margin, and management sees no change in demand as Scorpio X passes a $1bn run rate, mostly sold to funded hyperscalers. At 25.8x forward earnings and 62% off its high, it is the cleanest play on the funded-buyers thesis in an overweight segment where the watchlist holds only ANET.",
+      "risk": "Free-cash-flow yield is about zero and the multiple is the highest on the shortlist, so a capex slowdown at hyperscalers would compress both earnings and the multiple.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "MRVL",
+      "segment": "compute",
+      "why": "Revenue is up 52% with an 18% operating margin at 17.2x forward earnings, 55% off its high, and it rose today on a market that rewards custom silicon for hyperscalers. The watchlist has no compute exposure, and Marvell's customers are the cash-rich buyers, not neoclouds.",
+      "risk": "Custom-chip demand is concentrated in a few hyperscalers, so one program loss or a 2027 capex cut would hit revenue hard.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "LITE", "reason": "Cheaper at 14.3x, but it is in the same segment as ALAB, and ALAB has fresh demand evidence." },
+    { "ticker": "DELL", "reason": "Cheapest at 8.6x, but servers are underweight and Dell itself says unit sales are falling." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin and -37% vs the 200-day average." },
+    { "ticker": "CAMT", "reason": "No free-cash-flow data and equipment is the weakest chip segment this week (-14.4%)." },
+    { "ticker": "PRIM", "reason": "Revenue is shrinking (-10%) and the operating margin is 3%, which fails the Buffett test." },
+    { "ticker": "NOW", "reason": "ai_software is underweight despite its 7% FCF yield." }
+  ]
+}

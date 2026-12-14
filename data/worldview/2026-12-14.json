@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-14",
+  "previous": "2026-12-11",
+  "headline": "Semis bounced 3.3% into Oracle's earnings and a week of central-bank decisions, but neoclouds fell another 6.2% as Nscale paused its Anthropic campus and CoreWeave was cut from the Nasdaq-100. The market now splits AI by who can pay for it.",
+  "regime": "A relief bounce inside a correction: Nasdaq +1.1% and Semis ETF +3.3% on the day, but still -7.0% and -14.9% on the month, with VIX stuck at 23.3 and the dollar near a 21-month high (e41d325fd1ed). The 10-year eased to 4.88%. The split is stark: compute +3.8% and networking +3.2%, while datacenter_neocloud fell 6.2% (-24.2% on the month) and servers 2.7%. Capital is moving toward fully financed buyers and the suppliers they pay, and away from anything that needs new credit (46aa132b8c12, fc8fec705f27). Slok and Rosenberg both expect AI capex to slow in 2027 (e87f6af89b96, b9d67b53429d).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 69,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Jefferies credits SpaceX's 21% share of non-China AI capacity in 2027 to how fast it can bring power online (dd7a4e31fc8e)",
+        "Carrier's data-centre orders up 300% (93beb3e8d0e7); Vertiv raises its dividend 60% (c94fd9626ef0); MOD +77% on five days",
+        "Against: Constellation at a one-year low (9e7251dcf032), Caterpillar half its high on worries about debt-funded data centres (499daea00484); power_nuclear -8.2% and grid -7.0% on five days"
+      ],
+      "change": "weaker",
+      "change_note": "-3: cooling orders confirm demand, but power and grid names keep falling as investors price fewer funded projects in 2027."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 58,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Astera Labs sees no meaningful change in demand and Scorpio X past a $1bn run rate, constrained by supply (e08d9fde0750, f0dca95f17a7)",
+        "Dell: fewer servers, but more DRAM and NAND in each (23e37ff184fb)",
+        "Against: Slok says the build-out will slow next year (e87f6af89b96); Rosenberg says the market is pricing a capex downgrade (b9d67b53429d)"
+      ],
+      "change": "unchanged",
+      "change_note": "Supplier demand checks are steady and macro forecasts are softer, so the two cancel out. Held at 58."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 97,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Nscale pauses the campus behind its $45bn Anthropic deal until it finds financing (fc8fec705f27); CoreWeave removed from the Nasdaq-100 (282ee1fed3ed)",
+        "Nebius faces an investigation over its $40bn contracted-revenue claim (f13eb39fcedc); Chamath expects AI borrowers to pay 11-15% (125a86f47b0b)",
+        "Segment -6.2% on the day on a green tape; APLD -26.4% on five days. Against: DLR still sees double-digit FFO growth (dcaac4189fab)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: neoclouds fell even as semis bounced, and a disclosure probe adds to the funding stress."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 47,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Dell: more DRAM and NAND in each server even as unit sales fall (23e37ff184fb); MU +4.1% on five days",
+        "Against: BofA 'would not be surprised' by a 40-50% fall in memory spot prices over three to four months (3e17e9dbb4b0); SNDK -16.5% on five days"
+      ],
+      "change": "weaker",
+      "change_note": "-5: a major bank now forecasts a sharp drop in spot prices ahead of Micron's Dec 17 report."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 72,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Oracle has lost half its value this year on cash flow despite a booming cloud business, and reports today (730efd0b9bf5)",
+        "Microsoft under scrutiny as OpenAI reportedly missed Q4 targets (cbbf483b6ff0)",
+        "Against: Alphabet 'fully financed' (46aa132b8c12); business shifting to Amazon, Alphabet and Microsoft (fc8fec705f27); META +9.8% on five days"
+      ],
+      "change": "weaker",
+      "change_note": "-4: the market is splitting Oracle from cash-rich hyperscalers, which now look like winners from the neocloud squeeze."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 84,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Hartnett wants rate cuts and a deeper selloff before buying (f2d6ddd79cac); a rare Nasdaq-100 bear-market pattern has appeared (9d42f93f3e78)",
+        "Big funds step back before a record $7.7tn options expiry (db0575f6bb93); dollar near a 21-month high (e41d325fd1ed)",
+        "Against: Wilson sees a second 'fat pitch' as 2-year yields fall (0cb6bb02508f); 10-year eased to 4.88%"
+      ],
+      "change": "weaker",
+      "change_note": "-1: yields eased and semis bounced, but the bounce is small against a -14.9% month."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 84,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Nvidia discloses up to $118bn of financial guarantees, $105bn tied to OpenAI infrastructure (14da23652164)",
+        "Evercore cuts NVDA's target to $151 on neocloud financing risk (37f72db93cfc, 2451432399f5); Broadcom has 10GW riding on OpenAI (cbbf483b6ff0)",
+        "Against: Ackman says AI business will flow to the giants, which can fund themselves (95510eed2895)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: the size of Nvidia's guarantees is now quantified, and analysts are cutting targets on it."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Chamath: SpaceX and Alphabet are fully financed, the neoclouds are not (46aa132b8c12); Kantrowitz expects AI business to move to the bigger companies (fc8fec705f27)",
+        "Astera Labs, which sells to hyperscalers, sees steady demand (f0dca95f17a7); AVGO +10.6% and META +9.8% on five days while neoclouds -12.4%"
+      ],
+      "change": "new",
+      "change_note": "New: today's split between funded and leveraged buyers is the clearest signal on the tape. Suppliers to cash-rich buyers hold their orders."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute"],
+      "evidence": [
+        "Lutnick testifies on Nvidia this week (6a4c8eddcd16); Sacks warns that open models are 'an endangered species in Washington' (4f900bdbf3f8)",
+        "Against: NVDA has lost more than 40% since mid-September (d2cbc66a68f9) and its live risk is now financing, not governance"
+      ],
+      "change": "retired",
+      "change_note": "Retired: Monday's sketch from the digest alone did not produce this thesis. It survived only by being carried forward. Nvidia's live risk is now its guarantees, which vendor-financed-ai-demand covers."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+3.8% bounce; AVGO +10.6% on five days, NVDA -8.1% on financing guarantees; MRVL climbing (a6ecb89ee298)." },
+    "foundry_equipment": { "stance": "neutral", "note": "-6.1% on five days; CoWoS and EMIB packaging demand grows (3dbcc1613c72) but CAMT -14.4%." },
+    "memory_storage": { "stance": "neutral", "note": "BofA warns of a 40-50% fall in spot prices; Micron's Dec 17 report decides it." },
+    "networking_optical": { "stance": "overweight", "note": "Raised: ALAB demand steady at a $1bn+ run rate and COHR +4.7%; sells mostly to funded hyperscalers." },
+    "servers": { "stance": "underweight", "note": "Dell says unit sales are falling, DELL -15.3% on five days; thin margins." },
+    "power_nuclear": { "stance": "neutral", "note": "Cut from overweight: CEG at a one-year low, Cameco production setback (8f02523de937), SMR -23% on five days." },
+    "grid_electrical": { "stance": "overweight", "note": "-7.0% on five days, but backlogs intact; permitting relief helps PWR (e1990e3fef39); MasTec adds debt (9a6e662d99d7)." },
+    "cooling_thermal": { "stance": "neutral", "note": "Orders strong (Carrier +300%, VRT dividend +60%) but MOD +77% is a takeout and the segment is crowded." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "-6.2% on a green day; Nscale paused, CoreWeave out of the Nasdaq-100, Nebius under investigation." },
+    "hyperscalers": { "stance": "neutral", "note": "Raised from underweight: funded names gain share (META +9.8%); Oracle's cash flow is the exception, reporting today." },
+    "ai_software": { "stance": "underweight", "note": "-3.6% today; Datadog -5.2%, CRWD -13.4% on five days." }
+  },
+  "risks": [
+    "Oracle's results confirm cash burn and debt strain, dragging the whole capex chain.",
+    "Central banks stay hawkish this week and the dollar keeps rising, tightening AI credit further.",
+    "Micron's Dec 17 results or guidance confirm BofA's call for falling spot prices.",
+    "The record options expiry this week amplifies the move in either direction.",
+    "More paused campuses like Nscale's cut orders at grid, cooling and server suppliers."
+  ],
+  "watch": [
+    "Oracle's earnings tonight: free cash flow, capex guide and OpenAI backlog.",
+    "Whether the semis bounce holds through the central-bank decisions and US inflation data this week.",
+    "Micron's Dec 17 report: memory pricing and guidance.",
+    "Lutnick's testimony on Nvidia and any export-rule change.",
+    "Anthropic's Dec 15 share unlock and any financing news for Nscale's paused campus."
+  ]
+}
