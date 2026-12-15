@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "session": "US open Tue 15 Dec, 22:30 SGT",
+  "written_at": "2026-12-15T20:20:00+08:00",
+  "lean": "small",
+  "bottom_line": "The ratings mostly hold, but only as small starter positions: futures are up 0.4-0.7% after Oracle's beat, yet Monday's 1.1% drop and the failed semis bounce put the S&P back in correction. The Fed decision and Micron's Thursday report, both named risks, are still ahead, so the cheap thing tonight is patience on size.",
+  "what_changed": [
+    "S&P and Nasdaq futures up 0.4-0.7% before the open on Oracle's beat; the S&P closed Monday 10.7% below its October record. PPI lands at 8:30 ET (21:30 SGT) (Yahoo Finance, Company Chronicle).",
+    "Oracle's after-hours gain narrowed to about 1-3% as remaining performance obligations fell to $638bn from $664bn; it says no new financing before fiscal 2030. Touches hyperscaler-capex-squeezes-cash-flow (Longbridge, BigGo).",
+    "Asian and European shares fell, so the US bounce is not echoed abroad; this fits the crowded-trade thesis (ai-trade-crowded-at-high-rates).",
+    "No AI-supplier earnings after Monday's close; Micron reports after the close Thursday, the worldview's memory risk (Futu)."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 82.27, "since_rated": -0.085, "catalyst": "Earnings 1 Mar", "take": "Down 8.5% since rated and the segment is only neutral; the rating and worldview disagree, so trust the worldview and wait." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 184.34, "since_rated": -0.015, "catalyst": "Earnings 9 Feb", "take": "Fresh rating near the rated price in an overweight segment; a small start is consistent with it." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 189.23, "since_rated": 0.0, "catalyst": "Earnings 9 Feb", "take": "Re-rated Overweight for the fourth time today; one of the more consistent names, small start fits." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 249.96, "since_rated": 0.0, "catalyst": "Earnings 11 Mar", "take": "New today at the rated price; small position only, it is a first rating with no history." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 317.45, "since_rated": -0.108, "catalyst": "Earnings 2 Feb", "take": "Down 10.8% since rated; cheaper but the tape is still falling, so scale in rather than fill at the open." },
+    { "ticker": "HUBB", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-02", "rated_price": 449.47, "last_price": 423.76, "since_rated": -0.057, "catalyst": "Earnings 2 Feb", "take": "Down 5.7%, in line with QQQ; rating in an overweight segment still stands for a small start." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 135.3, "since_rated": -0.007, "catalyst": "Earnings 28 Jan", "take": "Segment only neutral and exposed to Micron and NDAA China risk this week; wait until after Thursday." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 109.32, "since_rated": -0.062, "catalyst": "Earnings 5 Feb", "take": "Dividend raised Monday; down 6.2% since rated, small start reasonable." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 589.16, "since_rated": -0.133, "catalyst": "Earnings 18 Feb", "take": "Worst since rated (-13.3%, -8.2% vs QQQ); the rating has not been confirmed by the tape, so keep it very small or wait." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 525.71, "since_rated": -0.023, "catalyst": "Earnings 26 Jan", "take": "Neutral segment and Micron reports Thursday; wait for that read on memory pricing." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 367.98, "since_rated": -0.002, "catalyst": "Earnings 25 Feb", "take": "Flat since rated and ahead of QQQ, but power is only neutral; small at most." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 396.24, "since_rated": -0.086, "catalyst": "Earnings 28 Jan", "take": "Down 8.6% in a neutral segment; rating and worldview disagree, trust the worldview and wait." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 170.58, "since_rated": -0.01, "catalyst": "Earnings 10 Feb", "take": "Five straight Overweights and half off its high, but the segment is neutral and crowded; small at most." }
+  ],
+  "trust": "38 ratings are graded so far. Buy/Overweight picks average -0.9% vs QQQ, behind QQQ itself but well ahead of the screen's #1 (-11.8%), a random shortlist pick (-6.1%) and SMH (-6.5%).",
+  "if_buying": [
+    "Overweight means a small starter position, not full size; tonight favours the overweight segments (networking, grid): ALAB, ANET, CIEN, HUBB, NVT.",
+    "Wait on KLAC and STX until Micron reports Thursday, and on AAON and TT where the segment view disagrees with the rating.",
+    "PPI prints at 21:30 SGT, an hour before the open; use limit orders near Monday's close rather than chasing a futures-led gap."
+  ],
+  "sources": [
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html" },
+    { "title": "Before the bell: Futures rise 0.4% as Asia and Europe slide, PPI due at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-15-2026" },
+    { "title": "After-Hours Surge! Oracle Reports Strong Quarterly Results, Announces No New Financing Before Fiscal 2030", "url": "https://longbridge.com/en/news/308733616" },
+    { "title": "Oracle Cloud Infrastructure Revenue Surges 146%; shares swing higher after hours", "url": "https://finance.biggo.com/news/b2977046-f6fb-4838-bceb-b20e2420ef3f" },
+    { "title": "U.S. stock index futures edge higher; AI supply chain earnings take center stage", "url": "https://news.futunn.com/en/post/1007303059/us-stock-index-futures-edge-higher-ai-supply-chain-earnings" }
+  ]
+}

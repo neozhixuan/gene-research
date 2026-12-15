@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "CIEN",
+    "segment": "networking_optical",
+    "kind": "new"
+  },
+  {
+    "ticker": "ANET",
+    "segment": "networking_optical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "AMAT",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

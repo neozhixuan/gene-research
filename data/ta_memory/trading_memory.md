@@ -1060,7 +1060,7 @@ The -5.8% alpha against SPY over this 5-day window reflects a poor immediate ent
 
 <!-- ENTRY_END -->
 
-[2026-12-04 | TT | Overweight | pending]
+[2026-12-04 | TT | Overweight | -2.3% | +1.0% | 5d | resolved:2026-12-14]
 
 DECISION:
 **Rating**: Overweight
@@ -1073,9 +1073,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The +1.0% alpha relative to the S&P 500 validates the decision to lean into the stock's relative strength, though the five-day window is far too short to judge the multi-month structural thesis. This brief outperformance supports the view that the underlying fundamental demand remains resilient even as absolute prices face macro-driven volatility. Future entries should prioritize waiting for a confirmed breakout above the 50-day SMA to avoid the initial whipsaw of entering near overhead technical resistance.
+
 <!-- ENTRY_END -->
 
-[2026-12-04 | ETN | Overweight | pending]
+[2026-12-04 | ETN | Overweight | -3.3% | +0.0% | 5d | resolved:2026-12-14]
 
 DECISION:
 **Rating**: Overweight
@@ -1087,6 +1090,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of 0.0% relative to the S&P 500 indicates the directional call was neutral in the short term, though this window is too brief to judge the multi-month thesis. This flat performance neither supports nor undercuts the long-term secular growth story, as the stock simply mirrored broader market volatility. Future analyses should prioritize entry timing by waiting for the price to reclaim the 50-day moving average rather than initiating positions while the stock is in a confirmed downtrend.
 
 <!-- ENTRY_END -->
 
@@ -1235,6 +1241,36 @@ DECISION:
 **Investment Thesis**: The investment thesis is driven by VRT's undeniable fundamental strength, highlighted by robust TTM free cash flow of $2.96 billion, a high ROE of 46.57%, an attractive PEG ratio of 0.49, and a recent 60% dividend increase signaling internal confidence. While the conservative analyst correctly flags severe technical headwinds with the stock trading below moving averages and high macro financing friction, the market has largely overcorrected, creating an oversold entry point. By adopting the neutral analyst's recommendation to reduce the initial entry size to 20-25% instead of a full 50% tranche, we appropriately respect the high volatility (ATR 14.50) and bearish institutional sentiment while maintaining exposure to the multi-year secular AI infrastructure tailwind. This thesis would be invalidated if the stock breaks decisively below the 147.82 stop-loss level, confirming prolonged demand destruction and sustained institutional distribution.
 
 **Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-15 | CIEN | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a scaled position in CIEN with a reduced initial size of 2% of the portfolio to manage high volatility and ongoing technical downtrends. Maintain a strict stop-loss at 226.15 and scale into the remaining target allocation only after the stock demonstrates sustained support and stabilization. The time horizon is 3-6 months.
+
+**Investment Thesis**: The investment thesis is driven by a compelling fundamental valuation anchored by a 13.60 forward P/E, a fortress balance sheet with a 3.37 current ratio, and a massive $10.9 billion backlog benefiting from the AI networking supercycle. While the conservative and neutral analysts correctly highlight genuine headwinds—including a confirmed technical downtrend below moving averages, high customer concentration, and macro pressure from 4.88% Treasury yields—the aggressive and neutral perspectives successfully demonstrate that the current price adequately discounts these near-term margin compressions. Lessons from prior decisions emphasize the importance of avoiding aggressive all-in entries during confirmed downtrends, justifying a scaled approach rather than full initial sizing. The thesis would be invalidated if structural pricing power deteriorates permanently or if the 226.15 support level fails alongside a broader macro liquidity squeeze.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-15 | ANET | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a measured Overweight position in ANET by scaling in through a split allocation of 25% total portfolio exposure, beginning with an initial tranche near the $189.23 support zone. Maintain strict risk management with a stop-loss set near the 200-day SMA ($172.38) and target a 3-6 month time horizon to capture multi-year AI infrastructure growth.
+
+**Investment Thesis**: The investment thesis is driven by ANET's dominant structural positioning as the backbone of the AI Ethernet transition, supported by elite operating margins near 40%, a reasonable GARP valuation with a PEG ratio of 1.17, and a constructive technical configuration holding above key moving averages. While the conservative and neutral risk analysts rightly highlight risks such as heavy insider liquidation, a high beta of 1.60, an 11.63 ATR volatility, and macro pressure from a 4.88% 10-year Treasury yield, these near-term headwinds are outweighed by the multi-year secular tailwinds in data center and hyperscaler infrastructure spend. To reconcile the conflicting perspectives, we adopt the neutral analyst's hybrid scaling approach rather than an aggressive all-in buy, mitigating volatility and insider liquidation risks through phased entry tranches and a disciplined stop-loss just below the 200-day SMA. The thesis would change to bearish if the stock breaks decisively below its 200-day moving average and invalidates the multi-year support structure.
+
+**Price Target**: 270.0
 
 **Time Horizon**: 3-6 months
 

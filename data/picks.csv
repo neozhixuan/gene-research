@@ -105,3 +105,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-14,ALAB,new,networking_optical,187.07,640.57,427.03,Overweight,Buy,Overweight
 2026-12-14,VRT,recheck,cooling_thermal,172.29,640.57,427.03,Overweight,Buy,Overweight
 2026-12-14,MRVL,new,compute,148.86,640.57,427.03,,,
+2026-12-15,CIEN,new,networking_optical,249.96,631.8,414.88,Overweight,Buy,Overweight
+2026-12-15,ANET,recheck,networking_optical,189.23,631.8,414.88,Overweight,Buy,Overweight
+2026-12-15,AMAT,new,foundry_equipment,297.27,631.8,414.88,,,

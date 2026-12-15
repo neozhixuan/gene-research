@@ -35,21 +35,16 @@
   },
   "AMAT": {
     "segment": "foundry_equipment",
-    "added": "2026-11-13",
+    "added": "2026-12-15",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-13",
-        "rating": "Overweight",
+        "date": "2026-12-15",
+        "rating": null,
         "kind": "new"
-      },
-      {
-        "date": "2026-11-30",
-        "rating": "Hold",
-        "kind": "recheck"
       }
     ],
-    "dropped": "2026-11-30",
+    "dropped": "2026-12-15",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "ANET": {
@@ -69,6 +64,11 @@
       },
       {
         "date": "2026-12-02",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-15",
         "rating": "Overweight",
         "kind": "recheck"
       }
@@ -104,17 +104,15 @@
   },
   "CIEN": {
     "segment": "networking_optical",
-    "added": "2026-11-30",
-    "status": "dropped",
+    "added": "2026-12-15",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-30",
-        "rating": null,
+        "date": "2026-12-15",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-11-30",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "CLS": {
     "segment": "servers",

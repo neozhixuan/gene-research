@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "picks": [
+    {
+      "ticker": "CIEN",
+      "segment": "networking_optical",
+      "why": "Ciena trades at 13.6x forward earnings, 61% off its high, with revenue up 33% and a 15% operating margin. Its optical gear sells mainly to hyperscalers and carriers that can pay, which fits the funded-buyers thesis in an overweight segment.",
+      "risk": "A 2027 hyperscaler capex cut or an optics price war would compress growth faster than the low multiple implies.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "AMAT",
+      "segment": "foundry_equipment",
+      "why": "Applied Materials earns a 33% operating margin on revenue up 53% and trades at 11.9x forward earnings, 60% off its high. It sells to TSMC, Samsung and memory makers that fund capacity from cash, so it is a lower-credit-risk way to own the build-out.",
+      "risk": "NDAA China restrictions or a memory capex cut after Micron's Dec 17 report would hit orders.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "funded-buyers-take-share"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "SNDK", "reason": "2.4x forward P/E signals the market expects peak earnings; wait for Micron's Dec 17 pricing read." },
+    { "ticker": "DELL", "reason": "Servers underweight; falling unit sales and 11% operating margin." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin." },
+    { "ticker": "CAMT", "reason": "Same segment as AMAT, smaller and no FCF data; -12.5% on five days." },
+    { "ticker": "LITE", "reason": "Pending Marvell acquisition makes it a deal-spread trade, not a fundamentals pick." },
+    { "ticker": "PRIM", "reason": "Revenue -10% and 3% operating margin despite the overweight segment." }
+  ]
+}
