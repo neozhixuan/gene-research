@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "picks": [
+    {
+      "ticker": "POWL",
+      "segment": "grid_electrical",
+      "why": "Powell makes the switchgear that data centres and utilities wait for, growing revenue 33% at a 21% operating margin with a 6% FCF yield, at 15x forward earnings. It is 56% off its high and fell 8.2% in five days while GEV and Eaton backlogs keep confirming the grid bottleneck.",
+      "risk": "Small cap with thin coverage (4 analysts): if utilities or Texas-style load caps slow data-centre hookups, orders could roll over fast.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "SNDK",
+      "segment": "memory_storage",
+      "why": "At 2.3x forward earnings with a 12% FCF yield and 73% operating margin, Sandisk is priced for the cycle to end, while Omdia sees DRAM prices up another 30% in 2027 and demand ahead of supply. It is 72% off its high, so the price already limits much of the downside, and memory covers only STX on the watchlist.",
+      "risk": "If Micron's Dec 17 guide shows NAND prices rolling over, today's earnings are the peak and 2.3x is not cheap.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Foundry equipment is neutral and -11.5% on the month; 2% FCF yield is thin." },
+    { "ticker": "CLS", "reason": "Servers underweight; 8% operating margin." },
+    { "ticker": "DELL", "reason": "Servers underweight; -10.6% on five days on thin margins." },
+    { "ticker": "CAMT", "reason": "No FCF data and foundry tools lack a catalyst." },
+    { "ticker": "LITE", "reason": "Overweight segment but ~0% FCF yield; watchlist already holds three optical names." },
+    { "ticker": "PRIM", "reason": "Revenue shrinking 10% with a 3% operating margin." }
+  ]
+}

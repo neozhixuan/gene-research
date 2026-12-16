@@ -108,3 +108,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-15,CIEN,new,networking_optical,249.96,631.8,414.88,Overweight,Buy,Overweight
 2026-12-15,ANET,recheck,networking_optical,189.23,631.8,414.88,Overweight,Buy,Overweight
 2026-12-15,AMAT,new,foundry_equipment,297.27,631.8,414.88,,,
+2026-12-16,POWL,new,grid_electrical,149.27,631.8,414.88,Overweight,Buy,Overweight
+2026-12-16,HUBB,recheck,grid_electrical,411.92,631.8,414.88,Hold,Hold,Hold
+2026-12-16,SNDK,new,memory_storage,86.2,631.8,414.88,,,

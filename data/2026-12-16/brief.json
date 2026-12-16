@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "session": "US open Wed 16 Dec, 22:30 SGT",
+  "written_at": "2026-12-16T20:10:00+08:00",
+  "lean": "small",
+  "bottom_line": "The ratings mostly still hold: futures are up about 0.7% (Nasdaq ~1%) as the AI trade recovers, and most names trade below where they were rated. But November PPI kept rate-hike bets alive and Micron reports Thursday, so start small rather than at full size.",
+  "what_changed": [
+    "Futures rebound: S&P +0.7%, Nasdaq-100 +1.1% early Wednesday, led by chips after Trump praised Nvidia's Huang; the Dow closed Tuesday down for the year.",
+    "November PPI fell but stayed elevated, keeping hike bets alive. This is the worldview's Fed risk and the crowding thesis.",
+    "Retail sales come out before the open today; Micron reports and Nvidia testifies Thursday. The Micron guide is a named risk for STX and KLAC.",
+    "Reports that Nscale stopped building after financing delays (date unclear) add to the neocloud-stress thesis; none of the names below are neoclouds."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 82.27, "since_rated": -0.085, "catalyst": "Earnings 1 Mar", "take": "8.5% below the rated price, but cooling is neutral (crowded); trust the segment view, keep it small." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 184.34, "since_rated": -0.015, "catalyst": "Earnings 9 Feb", "take": "Overweight segment and near the rated price; it should get a lift from the chip-led futures bounce." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 189.23, "since_rated": 0.0, "catalyst": "Earnings 9 Feb", "take": "Rated Overweight four times in a row, in an overweight segment; the cleanest of the networking names." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 249.96, "since_rated": 0.0, "catalyst": "Earnings 11 Mar", "take": "Fresh rating at yesterday's price; fine for a small start." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 317.45, "since_rated": -0.108, "catalyst": "Earnings 2 Feb", "take": "11% below the rated price and just launched its solid-state transformer; the thesis holds, the price is better." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 135.3, "since_rated": -0.007, "catalyst": "Earnings 28 Jan", "take": "Segment is neutral and Micron's capex guide comes Thursday; better to wait until after that." },
+    { "ticker": "NVT", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 116.56, "last_price": 109.32, "since_rated": -0.062, "catalyst": "Earnings 5 Feb", "take": "6% below the rated price, overweight segment; a reasonable small add." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 149.27, "since_rated": 0.0, "catalyst": "Earnings 2 Feb", "take": "New today. The price used is Monday's close (Tuesday's bar was missing), and the stock is thinly covered and volatile, so use a limit order." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 589.16, "since_rated": -0.133, "catalyst": "Earnings 18 Feb", "take": "13% below the rated price and the worst against QQQ; the backlog story is intact, but this drop needs watching." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 525.71, "since_rated": -0.023, "catalyst": "Micron reports 17 Dec; own earnings 26 Jan", "take": "Memory is neutral and Micron decides the segment Thursday; wait for it." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 367.98, "since_rated": -0.002, "catalyst": "Earnings 25 Feb", "take": "Power is neutral after Texas cut 11 GW of data-centre load; the segment view is the more cautious one, so keep it small." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 396.24, "since_rated": -0.086, "catalyst": "Earnings 28 Jan", "take": "9% below the rated price; segment neutral, but the balance sheet is strong. Small only." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 170.58, "since_rated": -0.01, "catalyst": "Earnings 10 Feb", "take": "Rated Overweight five times, but cooling is neutral and crowded; the ratings and the segment view disagree, so stay small." }
+  ],
+  "trust": "Only 40 ratings are graded so far. Picks rated Buy/Overweight average -0.9% vs QQQ, which beats the no-AI screen (-11.5%), a random shortlist pick (-6.0%) and SMH (-6.3%), but still trails QQQ itself.",
+  "if_buying": [
+    "Overweight means a small starter position, not full size; nothing is rated Buy.",
+    "Favour the overweight segments (networking, grid): ANET, ALAB, ETN, NVT, POWL.",
+    "Wait on STX and KLAC until Micron reports Thursday.",
+    "Use limit orders: retail sales print before the open and VIX is 24.5."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, Dec. 16: Futures Rise as Chip Stocks Rally Ahead of Retail Sales (TipRanks)", "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales" },
+    { "title": "US stock futures rise as AI trade recovers; data on tap (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html" },
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html" },
+    { "title": "AI: Chips & data centres: live updates (Nscale construction halt)", "url": "https://globaleye24.com/live/ai-chips" }
+  ]
+}

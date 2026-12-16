@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "POWL",
+    "segment": "grid_electrical",
+    "kind": "new"
+  },
+  {
+    "ticker": "HUBB",
+    "segment": "grid_electrical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "SNDK",
+    "segment": "memory_storage",
+    "kind": "new"
+  }
+]

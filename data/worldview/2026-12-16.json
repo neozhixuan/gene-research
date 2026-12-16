@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-16",
+  "previous": "2026-12-15",
+  "headline": "Futures bounce on talk that Trump is open to more China chip exports, but the tape is still in correction and Goldman now reads the Fed as leaning toward a hike, with Micron reporting Thursday.",
+  "regime": "Still a correction: S&P -1.1% and -5.8% on the month, Semis ETF -2.9% (-10.2% on the month), VIX 24.5 (+12% on five days) and the dollar at 106. Futures recovered on China export hopes (64c8226531a2, 0c6773426b7c), but Goldman says Williams tipped a hike (02ceae032470). Leadership is narrow: memory (+1.3%), power (+1.9%) and software (+2.1%) rose; neoclouds fell again (-10.6% on five days) as Nebius's funding came into question (e7615350169a).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 70,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "GE Vernova doubles its dividend on record orders; Citi sees 40% upside (620883b1113a, d062e47da499)",
+        "Eaton launches the first UL-certified medium-voltage solid-state transformer for data centres (db95305319cc)",
+        "Against: Texas cut 11 GW from Vistra's data-centre line (a496154d25d6); CEG -36% in 2026 despite earnings +66% (4eacdb24a968); ETN -3.5% on the day (90aa3b0f67fb)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 70: GEV's dividend and Eaton's launch support the thesis, but Texas trimming data-centre load is the first sign that the grid could say no to demand."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 57,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "TSMC commits $22.6bn to a Texas campus, citing 'immense market demand' (429e92e6ccea, e89dc6fe7352)",
+        "Marvell's data-centre growth still accelerating (d2df9569a026)",
+        "Against: OpenAI reportedly behind its Q4 revenue targets (460b3df8f64a); Nvidia down 50% in under 50 sessions (2ebb9f40e1d8)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: TSMC's capex is a supply-side vote for demand, but OpenAI missing its revenue targets cancels it out."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 97,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Baird cuts Nebius's target 45% over its ability to fund a $45bn 2027 plan (e7615350169a, 1f898978629b)",
+        "CoreWeave dropped from the Nasdaq-100; Musk says debt-heavy AI companies have 'little hope' (4d6065617d51, b9a13c18e807)",
+        "Against: BTIG and KeyBanc say IREN and APLD selloffs went too far (1b0f36061965, 43c36513894e)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 97: Nebius joins the list of funding questions; sell-side defences are price-target calls, not new financing."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 48,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Omdia expects DRAM prices up another 30% in 2027 (ab0db88f67d3); demand seen exceeding supply in 2027 (702d49331090)",
+        "Micron in BofA's top five for 2027 (64c8226531a2); memory the best segment on the month (+1.4%), SNDK at 2.3x forward earnings",
+        "Against: Altman and Musk talk of 'lots of cheap RAM' (ab0db88f67d3); Micron's fair value trimmed (05c1fd7a0073)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a third-party price forecast for 2027 outweighs CEO talk of cheap RAM; Micron's Dec 17 report is the test."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 74,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Musk says even Meta struggles to borrow for AI (8700a9a0b8c6); Burry warns the biggest bill comes after the boom (a55216d092be)",
+        "OpenAI's revenue shortfall threatens Oracle's 2027 backlog (460b3df8f64a)",
+        "Against: Mag 7 at their lowest valuation since 2018 (bc73acc956d7); META rose anyway"
+      ],
+      "change": "stronger",
+      "change_note": "+2: OpenAI's miss is a direct hit to the customer funding Oracle's capex."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Goldman reads Williams as tipping a rate hike (02ceae032470); VIX +12% on five days",
+        "Against: Yardeni sees room for a Santa rally (1ce870b866bb); Tom Lee says hike fears are overdone (cdae3e747a3a); 10-year eased to 4.86%"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: hike risk and dip-buying calls balance out; the Fed decision settles it."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 87,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Nvidia's 364-day terms for Amazon still being digested (613e69548f70)",
+        "Gemini lists bitcoin sales as backup to repay yield notes, a sign of thin funding further out the risk curve (e0b9cb1c5c20)",
+        "Against: no new vendor-financing deals today"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: no new financing deals today; yesterday's evidence still holds."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 62,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Marvell +79% in 2026 while Nvidia sinks (707068b9beb6); BofA's 2027 top five includes MRVL and COHR (64c8226531a2)",
+        "Piper starts six optical names, Semtech at Overweight (c400ee5c7943); AXT says demand outpaces supply (25b7bdd19688)",
+        "Against: networking_optical -2.0% today; CRDO -11.9% on five days"
+      ],
+      "change": "stronger",
+      "change_note": "+1: suppliers to hyperscaler custom silicon and optics keep getting fresh Buy coverage."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute"],
+      "evidence": [
+        "Retired 2026-12-14. Today: NY AG probe into Huang's relationships (5295ac289f50), but China says Trump is open to more exports (64c8226531a2)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired: the probe and export easing point in opposite directions; the crowding thesis covers the stock."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "-2.2%; China export hopes lift futures, but NVDA -50% from its high and under a NY probe." },
+    "foundry_equipment": { "stance": "neutral", "note": "-3.3%, -11.5% on the month; TSMC's Texas capex helps tools later, not now." },
+    "memory_storage": { "stance": "neutral", "note": "+1.3%, best on the month; Micron's Dec 17 report decides it." },
+    "networking_optical": { "stance": "overweight", "note": "Funded-buyer suppliers; new Buy coverage (Piper, BofA) despite -2.0% today." },
+    "servers": { "stance": "underweight", "note": "-10.8% on the month; DELL -10.6% on five days, thin margins." },
+    "power_nuclear": { "stance": "neutral", "note": "+1.9%, but Texas cut 11 GW of data-centre load and nuclear coverage starts at Sell." },
+    "grid_electrical": { "stance": "overweight", "note": "GEV dividend doubled, Eaton SST launch; backlogs intact, POWL -8.2% on five days is an entry." },
+    "cooling_thermal": { "stance": "neutral", "note": "+21.7% on the month on MOD's takeout; crowded." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "-10.6% on five days; Nebius funding doubts, CoreWeave out of the Nasdaq-100." },
+    "hyperscalers": { "stance": "neutral", "note": "Cheapest since 2018, but OpenAI's miss and Meta's borrowing strain weigh on cash." },
+    "ai_software": { "stance": "underweight", "note": "+2.1% bounce, -3.1% on five days; no change in the story." }
+  },
+  "risks": [
+    "Fed signals a hike this week, as Goldman now expects, and the dollar keeps climbing.",
+    "Micron's Dec 17 guide disappoints and drags memory and equipment.",
+    "OpenAI's revenue shortfall turns into cut orders at Oracle and its suppliers.",
+    "More grid operators follow Texas in capping data-centre load, hitting power names.",
+    "Tax-loss selling into Dec 31 deepens drawdowns in the year's worst AI names."
+  ],
+  "watch": [
+    "Fed decision and dot plot: hike or hold.",
+    "Micron's Dec 17 report: DRAM/NAND pricing, 2027 supply, capex.",
+    "Whether China export headlines turn into actual licences for NVDA/AMD.",
+    "Nebius financing news and CoreWeave's Dec 21 Nasdaq-100 exit flows.",
+    "POWL and grid names: does the five-day slide stop?"
+  ]
+}
