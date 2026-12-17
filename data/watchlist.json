@@ -254,17 +254,15 @@
   },
   "LITE": {
     "segment": "networking_optical",
-    "added": "2026-11-26",
-    "status": "dropped",
+    "added": "2026-12-17",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-26",
-        "rating": "Sell",
+        "date": "2026-12-17",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-11-26",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "LRCX": {
     "segment": "foundry_equipment",
@@ -358,14 +356,21 @@
   "NVT": {
     "segment": "grid_electrical",
     "added": "2026-12-03",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-12-03",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-17",
+        "rating": "Underweight",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-12-17",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "ONTO": {
     "segment": "foundry_equipment",
@@ -565,16 +570,16 @@
   },
   "WDC": {
     "segment": "memory_storage",
-    "added": "2026-12-02",
+    "added": "2026-12-17",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-17",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-02",
+    "dropped": "2026-12-17",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "picks": [
+    {
+      "ticker": "LITE",
+      "segment": "networking_optical",
+      "why": "Revenue +136% at a 23% operating margin and 15.7x forward earnings, 45% off its high, as Amazon signs multi-year laser supply and optics get fresh Buy coverage. It is the cleanest shortlist play on hyperscalers locking in optical suppliers.",
+      "risk": "Near-zero free cash flow yield means the growth is not yet converting to cash; a neocloud order cut would hit it first.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "WDC",
+      "segment": "memory_storage",
+      "why": "8.8x forward earnings with a 41% operating margin and revenue +56%, still 56% below its high, the best Buffett fit on the shortlist. Storage demand rides the same AI data build as Micron, and memory is covered only by STX on the watchlist.",
+      "risk": "A weak Micron guide tonight would confirm the market's peak-cycle pricing and hit WDC with it.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Foundry tools already covered by KLAC; 19.5x is the richest multiple on the list." },
+    { "ticker": "CLS", "reason": "Servers just raised to neutral only; 8% operating margin." },
+    { "ticker": "DELL", "reason": "Servers, 11% margin, and -8.8% on five days despite Jabil's beat." },
+    { "ticker": "CAMT", "reason": "Small cap, no FCF data, -42% vs 200d." },
+    { "ticker": "NOW", "reason": "ai_software underweight; software missed the rebound." },
+    { "ticker": "PRIM", "reason": "Revenue -10% and 3% operating margin; grid covered by four names." }
+  ]
+}

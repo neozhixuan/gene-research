@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "session": "US open Thu 17 Dec, 22:30 SGT",
+  "written_at": "2026-12-17T20:15:00+08:00",
+  "lean": "small",
+  "bottom_line": "The ratings mostly still hold: nothing overnight hit the worldview's named risks, and futures are up about 1% for a second day of the hardware rebound. The catch is the price. The optics names have already run 8-12% since they were rated, and Micron reports after tonight's close, so start small and keep limits.",
+  "what_changed": [
+    "Futures up for a second day: S&P about +0.9-1.2%, Nasdaq-100 about +1.0-1.8%, Nvidia about +5% premarket; sentiment still fragile on Fed hike talk (risk: central banks hike).",
+    "Micron reports after the close tonight; previews see revenue near $62bn, and Morgan Stanley expects HBM contract prices to double in early 2027. That decides memory (STX) and equipment (KLAC) (risk: Micron disappoints).",
+    "Jabil up about 14% premarket after raising its AI outlook, which supports the compute-demand thesis.",
+    "Nscale reportedly paused a $45bn data-centre project pending financing, more evidence for the neocloud credit-stress thesis (risk: neocloud cuts reach optics suppliers)."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 84.89, "since_rated": -0.056, "catalyst": "Earnings 1 Mar", "take": "Below the rated price, but the worldview rates cooling neutral and crowded; small at most." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 207.41, "since_rated": 0.109, "catalyst": "Earnings 9 Feb", "take": "Up 11% since rated, and futures add more; don't chase the open, use a limit nearer the rated price." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 204.11, "since_rated": 0.079, "catalyst": "Earnings 9 Feb", "take": "Four Overweights in a row and an overweight segment, but up 8% in two days; small with a limit." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 279.42, "since_rated": 0.118, "catalyst": "Earnings 11 Mar", "take": "Biggest run since its rating (+12%); the agents saw a much lower price, so wait for a pullback." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 315.24, "since_rated": -0.115, "catalyst": "Earnings 2 Feb", "take": "11% below its rated price in an overweight segment; the rating still holds, but it has kept falling, so start small." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 140.91, "since_rated": 0.034, "catalyst": "Earnings 28 Jan; Micron's capex guide tonight", "take": "Segment is neutral while the rating is Overweight; Micron's capex plan tonight matters more, so wait for it." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 630.44, "since_rated": 0.0, "catalyst": "Earnings 2 Feb", "take": "Fresh rating at last close; futures imply a higher open, so set a limit near 630." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 158.31, "since_rated": 0.061, "catalyst": "Earnings 2 Feb", "take": "Up 6% in a day after its rating; the grid thesis holds, but buy small on any dip." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-03", "rated_price": 679.75, "last_price": 606.01, "since_rated": -0.108, "catalyst": "Earnings 18 Feb", "take": "11% below its rated price in an overweight segment; one of the better entries tonight." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 567.56, "since_rated": 0.055, "catalyst": "Micron reports tonight after the close", "take": "Segment is neutral, and Micron reports after the close; wait for the reaction rather than buying before it." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 375.3, "since_rated": 0.018, "catalyst": "Earnings 25 Feb", "take": "Segment is neutral and nuclear sentiment is weak; trust the neutral stance and keep any buy small." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 389.86, "since_rated": -0.101, "catalyst": "Earnings 28 Jan", "take": "10% below its rated price, but the segment is neutral and the stock is still sliding; small or wait." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 181.13, "since_rated": 0.051, "catalyst": "Earnings 10 Feb", "take": "Five Overweights in a row, but the segment is neutral and crowded; small only." }
+  ],
+  "trust": "Only 42 of 115 ratings are graded so far. Picks rated Buy/Overweight average +2.8% vs QQQ, ahead of the screen's no-AI #1 (-5.2%) and a random shortlist pick (-0.3%), but the margin is small and the record is short.",
+  "if_buying": [
+    "Overweight means a small starter position, not full size.",
+    "Prefer names below their rated price in overweight segments (PWR, ETN); use limits near the rated price for ALAB, CIEN and ANET.",
+    "Wait on STX and KLAC until Micron's report after the close.",
+    "Expect a gap-up open with futures up about 1%; use limit orders, not market orders."
+  ],
+  "sources": [
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html" },
+    { "title": "Stock Market Today, Dec. 17: Tech Stocks Lead Rebound as Investors Await Micron Earnings", "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings" },
+    { "title": "Dow Futures Rebound Amid Tech Recovery, Though Fed Rate-Hike Fears Keep Sentiment Fragile", "url": "https://www.fxleaders.com/news/2026/12/17/dow-futures-rebound-amid-tech-recovery-though-fed-rate-hike-fears-keep-sentiment-fragile/" },
+    { "title": "US pre-market: Nasdaq futures up ~1%, memory chip stocks rebound, Jabil surges nearly 14% in pre-market", "url": "https://longbridge.com/en/topics/45835062" },
+    { "title": "Chip Makers Rally on Export Hope and AI Demand Outlook", "url": "https://api.finexus.net/api/news/earnings/138808/html" }
+  ]
+}

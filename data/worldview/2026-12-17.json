@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-17",
+  "previous": "2026-12-16",
+  "headline": "Jabil's blowout quarter and $27.6bn AI revenue outlook sparked a broad AI hardware rebound (Semis ETF +5.5%), with Micron's report tonight the next test of whether this is a bottom or a bear-market rally.",
+  "regime": "A relief rally inside a correction: S&P +1.2% but -3.9% on five days and -5.0% on the month; Semis ETF +5.5% yet -6.0% on the month; VIX eased to 22.2 (-6.8%). Hardware led (servers +11.1%, memory +10.5%, optics +8.4%) on Jabil's beat (9aae23b78732, 26552c26f7b7), while software (+0.3%) and power (+1.1%) lagged. The macro backdrop has not changed: 10-year 4.89%, dollar 106, ECB and BoE hikes expected (826919a89530), and Goldman warns AI stocks can fall even if spending grows (17287af3e9bf).",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 70,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "GE Vernova +8%, Bloom +7% as AI power names rebound; GEV director buys $1m of stock (6fb10935f22e, 7b3b1399bb17)",
+        "UL certifies Eaton's solid-state transformer; Talen holds out for pricing on data-centre deals (ec9748e19908, 5b7d8f9a31d4)",
+        "Against: SMR economics 'aren't adding up', a $7bn deal scrapped, NuScale and Oklo started at Sell (b15089321fe0, 007f2f4bcfe2, 8f44b3404cd9); power_nuclear -4.4% on five days"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 70: grid equipment rebounded with the tape, but the nuclear leg keeps weakening; the thesis rests on grid and gas turbines, not SMRs."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Jabil revenue $12.5bn vs $10.9bn expected, AI revenue outlook raised to ~$27.6bn (26552c26f7b7, a07714d42312)",
+        "Gavin Baker: token spend 'broadly accelerating in December', GPU rental prices firm (912dffdea8bc); Nvidia's quarter $115.8bn, +103% (221d98e5f0df)",
+        "Against: Morningstar sees AI capex growth slowing to 30% in 2027 (f9771f9c967d); Bloomberg Intelligence cuts neocloud spend by ~$515bn (65c903a35f34)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: Jabil's beat is hard order evidence, not a forecast; slowing capex growth caps the move."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 97,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Bloomberg Intelligence cuts its 2027-30 neocloud spending forecast to $755bn (65c903a35f34)",
+        "TeraWulf prices $5.3bn of debt; SEC relief opens the door to more data-centre securitisation for Oracle and CoreWeave (4294e5dd54cf, d49642bb205c)",
+        "Against: CoreWeave +12%, Nebius +8% on the bounce; TeraWulf delivered 168 MW on budget (a07714d42312, 5f35e9d5baec)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 97: the bounce is beta, while the forecast cut and new debt piles add to the stress."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 50,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Apple commits $8.5bn to Micron; Micron opens a $35bn buyback window (e6745c226620, 76a08a2162ad)",
+        "memory_storage +10.5% on the day, +10.1% on the month; WDC +10.4% on five days at 8.8x forward earnings",
+        "Against: Micron fell after each of its last five pre-report rallies (e6745c226620); investors remain nervous (792013aca690)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a large customer prepay is real demand; the report tonight can still reverse it."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 74,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Oracle's cash flow deeply negative despite record backlog (c7587b487586)",
+        "Morningstar: capex still up 30% to $1.2tn next year (f9771f9c967d)",
+        "Against: Anthropic's $121bn compute bill is revenue for Google (606aa40f75c0); ORCL +13.2% on five days"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: nothing today changed the cash-flow math; slower capex growth would eventually help FCF."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Goldman: AI spending can grow and stocks still get crushed in 2027 (17287af3e9bf); Burry repeats his warning (11fbd039fdaf)",
+        "Hedge fund founder calls the AI debt market 'shaky'; credit spreads flagged Nvidia's fall (e2f40388ac06, 7fe46837be68); 10-year at 4.89%",
+        "Against: VIX -6.8% to 22; JPMorgan says markets price twice the recession risk economists see (453f779a2ae0)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: one relief day does not change rates or positioning."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 89,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Anthropic raises $26bn in a private placement with chipmakers and seeks $17bn of loans to buy Nvidia chips (eeca84723c15, b10e84796829)",
+        "A chipmaker may be bankrolling Oracle's build-out (c7587b487586)",
+        "Against: the financing goes to a buyer with fast-growing revenue, not a cash-burning shell"
+      ],
+      "change": "stronger",
+      "change_note": "+2: chipmakers funding a customer that then buys their chips is the circular pattern this thesis describes."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 64,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "STMicro wins a second multibillion-dollar Amazon laser deal (e146926df000); Lumentum +8% (07fc964d0d43)",
+        "Piper initiates optical interconnects, Credo soars; RBC defends Astera at $400 (8d574f357bf9, ba2935e8b292); Corning fiber demand surges (3b46150efca2)",
+        "Against: AAOI -10.2% on five days; the gains came on a beta day"
+      ],
+      "change": "stronger",
+      "change_note": "+2: Amazon signing multi-year optics supply is a funded buyer locking in suppliers."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute"],
+      "evidence": [
+        "Retired 2026-12-14. Today: Nvidia halts some China shipments and Bessent caps exports at H200 (1c0a8e25c228, de2e126aa3eb)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired: export news is mixed again; the crowding thesis covers the stock."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+6.3% bounce; AVGO +14% on five days, NVDA -7.2% with new China shipment halts." },
+    "foundry_equipment": { "stance": "neutral", "note": "+6.1% but -7.2% on the month; TER earnings upgrades are the bright spot." },
+    "memory_storage": { "stance": "neutral", "note": "+10.5%, Apple prepay at Micron; hold neutral until tonight's report." },
+    "networking_optical": { "stance": "overweight", "note": "+8.4%; Amazon laser deal and fresh Buy coverage for optical suppliers." },
+    "servers": { "stance": "neutral", "note": "Raised from underweight: Jabil's beat (+19.7% on five days) shows AI orders, though margins stay thin." },
+    "power_nuclear": { "stance": "neutral", "note": "+1.1%, -4.4% on five days; SMR names starting at Sell." },
+    "grid_electrical": { "stance": "overweight", "note": "+4.9%; GEV +8%, UL certifies Eaton's SST; backlogs intact." },
+    "cooling_thermal": { "stance": "neutral", "note": "+2.6%, +23.6% on the month; still crowded." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "+6.0% bounce, -7.5% on five days; neocloud capex forecast cut by $515bn." },
+    "hyperscalers": { "stance": "neutral", "note": "+1.6%; ORCL bounce, but Oracle cash flow still deeply negative." },
+    "ai_software": { "stance": "underweight", "note": "+0.3%, missed the bounce; Salesforce budget-shift warning." }
+  },
+  "risks": [
+    "Micron's report disappoints after an 8% pre-report run and drags memory and equipment.",
+    "Central banks hike (ECB, BoE, and the Fed per Goldman) and the 10-year breaks above 5%.",
+    "Today's rally fades like prior bear-market bounces; tax-loss selling into Dec 31.",
+    "Neocloud spending cuts reach servers and optics suppliers' 2027 orders.",
+    "Circular chipmaker financing of AI labs unwinds if lab revenue slips."
+  ],
+  "watch": [
+    "Micron results and guide: DRAM/NAND pricing, 2027 supply, capex.",
+    "Whether the hardware rally holds a second day or reverses at the open.",
+    "Lutnick testimony and any change to China chip export rules.",
+    "Central bank decisions: ECB and BoE hikes, Fed tone.",
+    "Neocloud debt deals and CoreWeave's Dec 21 Nasdaq-100 exit."
+  ]
+}

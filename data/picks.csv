@@ -111,3 +111,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-16,POWL,new,grid_electrical,149.27,631.8,414.88,Overweight,Buy,Overweight
 2026-12-16,HUBB,recheck,grid_electrical,411.92,631.8,414.88,Hold,Hold,Hold
 2026-12-16,SNDK,new,memory_storage,86.2,631.8,414.88,,,
+2026-12-17,LITE,new,networking_optical,630.44,638.94,432.29,Overweight,Hold,Hold
+2026-12-17,NVT,recheck,grid_electrical,115.46,638.94,432.29,Underweight,Sell,Underweight
+2026-12-17,WDC,new,memory_storage,347.8,638.94,432.29,,,

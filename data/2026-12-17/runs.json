@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "LITE",
+    "segment": "networking_optical",
+    "kind": "new"
+  },
+  {
+    "ticker": "NVT",
+    "segment": "grid_electrical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "WDC",
+    "segment": "memory_storage",
+    "kind": "new"
+  }
+]
