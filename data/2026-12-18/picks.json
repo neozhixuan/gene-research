@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "picks": [
+    { "ticker": "CRDO", "segment": "networking_optical", "why": "Revenue +101% with a 31% operating margin at 10.9x forward earnings, yet 65% off its high after the correction. New bullish coverage on a $90bn optical interconnect market fits the funded-buyers thesis in the segment we rate overweight.",
+      "risk": "Hyperscaler orders concentrated in a few customers slow, or the 65% drawdown reflects lost share rather than sentiment.", "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"] },
+    { "ticker": "CLS", "segment": "servers", "why": "Revenue +82% and a 3% FCF yield at 10.7x forward earnings, 50% off its high, in a segment the watchlist does not cover. Jabil's beat and doubling AI sales show contract manufacturers are getting the orders.",
+      "risk": "Thin 8% operating margins compress if hyperscalers push on price or capex growth slows in 2027.", "thesis_ids": ["ai-demand-exceeds-supply", "funded-buyers-take-share"] }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "21x forward after +20.7% in five days; foundry is neutral and already covered by KLAC." },
+    { "ticker": "DELL", "reason": "Named in Senate testimony on AI server export channels; one server pick is enough." },
+    { "ticker": "CAMT", "reason": "No FCF figure and small cap; foundry is neutral." },
+    { "ticker": "NOW", "reason": "Best FCF yield, but ai_software is underweight." },
+    { "ticker": "PRIM", "reason": "Revenue -10% and 3% operating margin." },
+    { "ticker": "MTZ", "reason": "Grid is overweight but already has three watchlist names; 5% margin." }
+  ]
+}

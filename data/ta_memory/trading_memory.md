@@ -1132,7 +1132,7 @@ The 12.4% alpha generated over five trading days indicates that my Hold rating p
 
 <!-- ENTRY_END -->
 
-[2026-12-09 | VST | Hold | pending]
+[2026-12-09 | VST | Hold | +2.9% | +0.7% | 5d | resolved:2026-12-17]
 
 DECISION:
 **Rating**: Hold
@@ -1145,9 +1145,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 0.7% alpha confirms the call was accurate in the short term, though this five-day window is insufficient to judge the 3-6 month thesis. The gain slightly undercuts my neutral stance, as it suggests the market may be pricing in the data center tailwinds faster than the technical resistance levels implied. Moving forward, I should place more weight on the potential for sudden breakout momentum in the energy sector to override structural debt concerns during the initial stages of a catalyst event.
+
 <!-- ENTRY_END -->
 
-[2026-12-09 | NRG | Hold | pending]
+[2026-12-09 | NRG | Hold | +8.0% | +5.8% | 5d | resolved:2026-12-17]
 
 DECISION:
 **Rating**: Hold
@@ -1159,6 +1162,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The +5.8% alpha confirms that the market disregarded the regulatory risk, though this 5-day window is too narrow to evaluate the long-term thesis on ERCOT structural headwinds. This sharp price appreciation undercuts the decision to remain entirely in cash, as the momentum effectively penalized the wait-and-see approach. Moving forward, I will assign a small speculative weight to high-conviction valuation setups even when macro catalysts are pending, rather than mandating a binary cash position.
 
 <!-- ENTRY_END -->
 
@@ -1335,6 +1341,36 @@ DECISION:
 **Executive Summary**: Maintain an underweight exposure to NVT by keeping position sizing minimal while avoiding any significant capital additions until the stock demonstrates a sustained breakout above major moving averages. Monitor key resistance at 119.37 and the 50-day SMA at 123.69 over a 3-6 month time horizon.
 
 **Investment Thesis**: The conservative stance wins the debate because NVT remains in a profound structural downtrend, trading well below its 50-day SMA (123.69) and 200-day SMA (144.11). While the fundamental bull case highlights a healthy balance sheet, a forward P/E of 16.42, and strong cash flows, the aggressive 'coiled spring' narrative relies on premature bottom-fishing without adequate technical confirmation. Furthermore, persistent insider selling and a high ATR of 6.60 present significant execution and volatility risks in a cooling industrial environment. This thesis would change if NVT decisively reclaims the 50-day SMA with supportive volume and institutional accumulation, invalidating the current technical downtrend.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-18 | CRDO | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a partial position in CRDO representing 25% of available capital (2,500 USD) to capture explosive growth and robust cash fundamentals. Maintain the remaining cash in reserve to scale in upon a confirmed breakout above the 50-day SMA ($135.23). Time horizon is 3-6 months with a strict risk limit tied to lower support levels.
+
+**Investment Thesis**: The aggressive and neutral analysts successfully make the case that the structural fundamentals—85% revenue growth, a 0.19 PEG ratio, $1.16 billion in cash, zero debt, and positioning in the $90 billion optical interconnect market—outweigh the conservative analyst's fear of overhead technical resistance. Prior lessons on NRG, VST, and MU caution against remaining entirely in cash during high-conviction valuation setups, as waiting for absolute technical perfection penalizes the portfolio by missing early momentum. While customer concentration and heavy insider selling are valid risks highlighted by the conservative analyst, they are heavily mitigated by the company's robust balance sheet and the recent MACD bullish crossover. A scaled entry directly addresses the neutral analyst's compromise, allowing participation in the recovery without over-committing capital. The thesis would be invalidated and the position exited if the stock breaches the lower Bollinger Band at $77.95 or if the primary customer fundamentally cuts capital expenditures.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-18 | PWR | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate an initial tranche in PWR equivalent to 2.5% of the portfolio at current levels, reserving the remaining 2.5% to average down on a pullback toward support near 641.59. Set a wider stop-loss at 595.00 to account for high volatility while capturing long-term structural upside over a 3-6 month horizon.
+
+**Investment Thesis**: The investment thesis is anchored in Quanta Services, Inc.'s dominant structural positioning in the multi-decade power grid and AI infrastructure super-cycle, supported by strong forward earnings visibility and robust free cash flow. While the conservative analyst highlights valid concerns regarding a lofty P/E of 59.05, negative MACD histograms, and high ATR-driven volatility, the neutral and aggressive analyses provide a more compelling synthesis: the secular, inelastic demand for grid modernization creates a multi-year backlog that insulates PWR from typical cyclical downturns. Past portfolio lessons caution against letting high volatility or minor near-term drawdowns sideline strong fundamental trends, making a scaled-entry strategy superior to complete inaction. The thesis would change if interest rate pressures or execution failures in the underground segment lead to a decisive close below the 595.00 support level.
 
 **Price Target**: not provided
 

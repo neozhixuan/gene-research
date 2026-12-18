@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-18",
+  "previous": "2026-12-17",
+  "headline": "Nvidia's 12% jump on Lutnick's testimony drove a second, bigger AI rally (Semis ETF +8.3%, Nasdaq +4.1%), but Micron's narrow guide and a BoJ hike have futures lower into triple witching.",
+  "regime": "The relief rally broadened into a chip 'bull market' off the lows (672606d83903): Semis ETF +8.3% on the day and +13.2% on five days, compute +11.0%, optics +10.9%, memory +8.1%, while power (+4.7%) and cooling (+2.1%) lagged. The macro did not ease: 10-year 4.97%, dollar 106.1, VIX still 20.8, BoJ raised rates and the Fed's AI-inflation warnings are louder (72a1ee2b6fc7, 64f3ecaef62e). Micron beat but guided only narrowly above estimates and fell 6% premarket, dragging the AI trade (bf94c57e66c2, c662a829c96b); this tape is momentum and short covering on top of a correction, not a new uptrend yet.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 71,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "GE Vernova doubles its dividend to $1 and lifts the buyback; shares hit $816 (4923aa15c5d0, 4f157ae45c87)",
+        "FERC clears the gas pipeline for Oracle's Project Jupiter campus; Bloom +11% as data centres seek on-site power (b20ef04d3414, 0a75039a6f9b)",
+        "Against: nuclear names down as much as 81% in 2026, Oklo fair value cut (549c32c2faec, 298b478fe9a6); power_nuclear +6.1% on five days vs Semis +13.2%"
+      ],
+      "change": "stronger",
+      "change_note": "+1: GEV doubling its payout is cash-flow proof from the grid leg; the SMR leg remains weak."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Oracle backlog tops $600bn; Jabil AI sales set to nearly double (56c0625cd108, 4501d96376b0, 4bb9226efb39)",
+        "Nvidia sees robotics training budgets rising up to 10x; Jassy sees AWS above $1tn revenue (3be921be5b20, 4fc745cc4fc1)",
+        "Against: Micron's guide only narrowly beat; Dan Nathan expects capex to come in; JPMorgan says AI spending cools in 2027 (cce4842d44bb, 0871548a0e64, 79d8f87c48ed)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 60: backlog evidence is strong, but Micron's faded upside surprise offsets it."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 96,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Applied Digital -19% in a month on funding fears despite a $5.4bn lease; Wells cuts its target to $18 (b1bbb07afa78, 23f31f9b70cf)",
+        "CoreWeave down more than 70%; TeraWulf's $5.25bn bond splits analysts (5229312c78af, ef73b0c2196a)",
+        "Against: Nebius +10% on Anthropic loan talks; IREN brings managed AI capacity online (fb0d6d42cdd2, 9966d77d66b6)"
+      ],
+      "change": "weaker",
+      "change_note": "-1: easing funding fears lifted the group and IREN is diversifying, though nothing fixes the debt load."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 44,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Micron beat but its guide only narrowly topped estimates; shares -6% premarket (b3d020735574, cce4842d44bb)",
+        "Wells Fargo downgrades Micron and cuts SanDisk's target 39% on post-2027 demand doubts (2d335f59565c, 39c881d77062)",
+        "For: SanDisk's 'cash flow generation is real' (775fde667f84); memory_storage +18.9% on the month"
+      ],
+      "change": "weaker",
+      "change_note": "-6: the report was the test and the market read it as a peak; the thesis that it is not priced as peak is losing."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 74,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Oracle burning cash and borrowing billions; DBS cuts its target to $180 from $290 (384dbc8810b0, 0f0310f79dc8)",
+        "Microsoft 21% below its November record (01ac1cbef41e)",
+        "Against: ORCL +24% on five days on pipeline approval and backlog (a4a163b4abe1)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held: the Oracle rally is sentiment; its cash-flow math did not change."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 86,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Chip stocks' $1.6tn rally has a dot-com echo; Chanos compares AI funding to dot-com (58f75416b319, 23d1581a9b22)",
+        "SocGen: the Fed could derail the AI rally in 2027; BoJ hikes; 10-year 4.97% (837f9e0239d2, 72a1ee2b6fc7)",
+        "Against: short covering may fuel more gains; Yardeni keeps 7,500 (1870b0de017a)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a +8% semis day into a 4.97% 10-year and a BoJ hike is crowding, not repricing."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 89,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Anthropic seeks $17bn of loans for Nvidia chips, lifting neoclouds (fb0d6d42cdd2)",
+        "Ramp: Anthropic lost nine points of business AI share in six months, yet it borrows to buy chips (6e9f1706dbee)",
+        "Against: lab revenue is still growing fast"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 89: today's news repeats yesterday's loan story; the share-loss data adds risk but is one source."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Credo gets new bullish coverage on a $90bn optical market; BofA says buy Marvell for optics (b59436c32370, 0109b69c2a42, c8bb4b2cbef2)",
+        "Coherent and Lumentum +11%; networking_optical +22.0% on five days (5779c3d70e30)",
+        "Against: Astera +32% in a week with no news of its own (49a452f6757b)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: fresh coverage and a sector-leading week for optics suppliers to funded buyers."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute"],
+      "evidence": [
+        "Retired 2026-12-14. Today: Lutnick says Huang should not face charges; Nvidia +12% (89f96f63575b)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired: today's testimony lowered the risk further."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+11.0% on Nvidia's 12% jump; crowded at 4.97% yields." },
+    "foundry_equipment": { "stance": "neutral", "note": "+7.5%, AMAT/LRCX up on China easing; TER +20.7% on five days." },
+    "memory_storage": { "stance": "underweight", "note": "Cut from neutral: Micron's narrow guide, Wells downgrades MU and SNDK." },
+    "networking_optical": { "stance": "overweight", "note": "+22.0% on five days; new Credo and Marvell coverage." },
+    "servers": { "stance": "neutral", "note": "+16.3% on five days on Jabil; Dell named in export testimony." },
+    "power_nuclear": { "stance": "neutral", "note": "+4.7%, lagging; SMR names still being cut." },
+    "grid_electrical": { "stance": "overweight", "note": "GEV doubles its dividend; backlogs and pipeline approvals intact." },
+    "cooling_thermal": { "stance": "neutral", "note": "+2.1%, +21.7% on the month; Vertiv fair value trimmed." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Loan-talk bounce; APLD -19% on the month on funding fears." },
+    "hyperscalers": { "stance": "neutral", "note": "ORCL +24% on five days; cash flow still the problem." },
+    "ai_software": { "stance": "underweight", "note": "+4.6%, lagging; Anthropic share loss per Ramp." }
+  },
+  "risks": [
+    "Micron's slide extends into memory and equipment, ending the two-day rally.",
+    "Triple witching and index rebalancing whip prices on Friday; tax-loss selling into Dec 31.",
+    "10-year breaks 5% as the BoJ hikes and the Fed leans hawkish on AI inflation.",
+    "Lab funding (Anthropic loans, chipmaker placements) stalls and demand forecasts fall.",
+    "Momentum names (ALAB, JBL, TER) give back their week on no news."
+  ],
+  "watch": [
+    "Whether semis hold above Thursday's close after Micron's -6% premarket.",
+    "10-year yield vs 5% and any Fed speaker on AI inflation.",
+    "Triple-witching close and Anthropic's Nasdaq-100 entry.",
+    "Any Nvidia follow-up from the Senate probe or export rules.",
+    "Optical supplier follow-through: CRDO, COHR, LITE after +11% days."
+  ]
+}

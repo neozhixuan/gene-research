@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "session": "US open Fri 18 Dec, 22:30 SGT",
+  "written_at": "2026-12-18T20:05:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The ratings stand on paper, but tonight is a poor entry: Micron's soft guide has Nasdaq futures down about 0.5-0.9%, and the day is a record $9tn options expiry. Most optics and storage names already ran 10-27% since they were rated, so the agents saw lower prices than you will.",
+  "what_changed": [
+    "Micron beat (revenue $63.6bn, data centre $20.9bn vs $17.0bn expected) but guided to slower growth; shares about -5% to -6% after hours. This is the worldview's first named risk.",
+    "Nasdaq-100 futures -0.5% to -0.9%, S&P -0.3% to -0.5% before the open; Marvell -2.7% premarket as semis sell off.",
+    "Record ~$9tn triple-witching expiry plus index rebalancing today (worldview risk: Friday whipsaw).",
+    "10-year Treasury back near 4.99%, close to the 5% level the worldview flags; BoE held 5-4."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 87.57, "since_rated": -0.026, "catalyst": "Earnings 1 Mar", "take": "Below its rated price but cooling is only neutral; no rush, a small start on weakness is fine." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 237.81, "since_rated": 0.271, "catalyst": "Earnings 9 Feb", "take": "Up 27% on no news of its own; the momentum name most exposed to a semis pullback. Wait." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 219.67, "since_rated": 0.161, "catalyst": "Earnings 9 Feb", "take": "Up 16% since rated; wait for a pullback toward the rated price." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 297.93, "since_rated": 0.192, "catalyst": "Earnings 11 Mar", "take": "Up 19% in three days; the rating was made 16% lower. Wait." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 107.14, "since_rated": 0.0, "catalyst": "Earnings 3 Mar", "take": "Rated today at last close; expect it to open lower with semis, which could give a better entry than the agents saw." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 356.01, "last_price": 331.68, "since_rated": -0.068, "catalyst": "Earnings 2 Feb", "take": "7% below its rated price in an overweight segment, and less tied to Micron; the cleaner small start tonight." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 151.3, "since_rated": 0.111, "catalyst": "Earnings 28 Jan", "take": "Equipment is neutral and directly in Micron's slipstream; wait." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 699.42, "since_rated": 0.109, "catalyst": "Earnings 2 Feb", "take": "Up 11% in one day after the rating; wait for it to settle." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 165.72, "since_rated": 0.11, "catalyst": "Earnings 2 Feb", "take": "Grid is overweight but it is up 11%; a limit near the rated price, not at the open." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 652.51, "since_rated": 0.0, "catalyst": "Earnings 18 Feb", "take": "Re-rated Overweight today at last close; overweight segment, a small start is reasonable." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 630.78, "since_rated": 0.173, "catalyst": "Earnings 26 Jan", "take": "Flag: worldview now rates memory underweight after Micron, and it is up 17%; trust the worldview tonight and wait." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 389.58, "since_rated": 0.056, "catalyst": "Earnings 25 Feb", "take": "Power is neutral and lagging the chip rally; modest run-up, small start only." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-04", "rated_price": 433.52, "last_price": 389.8, "since_rated": -0.101, "catalyst": "Earnings 28 Jan", "take": "10% below its rated price but cooling is neutral; the rating is two weeks old, so small or wait for a re-check." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 190.33, "since_rated": 0.105, "catalyst": "Earnings 10 Feb", "take": "Cooling is neutral and crowded, up 10% since rated; wait." }
+  ],
+  "trust": "Only 44 ratings are graded so far. Across 118 picks, average +4.3% vs QQQ, with Buy/Overweight picks at +4.6%, ahead of the no-AI screen (-2.1%), a random shortlist pick (+2.9%) and SMH (-0.2%).",
+  "if_buying": [
+    "Overweight means a small starter position, not full size.",
+    "Prefer names below or near their rated price in overweight segments: ETN, PWR, CRDO on any dip.",
+    "Wait on the big run-ups (ALAB, CIEN, STX, ANET) and on STX given the memory downgrade.",
+    "Use limit orders; skip the first 30 minutes on a triple-witching open."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, Dec. 18: Micron Slides Despite Q1 Earnings Beat (TipRanks)", "url": "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally" },
+    { "title": "Nasdaq 100 futures crash 145 points: 5 things to know (Invezz)", "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/" },
+    { "title": "Market Quick Take - Huge options expiry day ahead (Saxo)", "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026" },
+    { "title": "Before the bell: Nasdaq futures slip 0.6% as Micron falls 5.9% premarket", "url": "https://thecompanychronicle.com/story/before-the-bell-december-18-2026" },
+    { "title": "Micron Earnings Test the AI Memory Trade (Kalkine)", "url": "https://kalkine.com/news/artificial-intelligence/micron-earnings-test-the-ai-memory-trade-after-record-revenue-and-a-cautious-outlook" },
+    { "title": "Why is Marvell Technology stock sliding today? (Investing.com)", "url": "https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5094658" }
+  ]
+}

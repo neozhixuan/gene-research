@@ -116,31 +116,29 @@
   },
   "CLS": {
     "segment": "servers",
-    "added": "2026-10-27",
+    "added": "2026-12-18",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-10-27",
+        "date": "2026-12-18",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-10-29",
+    "dropped": "2026-12-18",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "CRDO": {
     "segment": "networking_optical",
-    "added": "2026-12-03",
-    "status": "dropped",
+    "added": "2026-12-18",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-12-03",
-        "rating": null,
+        "date": "2026-12-18",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-12-03",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "DELL": {
     "segment": "servers",
@@ -429,6 +427,11 @@
       },
       {
         "date": "2026-12-03",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-18",
         "rating": "Overweight",
         "kind": "recheck"
       }

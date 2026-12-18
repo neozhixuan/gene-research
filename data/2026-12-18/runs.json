@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "CRDO",
+    "segment": "networking_optical",
+    "kind": "new"
+  },
+  {
+    "ticker": "PWR",
+    "segment": "grid_electrical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "CLS",
+    "segment": "servers",
+    "kind": "new"
+  }
+]

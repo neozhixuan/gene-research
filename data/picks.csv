@@ -114,3 +114,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-17,LITE,new,networking_optical,630.44,638.94,432.29,Overweight,Hold,Hold
 2026-12-17,NVT,recheck,grid_electrical,115.46,638.94,432.29,Underweight,Sell,Underweight
 2026-12-17,WDC,new,memory_storage,347.8,638.94,432.29,,,
+2026-12-18,CRDO,new,networking_optical,107.14,667.39,468.28,Overweight,Hold,Hold
+2026-12-18,PWR,recheck,grid_electrical,652.51,667.39,468.28,Overweight,Buy,Overweight
+2026-12-18,CLS,new,servers,239.36,667.39,468.28,,,
