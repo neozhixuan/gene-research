@@ -1168,7 +1168,7 @@ The +5.8% alpha confirms that the market disregarded the regulatory risk, though
 
 <!-- ENTRY_END -->
 
-[2026-12-10 | STX | Overweight | pending]
+[2026-12-10 | STX | Overweight | +20.4% | +16.9% | 5d | resolved:2026-12-18]
 
 DECISION:
 **Rating**: Overweight
@@ -1181,9 +1181,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of +16.9% suggests the directional call was highly effective, though the 3-6 month horizon remains too long to fully validate the structural thesis. This outperformance supports the view that the valuation disconnect provided an immediate floor for a recovery rally despite the technical damage. Future analyses should prioritize weighting the MACD momentum indicators more heavily when identifying the optimal timing for entry into fundamentally oversold assets.
+
 <!-- ENTRY_END -->
 
-[2026-12-10 | AAON | Overweight | pending]
+[2026-12-10 | AAON | Overweight | +3.6% | +0.2% | 5d | resolved:2026-12-18]
 
 DECISION:
 **Rating**: Overweight
@@ -1195,6 +1198,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of +0.2% suggests a neutral directional impact, though this window is too short to validate the 3-6 month thesis. The marginal outperformance supports the view that the stock can hold gains despite high valuations, yet it remains inconclusive regarding the strategic capacity expansion thesis. Moving forward, I will prioritize wait-and-see entries at moving average support rather than chasing breakouts, as the modest alpha reflects the risks inherent in high-beta momentum plays.
 
 <!-- ENTRY_END -->
 
@@ -1371,6 +1377,36 @@ DECISION:
 **Executive Summary**: Initiate an initial tranche in PWR equivalent to 2.5% of the portfolio at current levels, reserving the remaining 2.5% to average down on a pullback toward support near 641.59. Set a wider stop-loss at 595.00 to account for high volatility while capturing long-term structural upside over a 3-6 month horizon.
 
 **Investment Thesis**: The investment thesis is anchored in Quanta Services, Inc.'s dominant structural positioning in the multi-decade power grid and AI infrastructure super-cycle, supported by strong forward earnings visibility and robust free cash flow. While the conservative analyst highlights valid concerns regarding a lofty P/E of 59.05, negative MACD histograms, and high ATR-driven volatility, the neutral and aggressive analyses provide a more compelling synthesis: the secular, inelastic demand for grid modernization creates a multi-year backlog that insulates PWR from typical cyclical downturns. Past portfolio lessons caution against letting high volatility or minor near-term drawdowns sideline strong fundamental trends, making a scaled-entry strategy superior to complete inaction. The thesis would change if interest rate pressures or execution failures in the underground segment lead to a decisive close below the 595.00 support level.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-21 | TSM | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a phased accumulation in TSM using a split-tranche strategy, committing 0.75% of the portfolio now at current levels and holding the remaining 0.75% for a breakout confirmation above the 50-day SMA. Manage downside risk with a wide stop-loss near the $317.41 swing low to absorb current market volatility over a 3-6 month horizon.
+
+**Investment Thesis**: The investment thesis is driven by TSM's unmatched foundational dominance, exceptional operating and net margins (58% and 51% respectively), and an attractive valuation highlighted by a forward P/E of 15.1. While conservative arguments regarding macroeconomic headwinds, a 5% 10-year Treasury yield, and overhead resistance from the 50-day and 200-day SMAs cannot be ignored, the neutral analyst's balanced tranche approach successfully bridges the gap between seizing the short-term momentum shift and respecting macro caution. Tangible insider buying by executives like Ursula M. Burns reinforces the view that current prices present a compelling long-term entry point despite near-term technical friction. The thesis would be invalidated if macroeconomic pressures and capital expenditure costs severely compress margins, or if the stock breaks decisively below the $317 support level.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-21 | ETN | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate an Overweight stance on ETN using a phased entry approach, starting with a 0.35x initial position near the current price of 335.34 and scaling in with an additional 0.40x upon a confirmed breakout above the 50 SMA. Utilize a stop loss at 314.84 to limit downside risk over a 3-to-6-month time horizon.
+
+**Investment Thesis**: The investment thesis is decided by the structural reality of ETN's data center sales growth, robust fundamentals like strong operational margins, and insider buying that signals confidence despite intermediate technical headwinds. While the conservative analyst correctly highlights the risks of a 4.99% 10-year Treasury yield and a stock trading below its 200 SMA, these macroeconomic and technical concerns are outweighed by secular demand for AI-driven industrial power and the anticipated EPS expansion to $16.36. To reconcile the immediate technical fragility with fundamental tailwinds and prevent falling knife risks, a tiered entry strategy dividing the 0.75x allocation into a 0.35x immediate foothold and a 0.40x contingency buy above the 50 SMA is optimal. The thesis would change if macro conditions trigger sustained order cancellations or if the stop loss at 314.84 is breached.
 
 **Price Target**: not provided
 

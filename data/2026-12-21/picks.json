@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "picks": [
+    {
+      "ticker": "TSM",
+      "segment": "foundry_equipment",
+      "why": "The sole leading-edge foundry earns a 58% operating margin on 51% revenue growth and sells at 15.2x forward earnings, 27% off its high, so it is paid by every funded AI buyer whichever chip designer wins. The watchlist holds only KLAC in this segment, and TSM gets the demand thesis without the vendor-financing exposure of the chip designers.",
+      "risk": "A 2027 hyperscaler capex slowdown or tighter export rules on China-bound chips would cut utilisation and the multiple together.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "funded-buyers-take-share"]
+    },
+    {
+      "ticker": "GEV",
+      "segment": "grid_electrical",
+      "why": "A 10% free-cash-flow yield, 27% revenue growth and a just-doubled dividend make it the cash-generating way to own the power constraint, in a segment the worldview rates overweight. It supplies turbines and grid gear to buyers who sign 20-year power deals, not to borrowers.",
+      "risk": "At 30.9x forward earnings after a 19% week, any slip in turbine orders or data-centre cancellations leaves little margin of safety.",
+      "thesis_ids": ["power-is-the-binding-constraint", "funded-buyers-take-share"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Top score but second foundry_equipment name; momentum bounce after -50%, test demand is more cyclical than TSM's." },
+    { "ticker": "DELL", "reason": "10x forward earnings is cheap, but 11% margins and being named in chip-smuggling testimony add risk." },
+    { "ticker": "CAMT", "reason": "No free-cash-flow figure and a small cap; same segment as TSM." },
+    { "ticker": "NOW", "reason": "ai_software is underweight; software pricing power is in question." },
+    { "ticker": "PRIM", "reason": "Revenue -10% and a 3% operating margin; not a quality grid name." },
+    { "ticker": "MTZ", "reason": "Thin 5% margin and 1% free-cash-flow yield; grid already covered by PWR." }
+  ]
+}

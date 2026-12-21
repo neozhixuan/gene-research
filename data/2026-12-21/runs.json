@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "TSM",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  },
+  {
+    "ticker": "ETN",
+    "segment": "grid_electrical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "GEV",
+    "segment": "grid_electrical",
+    "kind": "new"
+  }
+]

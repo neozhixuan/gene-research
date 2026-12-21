@@ -183,8 +183,27 @@
         "date": "2026-12-04",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-21",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
+  },
+  "GEV": {
+    "segment": "grid_electrical",
+    "added": "2026-12-21",
+    "status": "dropped",
+    "checks": [
+      {
+        "date": "2026-12-21",
+        "rating": null,
+        "kind": "new"
+      }
+    ],
+    "dropped": "2026-12-21",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "HPE": {
     "segment": "servers",
@@ -491,17 +510,15 @@
   },
   "TSM": {
     "segment": "foundry_equipment",
-    "added": "2026-12-04",
-    "status": "dropped",
+    "added": "2026-12-21",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-12-04",
-        "rating": null,
+        "date": "2026-12-21",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-12-04",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "TT": {
     "segment": "cooling_thermal",

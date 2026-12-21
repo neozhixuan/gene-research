@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-21",
+  "previous": "2026-12-18",
+  "headline": "The AI rebound held through triple witching (Nasdaq +5.5%, Semis ETF +10.2% on five days, VIX 17.7), but the weekend's news is about who pays: a unanimous Senate export-control bill, lenders setting terms on OpenAI, and Wall Street calling 2027 the year of credit discipline.",
+  "regime": "A relief rally that has broadened and calmed: S&P +1.5% Friday and +3.3% on five days, VIX down 28% in a week to 17.7, and every segment is up on five days, led by servers (+21.6%), neoclouds (+17.8%), compute (+17.3%) and optics (+17.1%). The leaders are the most indebted and most shorted names (CRWV +36%, ORCL +24%), which says short covering more than repricing (b5917a8b2b9f). Macro has not helped: the 10-year is 4.98%, a hair under 5%, and the dollar is 106.2. Memory fell 4.3% on the day after Micron's guide, so the tape is rewarding power and data-centre capacity over the component that just reported record numbers.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 73,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Amazon backs a 12-reactor, 960 MW X-energy project at Vistra's Beaver Valley and signs a 20-year supply deal (0558745fc359, 1632c5481167, 9135791b6499)",
+        "Texas grants base-load status to 3.2 GW of IREN projects; those that missed wait for grid studies in January 2027 (c1db25ea2a80, 557b49ea10d5)",
+        "Eaton's Americas data-centre sales +54%; Powell has a record backlog (9bfc757adaae, ea77da2159c3)",
+        "Against: Vistra has not actually contracted the plant (30e6f7bb1a66); NuScale -80% and Centrus -67% in 2026 (2419ee2b8e83, 07a6c18af912); Sacks says 40 of 41 data-centre projects were cancelled (4d272ae788fd)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a hyperscaler signing a 20-year power deal and Texas rationing grid slots are direct evidence that power is the scarce input. Monday check: this thesis stands on the digest alone."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Micron's CEO still does not see when supply catches up with demand; sees only a single-digit demand hit from export curbs and financing (7909b1b9b766, 1d1b3318a51b)",
+        "Four AI names supply half of the S&P's expected 16% earnings growth (28f53d0389ca); Asian and global chip stocks extend the rebound (8d5cb4f16ebf, faa280f4016f)",
+        "Against: Saxo sees hyperscaler capex growth slowing more than consensus; JPMorgan and Bernstein see credit discipline in 2027 (070765eb7877, 8f32e615861e); Jabil insiders sold the day after its pop (ad74bf4b2116)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 60: supplier commentary stays tight, but the 2027 capex-slowdown calls are now coming from several houses at once."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Eisman says CoreWeave could go bankrupt; shorts still circling after a 40% four-day rally into a forced Nasdaq-100 exit (b6aadec129a2, b5917a8b2b9f)",
+        "IREN has a $6bn funding gap behind its Microsoft deal; Hut 8 -55% from its high on AI-borrowing worries; WULF borrows billions (c611fcce5ec6, 070f7acfa66e, 557b49ea10d5)",
+        "Against: Texas base-load status is a real asset for IREN and peers; Galloway argues existing data centres are the scarce asset (c1db25ea2a80, 1eec80555b1e)"
+      ],
+      "change": "weaker",
+      "change_note": "-1: grid slots in Texas give some of these names a hard asset to borrow against; the debt and the short interest are unchanged."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 45,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "Micron guides to a record $68bn quarter and builds a $25bn plant; CEO sees no point where supply catches up (08b5dea3c40f, 7909b1b9b766, dbddaab7d74f)",
+        "Cantor names Micron a top 2027 chip pick; GQG opens a data-storage position (6326a306375c, 210e26af8ec0)",
+        "Against: memory_storage -4.3% on the day; 'gouging' talk makes memory pricing a political target (98b01c58f135)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the fundamentals in the report look better on a second read than Friday's price reaction did, but the tape still disagrees. Monday check: from the digest alone I would not have written this as a bullish thesis; it survives mostly because it was carried forward."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 77,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Saxo flags deteriorating free cash flow and a shift from spending for leadership to spending for returns (070765eb7877)",
+        "Meta's bonds trade two or three notches below their rating because of its capex bill (695242aad65d)",
+        "Close to $1tn of AI debt expected next year; Oracle will pay up for its share (a73c90832fcf)",
+        "Against: JPMorgan and Bernstein think Meta and Google are best placed to benefit from tighter credit (8f32e615861e)"
+      ],
+      "change": "stronger",
+      "change_note": "+3: the bond market is now pricing the capex bill at the best credits, not just at Oracle."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 86,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Nvidia added $700bn in six days and trades 'closer to meme stocks' than a megacap (aa2adc736b21, 8a847c72d0e1)",
+        "Binance lists chip-stock perpetuals with up to 100x leverage; index holders own AI without knowing it (fed1e8055585, 989c4fb776a3)",
+        "10-year at 4.98%; retail pieces point to higher rates into 2027 (662fc9faf65e)",
+        "Against: Morgan Stanley says the three hurdles for stocks are gone; Goldman and Citadel Securities turn constructive into year-end; VIX 17.7 (66d84e2b09c4, 98b188da72ef, f994ad2c80f6)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 86: speculative froth rose, but volatility fell and the sell side turned constructive; the two offset."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 91,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Lenders impose terms on OpenAI and Broadcom agrees to backstop financing for its own chip deployment (ce5cbfe80e59)",
+        "Super Micro rallied on reports Anthropic sought $17bn for chips (955d07661238)",
+        "JPMorgan and Bernstein: AI financing is now pricier and far more selective (8f32e615861e)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a chip vendor backstopping its customer's debt because lenders doubt the customer is the thesis stated in a headline."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "JPMorgan and Bernstein expect credit discipline to favour Meta, Google and the hyperscalers (8f32e615861e)",
+        "Amazon is the buyer in the Vistra nuclear deal; Vertiv, Eaton and GE Vernova named as the suppliers paid on every data-centre dollar (0558745fc359, f00a804aa168)",
+        "Against: Kindig calls AI networking a trickier 2027 bet than memory; ALAB +28.6% on five days with no news (493e27d44653)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 66: the credit-discipline calls support it, but there was no optics-specific news and the group fell 0.9% on the day. Monday check: the optics leg survives on carry-forward; the hyperscaler-as-buyer leg stands on today's digest."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia at risk",
+      "stance": "bearish",
+      "confidence": 85,
+      "segments": ["compute"],
+      "evidence": [
+        "Retired 2026-12-14. Today: the Senate unanimously passed the Export Controls Modernization Act and the Attorney General would not rule out Nvidia charges (866cca894e2a, fee962047b56, a32ab75d0767)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired for one more session, but the weekend's news runs against the retirement; revive it if the House takes up the bill or the Justice Department moves."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+17.3% on five days; export bill and Justice Department overhang back on Nvidia." },
+    "foundry_equipment": { "stance": "neutral", "note": "+8.2% on five days, the laggard among chip groups; TSM at 15x forward earnings." },
+    "memory_storage": { "stance": "underweight", "note": "-4.3% on the day; strong Micron numbers, weak price action, new political risk." },
+    "networking_optical": { "stance": "overweight", "note": "+17.1% on five days; no fresh news, so watch for giveback." },
+    "servers": { "stance": "neutral", "note": "+21.6% on five days on Jabil; insiders sold, Dell and Super Micro named in smuggling testimony." },
+    "power_nuclear": { "stance": "neutral", "note": "+5.0% on the day on the Amazon-Vistra deal; contracted generators yes, SMR developers no." },
+    "grid_electrical": { "stance": "overweight", "note": "Eaton data-centre sales +54%, Powell record backlog, GEV +19.4% on five days." },
+    "cooling_thermal": { "stance": "neutral", "note": "+3.4% on five days after +26.3% on the month; resting." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "+17.8% on short covering; Eisman on CoreWeave, $6bn gap at IREN." },
+    "hyperscalers": { "stance": "neutral", "note": "Best placed for a credit squeeze, but capex is showing up in bond spreads." },
+    "ai_software": { "stance": "underweight", "note": "+12.6% on five days on cybersecurity; Palantir moving to shorter contracts." }
+  },
+  "risks": [
+    "The export-control bill advances in the House or the Justice Department acts on Nvidia, reversing last week's 12% relief.",
+    "10-year yield breaks 5% in thin holiday trading.",
+    "Short-covering leaders (CRWV, ORCL, ALAB, JBL) give back the week on no news; tax-loss selling into Dec 31.",
+    "Lenders tighten further on OpenAI or Anthropic and vendor backstops spread, cutting 2027 demand forecasts.",
+    "Data-centre cancellations and local pushback slow orders for grid and cooling suppliers."
+  ],
+  "watch": [
+    "House scheduling for the Export Controls Modernization Act and any Justice Department statement on Nvidia.",
+    "10-year yield vs 5.00%.",
+    "Whether memory stabilises after -4.3%: MU, STX, SNDK.",
+    "Follow-through in VST and CEG after the Amazon deal, and whether Vistra signs a firm contract.",
+    "Holiday-week volume: whether CRWV and ORCL hold gains without short covering."
+  ]
+}
