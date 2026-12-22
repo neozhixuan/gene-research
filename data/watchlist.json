@@ -207,16 +207,16 @@
   },
   "HPE": {
     "segment": "servers",
-    "added": "2026-12-07",
+    "added": "2026-12-22",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-07",
-        "rating": null,
+        "date": "2026-12-22",
+        "rating": "Hold",
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-07",
+    "dropped": "2026-12-22",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "HUBB": {
@@ -311,16 +311,16 @@
   },
   "MTZ": {
     "segment": "grid_electrical",
-    "added": "2026-11-23",
+    "added": "2026-12-22",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-23",
+        "date": "2026-12-22",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-11-23",
+    "dropped": "2026-12-22",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "MU": {
@@ -529,6 +529,11 @@
         "date": "2026-12-04",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-22",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-22",
+  "session": "US open Tue 22 Dec, 22:30 SGT",
+  "written_at": "2026-12-22T20:05:00+08:00",
+  "lean": "wait",
+  "bottom_line": "Most of the 15 Overweight ratings were set before a five-day rally and several names are already 13-22% above the price the agents saw. Nasdaq-100 futures were down about 1.15% early Tuesday after the House passed the chip export bill, which is the first risk the worldview names. The grid and cooling names rated in the last two sessions (ETN, PWR, TT) are the ones least affected; the rest are better judged after the open.",
+  "what_changed": [
+    "The House passed the bill restricting China's access to AI chips after the Senate did; Nvidia was down about 5% premarket. This is the worldview's top named risk and its revived export thesis (bearish 86).",
+    "Early Tuesday, Nasdaq-100 futures were down about 1.15% and S&P 500 futures about 0.37%, with Dow futures flat; a later reading had S&P futures down 0.35%. Sources were published at different hours and do not fully agree.",
+    "The 10-year yield is above 5% (5.01% at the close), the second named risk; US consumer confidence is due today and PCE inflation on 23 Dec.",
+    "No AI-supplier earnings were found after Monday's close. Yahoo returned no earnings dates, so every 'Next earnings' is unknown.",
+    "On Monday optics fell 1.9% and foundry equipment 2.1% while grid rose 1.3% and power 1.4%: the rally's leaders are giving back first."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 89.34, "since_rated": -0.007, "catalyst": "", "take": "Flat since rated and 4.4% behind QQQ; segment is now neutral, so no urgency." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 224.49, "since_rated": 0.2, "catalyst": "", "take": "Up 20% since rated on no company news; the agents saw a much lower price, wait for a pullback." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 230.67, "since_rated": 0.219, "catalyst": "", "take": "Up 22% in a week; four ratings agree, but tonight's price is not the one they rated." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 293.56, "since_rated": 0.174, "catalyst": "", "take": "Up 17% since rated; optics fell 1.9% Monday, so wait to see if the giveback continues." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 100.83, "since_rated": -0.059, "catalyst": "", "take": "Below its rated price, the only optics name that is; chip-linked, so it may open lower with Nasdaq futures." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 337.04, "since_rated": 0.005, "catalyst": "", "take": "Rated yesterday at about this price in an overweight segment with no export exposure; the rating holds." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 147.04, "since_rated": 0.079, "catalyst": "", "take": "Chip-tool maker with China sales, directly in the export bill's path and the segment is neutral; trust the worldview over the rating tonight." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 688.78, "since_rated": 0.092, "catalyst": "", "take": "Up 9% in three sessions; wait for the open." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 168.35, "since_rated": 0.128, "catalyst": "", "take": "Record backlog and an overweight segment, but up 13% since rated; a small start at most." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 662.64, "since_rated": 0.016, "catalyst": "", "take": "Near its rated price, four ratings agree and grid rose Monday; the rating holds." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 611.68, "since_rated": 0.137, "catalyst": "", "take": "The worldview rates memory underweight and retired its bullish memory thesis today; the two disagree and the worldview is the fresher view." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-08", "rated_price": 368.77, "last_price": 422.12, "since_rated": 0.145, "catalyst": "", "take": "Up 14.5% and the rating is two weeks old; the segment is neutral on valuation, so wait." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 358.04, "since_rated": 0.008, "catalyst": "", "take": "Rated yesterday before the House vote; likely to open lower with chips, so see the reaction first." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 395.77, "since_rated": 0.0, "catalyst": "", "take": "Re-rated today at the current price with the $6.75bn Baltimore Aircoil deal known; segment is neutral, a small start fits." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 195.08, "since_rated": 0.132, "catalyst": "", "take": "Up 13% since rated and cooling is up 24% on the month; wait for a better price." }
+  ],
+  "trust": "47 ratings are graded so far out of 124 picks. Picks rated Buy or Overweight average +3.3% against QQQ, ahead of the screen's top name without AI (-6.4%), a random shortlist pick (+0.4%) and the equal-weight universe (+1.4%); the edge is small and the sample is short.",
+  "if_buying": [
+    "Overweight means a small starting position, not a full one; nothing on the list is rated Buy.",
+    "The names closest to their rated price in segments the worldview backs are ETN, PWR and TT.",
+    "Leave the chip-linked names (KLAC, TSM, CRDO, STX) until Nvidia and ASML have traded for an hour after the export vote.",
+    "Holiday-week volume is thin: use limit orders near the last close rather than market orders at the open."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, Dec. 22: Futures Waver as House Advances Bill to Curb China's AI Chip Access - TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access" },
+    { "title": "S&P 500 Pre-Market on 12/22: Pharma and Oil vs. Chips - Aktiencheck", "url": "https://aktiencheck.de/en/artikel/sp-500-vorboerse-22-12-2026" },
+    { "title": "ASX open 22 Dec: futures +0.15%, S&P 500 +0.66% - Swingfolio", "url": "https://swingfolio.com/daily/2026-12-22/morning" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "picks": [
+    {
+      "ticker": "HPE",
+      "segment": "servers",
+      "why": "The watchlist holds no server name, and HPE is the cheapest way in: 8.1x forward earnings, a 6% free-cash-flow yield and revenue up 50%, with the stock 34% off its high but 8% above its 200-day average. It sells to enterprises and hyperscalers that pay from cash flow rather than to debt-funded neoclouds, which is the side of the market the funded-buyers thesis favours.",
+      "risk": "An 11% operating margin leaves little room if AI server pricing falls or the 2027 capex slowdown Goldman expects arrives early.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "MTZ",
+      "segment": "grid_electrical",
+      "why": "MasTec builds the transmission and power infrastructure that the Amazon-Vistra contract and other data-centre power deals need, with revenue up 30% and a renewed $250m buyback, at 15.5x forward earnings after falling 57% from its high. Grid is rated overweight and rose on a day semis fell, and the watchlist's grid names are equipment makers, not contractors.",
+      "risk": "A 5% operating margin and 1% free-cash-flow yield mean one bad fixed-price project or a wave of data-centre cancellations erases the earnings.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Best margins on the list, but foundry equipment is the group the export bill hits and it trades 28% below its 200-day." },
+    { "ticker": "ASML", "reason": "Direct target of the tool curbs; -4.5% and China servicing at risk, wait for the signature." },
+    { "ticker": "DELL", "reason": "Same segment as HPE at a higher multiple and 2% free-cash-flow yield; named in smuggling testimony." },
+    { "ticker": "CAMT", "reason": "No free-cash-flow figure and 39% below its 200-day; foundry equipment already covered by KLAC and TSM." },
+    { "ticker": "NOW", "reason": "AI software is rated underweight; 7% free-cash-flow yield is attractive but the group lacks a thesis." },
+    { "ticker": "PRIM", "reason": "Revenue down 10% with a 3% margin; MTZ is the stronger contractor in the same segment." }
+  ]
+}

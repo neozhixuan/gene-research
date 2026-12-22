@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "HPE",
+    "segment": "servers",
+    "kind": "new"
+  },
+  {
+    "ticker": "TT",
+    "segment": "cooling_thermal",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "MTZ",
+    "segment": "grid_electrical",
+    "kind": "new"
+  }
+]

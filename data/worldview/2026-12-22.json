@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-22",
+  "previous": "2026-12-21",
+  "headline": "The House followed the Senate in passing chip export curbs, so the rally's fifth day ended with semis down 0.7%, ASML down 4.5% and futures lower, while Amazon's firm 20-year, 1,872 MW nuclear contract with Vistra kept power the strongest part of the AI trade.",
+  "regime": "The relief rally is still intact at index level (S&P +0.7% on the day and +5.2% on five days, Nasdaq +7.3%), but leadership rotated on Monday: power (+1.4%), grid (+1.3%) and hyperscalers (+1.6%) rose while neoclouds (-4.3%), foundry equipment (-2.1%) and optics (-1.9%) fell and the Semis ETF lost 0.7%. The 10-year crossed 5% to 5.01%, VIX ticked up to 17.8 and futures point lower on the export bill (9ddecc45d8f0). BTIG calls the chip bounce a dot-com-style bear-market rally (0fe6ee0197a9); the tape is now paying for contracted power and funded buyers and selling China exposure and debt-funded capacity.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 75,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Amazon signs a firm 20-year, 1,872 MW nuclear deal with Vistra and funds early work on 12 small reactors (2122b9e8c238, 74c6251efc04, d246cd5b96f3)",
+        "Power +1.4% and grid +1.3% on a day semis fell; Powell's record backlog, MasTec renews its buyback (7172f83b6267, dfd221cac8c0)",
+        "Trane pays $6.75bn for Baltimore Aircoil to add cooling capacity (9d40c9547374)",
+        "Against: NuScale suffers another setback (11dc5415f171); Cantor cuts WULF on a data-centre shortfall (7f5acd463d56); Talen and Constellation valuations questioned (307e3bc7dd91, 5c58c89eb11c)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: yesterday's main objection was that Vistra had no firm contract; it now has a 20-year one covering more than half its open nuclear capacity."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 58,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Big Tech AI spending kept growing through 2026; ASML keeps its 30% expansion plan (fa87be570a5d, 524c4484a9d6)",
+        "HBM4 could need 33% more capacity per bit, tightening DRAM further (3298f10d0c20); Intel reported to hold $20bn of China AI chip commitments (c0ae4d91d508)",
+        "Against: Goldman sees AI capex growth peaking then slowing in 2027 (3acecd63b942); Micron's CEO says neocloud and Southeast Asia demand was hit (4c74812b46c2); Citi says earnings revisions have slowed (a1bb3f4b3023)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: Goldman joins Saxo, JPMorgan and Bernstein on a 2027 capex slowdown, and a supplier CEO named the customers whose demand has already been cut."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 96,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Cantor downgrades four AI-infrastructure names in one morning over financing (bb7083117bda)",
+        "Nebius -6%: a $325m one-off flattered Q3, underlying growth 13% not 68%, capacity delayed (43b22aaf16d7, 2dc640a018a1)",
+        "Segment -4.3% on the day; CoreWeave leaves the Nasdaq-100; crypto-miner hosts fall with bitcoin under $45,000 (3b1d455e75f3, d0aa8a0e8f74, 0e1e439c6a03)",
+        "Against: Cantor lifts its CoreWeave target to $104 and keeps it a top 2027 pick (86ab63d845b7)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a previously friendly broker cut four names on financing, and the short-covering leaders gave back first, as flagged yesterday."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: record $63.6bn quarter, a buyback, and 'starting to look interesting' after the derating (8a31f91fd8ca, a8c758b97f71)",
+        "Against: margin guided flat at 87% and 'the best is behind us' (8bf72acdea0b); demand hit at neoclouds (4c74812b46c2); Beijing weighing countermeasures through CXMT and YMTC (1114b3c2c28e)"
+      ],
+      "change": "retired",
+      "change_note": "Retired: it was flagged yesterday as surviving only on carry-forward, today's evidence is evenly split with the margin no longer expanding, and the export thesis is revived so the list stays at eight. The segment stays underweight."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Goldman expects Big Tech to sell $440bn of bonds in 2027 (8b71339ab009)",
+        "JPMorgan Asset Management: the limit is how fast the payoff arrives; Amazon and Meta need AI to pay sooner (3135fdb5efdc)",
+        "Oracle's growth depends on an OpenAI with problems of its own (89940edd19cb)",
+        "Against: hyperscalers +1.6% on the day and Amazon rose on a 20-year power commitment (d246cd5b96f3)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a $440bn bond calendar with the 10-year above 5% puts a number on the squeeze."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "10-year at 5.01%; forecasters' top 2027 fear is borrowing costs, not an AI bust (3f3e69c68598, 57da073104b1)",
+        "BTIG: chips' best two days since 2002 look like a dot-com bear-market rally (0fe6ee0197a9); JPMorgan sees 1987 parallels (481a046c2e55)",
+        "Burry exits Nvidia and re-shorts Palantir (2cf1db8d23fa); Xerox +42% on a cyberattack story (bdcbedb0969e)",
+        "Against: Tom Lee sees S&P 8,500 by May; Citi says stocks have room; VIX 17.8 (ef3bf08c55f1, a1bb3f4b3023)"
+      ],
+      "change": "stronger",
+      "change_note": "+2: the 10-year crossed the 5% line named in yesterday's risks, and technicians are now describing the bounce as a bear-market rally."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 91,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "OpenAI's stumbles are named as the main risk to Oracle's growth (89940edd19cb)",
+        "Cantor's four downgrades cite financing, not demand (bb7083117bda)",
+        "Micron's weak spot is neoclouds, the buyers that rely on borrowed money (4c74812b46c2)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 91: today's items confirm the pattern but add no new backstop or financing structure."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 67,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Amazon commits to 20 years of nuclear power while neoclouds are downgraded on financing (2122b9e8c238, bb7083117bda)",
+        "Micron's weakness is at neoclouds, not hyperscalers (4c74812b46c2); Morgan Stanley sees a $15.7bn catalyst in Broadcom's new chip (89d65e04bfd9)",
+        "Arista tops William Blair's list for quantum-safe data-centre upgrades; Ciena added to Zacks Strong Buy (0091932865cf, d23756670aa3)",
+        "Against: optics -1.9% on the day and Coherent's rally is slowing (20d941d96249)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the split between funded and unfunded buyers showed up in one session, with hyperscalers up and neoclouds down. The optics leg still has no hard order news."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 86,
+      "segments": ["compute", "foundry_equipment"],
+      "evidence": [
+        "The House cleared the export-control bill after the Senate; Nvidia and AMD led chips lower and futures fell (47bb1efd07fe, 9ddecc45d8f0)",
+        "ASML -4.5% and warns on China servicing; Lam under pressure (3299879dd066, c3156103a07f, 8ecfc8e7b634)",
+        "Beijing summons CXMT and YMTC and weighs countermeasures; China has answered chip limits with mineral curbs five times (1114b3c2c28e, f268f2f182bc)",
+        "Nvidia is down 24% this year with a delayed filing; Huang's year-end message addresses AI-safety questions (e1e8e0e27005, b08d4c263b1f)",
+        "Against: the EU and the Dutch government will fight the tool curbs, and Beijing may hold its fire (445fbe4e2d9a)"
+      ],
+      "change": "stronger",
+      "change_note": "Revived from retirement: yesterday's condition was the House taking up the bill, and it passed. Confidence 86, a point above where it was retired, and the scope now includes equipment makers."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+20.3% on five days but the export bill has passed both chambers; Nvidia is the group's laggard." },
+    "foundry_equipment": { "stance": "neutral", "note": "-2.1% on the day; ASML -4.5% on tool curbs, offset by its 30% expansion plan and TSM's valuation." },
+    "memory_storage": { "stance": "underweight", "note": "Margin guided flat, neocloud demand hit, China retaliation aimed at memory." },
+    "networking_optical": { "stance": "overweight", "note": "-1.9% on the day after +17.2% on five days; giveback as expected, buyers are the funded ones." },
+    "servers": { "stance": "neutral", "note": "+23.0% on five days; HPE and Dell at 8-10x forward earnings, Celestica -29% in three months." },
+    "power_nuclear": { "stance": "neutral", "note": "+1.4% on a firm Amazon-Vistra contract; contracted generators yes, SMR developers no, valuations full." },
+    "grid_electrical": { "stance": "overweight", "note": "+1.3% on the day while semis fell; record backlogs and buybacks at the contractors." },
+    "cooling_thermal": { "stance": "neutral", "note": "+24.3% on the month; Trane spends $6.75bn on capacity, valuation debated." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "-4.3% on the day; four Cantor downgrades on financing and a flattered Nebius quarter." },
+    "hyperscalers": { "stance": "neutral", "note": "+1.6% as the funded buyers, but $440bn of bonds due in 2027 at a 5% 10-year." },
+    "ai_software": { "stance": "underweight", "note": "Burry short Palantir again; ServiceNow +0.8% on five days is the laggard." }
+  },
+  "risks": [
+    "The export bill is signed and Beijing answers with mineral or memory-equipment curbs.",
+    "10-year yield holds above 5% in thin holiday trading with $440bn of Big Tech bonds ahead.",
+    "The five-day rally proves a bear-market bounce and tax-loss selling returns before Dec 31.",
+    "Financing downgrades spread from neoclouds to their suppliers in servers and optics.",
+    "Power and grid names are now the consensus hiding place and are no longer cheap."
+  ],
+  "watch": [
+    "White House signature on the export bill and any Chinese countermeasure.",
+    "10-year yield: a close back under 5.00% or a push higher.",
+    "Whether NVDA, AMD and ASML follow through on the premarket slide at the open.",
+    "VST, CEG and TLN: follow-through after the firm Amazon contract.",
+    "Neoclouds after the Cantor downgrades: CRWV, NBIS, WULF."
+  ]
+}
