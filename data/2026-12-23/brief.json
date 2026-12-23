@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-23",
+  "session": "US open Wed 23 Dec, 22:30 SGT",
+  "written_at": "2026-12-23T20:10:00+08:00",
+  "lean": "wait",
+  "bottom_line": "The ratings were made on Monday's prices or earlier, and Tuesday's export-bill sell-off (Nasdaq -1.1%, Nvidia -4.6%, Coherent -13%, Vertiv -7%) is not in any 'last close' shown here because the price feed had no Tuesday close. With the President undecided on the bill and PCE inflation due an hour before the open, the lean is to wait for real prices and the data rather than act on stale ones. Futures are roughly flat, so this is caution about missing information, not a call that the market falls tonight.",
+  "what_changed": [
+    "Tuesday's session: S&P 500 -0.4%, Nasdaq -1.1%, ending a four-day rally; chips led on the 331-0 export bill. This is the worldview's first named risk.",
+    "The selling reached watchlist names directly: Astera -7%, Lumentum -9%, Vertiv -7.4%, Eaton -2.3%, Powell -1.5% per Tuesday reports. Their 'since rated' gains below are overstated by about that much.",
+    "The President said 'we'll see' on signing; a veto, a pocket veto or a signature are all open, and a veto could spark a sharp rebound in chips and optics.",
+    "Wednesday pre-market: S&P futures about +0.1% to +0.2%, Dow +0.3%, Nasdaq flat to +0.4%, crude -3%. November PCE lands at 21:30 SGT with core expected at 3.3% and markets pricing an 85% chance of a January rate hike.",
+    "No notable AI-supplier earnings after Tuesday's close. PJM's capacity auction came in 16.3 GW short, which supports the power and grid names."
+  ],
+  "names": [
+    { "ticker": "AAON", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 89.95, "last_price": 89.34, "since_rated": -0.007, "catalyst": "", "take": "Flat since rated and little China exposure; cooling is neutral after Vertiv's fall, so no rush." },
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 224.49, "since_rated": 0.2, "catalyst": "", "take": "Fell about 7% on Monday and again with optics on Tuesday; the worldview cut optics to neutral today, so trust the worldview and wait for the bill decision." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 230.67, "since_rated": 0.219, "catalyst": "", "take": "Up about 22% since rated, on a price the agents never saw; wait for a pullback or Tuesday's real close." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 293.56, "since_rated": 0.174, "catalyst": "", "take": "Up 17% since rated and in the segment hit hardest on Tuesday; wait." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 100.83, "since_rated": -0.059, "catalyst": "", "take": "Already below the rated price and 70% off its high; optics is now neutral, so wait for the selling to stop." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 337.04, "since_rated": 0.005, "catalyst": "", "take": "Closed Tuesday at 329.44, just under the rated price; grid is the one overweight segment, so this rating and the worldview agree." },
+    { "ticker": "JBL", "segment": "servers", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 311.46, "last_price": 311.46, "since_rated": 0.0, "catalyst": "", "take": "Rated today on Monday's close; peer Celestica fell 7% on Tuesday, so the real price is probably lower. Check it before acting." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 147.04, "since_rated": 0.079, "catalyst": "", "take": "Tool makers are named in the export bill; wait for the President's decision." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 688.78, "since_rated": 0.092, "catalyst": "", "take": "Fell about 9% on Tuesday and now trades off Marvell's share price under the all-stock deal; the rating predates that, so wait." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 168.35, "since_rated": 0.128, "catalyst": "", "take": "Closed Tuesday at 165.78, still about 11% above the rated price; segment is overweight but the easy gain is taken." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 662.64, "since_rated": 0.016, "catalyst": "", "take": "Near the rated price in the overweight segment; one of the cleaner candidates if buying small." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-10", "rated_price": 537.92, "last_price": 611.68, "since_rated": 0.137, "catalyst": "", "take": "The worldview rates memory underweight and the stock is up 14% since rated; trust the worldview tonight and wait." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 422.12, "last_price": 422.12, "since_rated": 0.0, "catalyst": "", "take": "Re-checked today and kept at Overweight; the PJM shortfall helps a PJM generator, but the segment is neutral on valuation." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 358.04, "since_rated": 0.008, "catalyst": "Earnings 14 Jan", "take": "Near the rated price, but chips led Tuesday's fall; wait for the bill decision." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 395.77, "since_rated": 0.0, "catalyst": "", "take": "Rated yesterday on Monday's close; less tied to chips than Vertiv, but check Tuesday's close first." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 195.08, "since_rated": 0.132, "catalyst": "", "take": "Closed Tuesday at 180.73 (-7.4%), so the gain since rated is nearer 5% than 13%; cooling is neutral, wait for it to settle." }
+  ],
+  "trust": "49 ratings are graded so far. Buy and Overweight picks average +3.1% against QQQ, ahead of the no-AI screen (-6.3%), a random shortlist pick (+0.4%) and the equal-weight universe (+1.4%), but the edge is small and the sample short.",
+  "if_buying": [
+    "Look up Tuesday's actual close for any name first; every 'last price' here is Monday's.",
+    "Wait for the 21:30 SGT PCE print and the first half hour of trading before placing anything.",
+    "If acting, keep to the grid names near their rated prices (ETN, PWR) and to small Overweight-size starts.",
+    "Use limit orders; holiday volume is thin and a decision on the export bill could move chips and optics several percent either way."
+  ],
+  "sources": [
+    { "title": "Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026" },
+    { "title": "Stock Market Today, Dec. 23: Markets Brace for November's PCE Inflation Report", "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report" },
+    { "title": "US Stock Futures Rally Ahead Of Fed's Key Inflation Data", "url": "https://www.goodreturns.in/news/us-stock-futures-rally-pce-prices-december-23-dow-jones-nasdaq-sp500-wall-street-us-stock-market-1556047.html" },
+    { "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html" },
+    { "title": "Trump leaves open whether he'll sign AI chip export control bill", "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html" },
+    { "title": "Chip Export Bill Passed 331-0 Can Die Unsigned if Donald Trump Gets It After Tuesday", "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm" }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "JBL",
+    "segment": "servers",
+    "kind": "new"
+  },
+  {
+    "ticker": "TLN",
+    "segment": "power_nuclear",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "MU",
+    "segment": "memory_storage",
+    "kind": "new"
+  }
+]

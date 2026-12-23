@@ -1450,3 +1450,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-23 | JBL | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate an Overweight position in JBL by deploying a conservative 25% allocation of the available 10,000 USD to capture AI infrastructure momentum. Implement a strict stop loss at 292.79 to manage the high ATR volatility and overextended technical profile. Maintain a 3-6 month time horizon while keeping the remaining cash reserves liquid to scale in on any potential pullbacks.
+
+**Investment Thesis**: The debate highlights a clash between strong fundamental catalysts and technical overextension, but the neutral-to-aggressive synthesis points toward an Overweight stance rather than a stagnant Hold. While the conservative analyst correctly flags a high Debt-to-Equity ratio of 313.1% and an overbought RSI of 70.49 trading above the upper Bollinger Band, these structural concerns are outweighed by the aggressive evidence of a fundamental re-rating driven by a doubling of AI-related guidance and strong high-performance computing positioning. Past portfolio lessons with stocks like KLAC demonstrate that initiating a position despite initial technical friction is more effective than missing a structural momentum shift. By limiting the initial exposure to a quarter of the portfolio cash and employing a hard stop at 292.79, we balance the immediate risk of a near-term mean-reversion retest of the 200-day SMA against the opportunity cost of missing the ongoing AI super-cycle. A thesis reversal would be triggered if debt pressures materialize into operational distress or if the price decisively breaks down below the 200-day SMA without a recovery.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-23 | TLN | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate exposure to TLN with a moderate, reduced initial allocation of 2.5% of the portfolio to balance secular AI growth momentum with high balance sheet leverage. Deploy staggered limit orders closer to 395.0 to avoid chasing the current price above the Bollinger Upper Band, and enforce a strict stop-loss at 380.0 over a 3-6 month time horizon.
+
+**Investment Thesis**: The investment thesis is anchored in the transformative nuclear-powered, co-located data center model tied to massive AI demand and PJM capacity shortfalls, supported by a forward EPS of $32.18 and TTM FCF generation of $941.6 million. While the conservative and neutral camps appropriately highlight severe balance sheet risks—specifically a debt-to-equity ratio of 596.94%, a current ratio of 0.89, ongoing insider selling, and high technical volatility with an ATR of 17.53—these fundamental and structural tailwinds outweigh short-term solvency fears. To mitigate the risk of technical overextension and high leverage in a 5% interest rate environment, a reduced position size of 2.5% combined with a lower entry target of 395.0 and a 380.0 stop-loss provides a disciplined way to participate in the breakout. What would change this thesis is an adverse regulatory ruling on data center power sharing, an unsustainable spike in interest rates that compromises debt service, or a decisive breakdown below the 380.0 stop-loss level.
+
+**Price Target**: 367.31
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+

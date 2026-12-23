@@ -123,3 +123,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-22,HPE,new,servers,48.46,677.99,465.93,Hold,Hold,Hold
 2026-12-22,TT,recheck,cooling_thermal,395.77,677.99,465.93,Overweight,Buy,Overweight
 2026-12-22,MTZ,new,grid_electrical,191.11,677.99,465.93,,,
+2026-12-23,JBL,new,servers,311.46,677.99,465.93,Overweight,Hold,Hold
+2026-12-23,MU,new,memory_storage,800.0,677.99,465.93,,,
+2026-12-23,TLN,recheck,power_nuclear,422.12,677.99,465.93,Overweight,Buy,Overweight

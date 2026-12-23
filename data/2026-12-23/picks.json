@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "picks": [
+    {
+      "ticker": "JBL",
+      "segment": "servers",
+      "why": "Jabil builds hardware for the funded buyers at 10.8x forward earnings with a 5% free-cash-flow yield and revenue up 51%, and it sits 30% below its high after the export sell-off. The watchlist has no active servers name, so this fills a gap with a cash-generating supplier rather than a debt-funded one.",
+      "risk": "A 5% operating margin leaves little cushion if hyperscaler orders slow in 2027 or export rules cut its China-linked production.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    },
+    {
+      "ticker": "MU",
+      "segment": "memory_storage",
+      "why": "Micron trades at 3.8x forward earnings with a 5% free-cash-flow yield, an 80% operating margin and a new $36bn buyback, 38% below its high. That price already assumes the cycle has peaked, which is the retired memory thesis this pick is meant to test.",
+      "risk": "Spot prices are already falling and forward earnings at a cyclical peak make the multiple look cheaper than it is; Chinese retaliation is aimed at memory.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak", "ai-trade-crowded-at-high-rates"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "TER", "reason": "Foundry equipment already has KLAC and TSM on the watchlist, and a 2% cash yield at 18x is not cheap enough." },
+    { "ticker": "ASML", "reason": "Direct target of the export bill and the MATCH Act at 21x forward earnings; wait for the veto decision." },
+    { "ticker": "DELL", "reason": "Same segment as Jabil with a lower cash yield (2% against 5%)." },
+    { "ticker": "CAMT", "reason": "No free-cash-flow figure and 63% off its high; cannot be checked against the cash-flow test." },
+    { "ticker": "NOW", "reason": "7% cash yield is attractive but AI software is rated underweight and it is the segment's laggard." },
+    { "ticker": "PRIM", "reason": "Grid is overweight but already has three watchlist names, and revenue is down 10% with a 3% margin." }
+  ]
+}

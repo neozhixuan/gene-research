@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "summary": {
-    "picks": 124,
-    "avg_vs_qqq": 0.0235,
-    "beating_qqq": 52
+    "picks": 127,
+    "avg_vs_qqq": 0.0223,
+    "beating_qqq": 51
   },
   "scorecard": {
     "Hold": {
       "graded": 19,
       "hit_rate": 0.21,
-      "avg_vs_qqq": 0.0419
+      "avg_vs_qqq": 0.0409
     },
     "Overweight": {
-      "graded": 27,
-      "hit_rate": 0.41,
-      "avg_vs_qqq": 0.0317
+      "graded": 29,
+      "hit_rate": 0.45,
+      "avg_vs_qqq": 0.0352
     },
     "Underweight": {
       "graded": 1,
@@ -23,49 +23,49 @@
     }
   },
   "baselines": {
-    "pick_days": 43,
+    "pick_days": 44,
     "strategies": {
       "picks": {
         "label": "Claude's picks",
-        "days": 43,
-        "avg_return": 0.0383,
-        "avg_vs_qqq": 0.0235
+        "days": 44,
+        "avg_return": 0.0368,
+        "avg_vs_qqq": 0.0223
       },
       "ta_positive": {
         "label": "Picks rated Buy / Overweight",
-        "days": 27,
-        "avg_return": 0.048,
-        "avg_vs_qqq": 0.0332
+        "days": 28,
+        "avg_return": 0.0457,
+        "avg_vs_qqq": 0.0312
       },
       "screen_top": {
         "label": "Screen's #1 (no AI)",
-        "days": 43,
-        "avg_return": -0.0493,
-        "avg_vs_qqq": -0.0641
+        "days": 44,
+        "avg_return": -0.0482,
+        "avg_vs_qqq": -0.0627
       },
       "shortlist_avg": {
         "label": "Random shortlist pick (average)",
-        "days": 43,
-        "avg_return": 0.0188,
-        "avg_vs_qqq": 0.004
+        "days": 44,
+        "avg_return": 0.0182,
+        "avg_vs_qqq": 0.0037
       },
       "universe": {
         "label": "Whole universe, equal weight",
-        "days": 43,
-        "avg_return": 0.0291,
-        "avg_vs_qqq": 0.0143
+        "days": 44,
+        "avg_return": 0.0282,
+        "avg_vs_qqq": 0.0137
       },
       "QQQ": {
         "label": "QQQ (Nasdaq-100)",
-        "days": 43,
-        "avg_return": 0.0148,
-        "avg_vs_qqq": -0.0
+        "days": 44,
+        "avg_return": 0.0145,
+        "avg_vs_qqq": 0.0
       },
       "SMH": {
         "label": "SMH (chip stocks)",
-        "days": 43,
-        "avg_return": -0.0074,
-        "avg_vs_qqq": -0.0222
+        "days": 44,
+        "avg_return": -0.0073,
+        "avg_vs_qqq": -0.0218
       }
     }
   },
@@ -74,6 +74,60 @@
     "hold_band": 0.05
   },
   "picks": [
+    {
+      "date": "2026-12-23",
+      "ticker": "JBL",
+      "kind": "new",
+      "segment": "servers",
+      "price": "311.46",
+      "qqq": "677.99",
+      "smh": "465.93",
+      "rating": "Overweight",
+      "trader": "Hold",
+      "research_manager": "Hold",
+      "now": 311.46,
+      "return": -0.0,
+      "vs_qqq": -0.0,
+      "vs_smh": -0.0,
+      "age_days": 0,
+      "correct": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MU",
+      "kind": "new",
+      "segment": "memory_storage",
+      "price": "800.0",
+      "qqq": "677.99",
+      "smh": "465.93",
+      "rating": "",
+      "trader": "",
+      "research_manager": "",
+      "now": 800.0,
+      "return": 0.0,
+      "vs_qqq": 0.0,
+      "vs_smh": 0.0,
+      "age_days": 0,
+      "correct": null
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "TLN",
+      "kind": "recheck",
+      "segment": "power_nuclear",
+      "price": "422.12",
+      "qqq": "677.99",
+      "smh": "465.93",
+      "rating": "Overweight",
+      "trader": "Buy",
+      "research_manager": "Overweight",
+      "now": 422.12,
+      "return": -0.0,
+      "vs_qqq": 0.0,
+      "vs_smh": 0.0,
+      "age_days": 0,
+      "correct": null
+    },
     {
       "date": "2026-12-22",
       "ticker": "HPE",
@@ -89,7 +143,7 @@
       "return": -0.0,
       "vs_qqq": -0.0,
       "vs_smh": -0.0,
-      "age_days": 0,
+      "age_days": 1,
       "correct": null
     },
     {
@@ -107,7 +161,7 @@
       "return": -0.0,
       "vs_qqq": -0.0,
       "vs_smh": -0.0,
-      "age_days": 0,
+      "age_days": 1,
       "correct": null
     },
     {
@@ -125,7 +179,7 @@
       "return": 0.0,
       "vs_qqq": 0.0,
       "vs_smh": 0.0,
-      "age_days": 0,
+      "age_days": 1,
       "correct": null
     },
     {
@@ -143,7 +197,7 @@
       "return": 0.0084,
       "vs_qqq": 0.0083,
       "vs_smh": 0.0183,
-      "age_days": 1,
+      "age_days": 2,
       "correct": null
     },
     {
@@ -161,7 +215,7 @@
       "return": 0.0051,
       "vs_qqq": 0.0049,
       "vs_smh": 0.015,
-      "age_days": 1,
+      "age_days": 2,
       "correct": null
     },
     {
@@ -179,7 +233,7 @@
       "return": 0.0055,
       "vs_qqq": 0.0054,
       "vs_smh": 0.0155,
-      "age_days": 1,
+      "age_days": 2,
       "correct": null
     },
     {
@@ -197,7 +251,7 @@
       "return": -0.0589,
       "vs_qqq": -0.0748,
       "vs_smh": -0.0539,
-      "age_days": 4,
+      "age_days": 5,
       "correct": null
     },
     {
@@ -215,7 +269,7 @@
       "return": 0.0155,
       "vs_qqq": -0.0004,
       "vs_smh": 0.0205,
-      "age_days": 4,
+      "age_days": 5,
       "correct": null
     },
     {
@@ -233,7 +287,7 @@
       "return": 0.0168,
       "vs_qqq": 0.0009,
       "vs_smh": 0.0218,
-      "age_days": 4,
+      "age_days": 5,
       "correct": null
     },
     {
@@ -251,7 +305,7 @@
       "return": 0.0925,
       "vs_qqq": 0.0314,
       "vs_smh": 0.0147,
-      "age_days": 5,
+      "age_days": 6,
       "correct": null
     },
     {
@@ -269,7 +323,7 @@
       "return": 0.052,
       "vs_qqq": -0.0092,
       "vs_smh": -0.0259,
-      "age_days": 5,
+      "age_days": 6,
       "correct": null
     },
     {
@@ -287,7 +341,7 @@
       "return": 0.0536,
       "vs_qqq": -0.0075,
       "vs_smh": -0.0242,
-      "age_days": 5,
+      "age_days": 6,
       "correct": null
     },
     {
@@ -305,7 +359,7 @@
       "return": 0.1278,
       "vs_qqq": 0.0547,
       "vs_smh": 0.0048,
-      "age_days": 6,
+      "age_days": 7,
       "correct": null
     },
     {
@@ -319,11 +373,11 @@
       "rating": "Hold",
       "trader": "Hold",
       "research_manager": "Hold",
-      "now": 440.11,
-      "return": 0.0684,
-      "vs_qqq": -0.0047,
-      "vs_smh": -0.0546,
-      "age_days": 6,
+      "now": 432.31,
+      "return": 0.0495,
+      "vs_qqq": -0.0236,
+      "vs_smh": -0.0735,
+      "age_days": 7,
       "correct": null
     },
     {
@@ -341,7 +395,7 @@
       "return": 0.0655,
       "vs_qqq": -0.0076,
       "vs_smh": -0.0575,
-      "age_days": 6,
+      "age_days": 7,
       "correct": null
     },
     {
@@ -359,7 +413,7 @@
       "return": 0.1744,
       "vs_qqq": 0.1013,
       "vs_smh": 0.0514,
-      "age_days": 7,
+      "age_days": 8,
       "correct": null
     },
     {
@@ -377,7 +431,7 @@
       "return": 0.219,
       "vs_qqq": 0.1459,
       "vs_smh": 0.0959,
-      "age_days": 7,
+      "age_days": 8,
       "correct": null
     },
     {
@@ -395,7 +449,7 @@
       "return": 0.0689,
       "vs_qqq": -0.0042,
       "vs_smh": -0.0542,
-      "age_days": 7,
+      "age_days": 8,
       "correct": null
     },
     {
@@ -413,7 +467,7 @@
       "return": 0.2,
       "vs_qqq": 0.1416,
       "vs_smh": 0.1089,
-      "age_days": 8,
+      "age_days": 9,
       "correct": null
     },
     {
@@ -431,7 +485,7 @@
       "return": 0.1323,
       "vs_qqq": 0.0739,
       "vs_smh": 0.0412,
-      "age_days": 8,
+      "age_days": 9,
       "correct": null
     },
     {
@@ -449,7 +503,7 @@
       "return": 0.1749,
       "vs_qqq": 0.1165,
       "vs_smh": 0.0838,
-      "age_days": 8,
+      "age_days": 9,
       "correct": null
     },
     {
@@ -467,7 +521,7 @@
       "return": 0.1264,
       "vs_qqq": 0.0546,
       "vs_smh": -0.0004,
-      "age_days": 11,
+      "age_days": 12,
       "correct": null
     },
     {
@@ -485,7 +539,7 @@
       "return": 0.0792,
       "vs_qqq": 0.0074,
       "vs_smh": -0.0476,
-      "age_days": 11,
+      "age_days": 12,
       "correct": null
     },
     {
@@ -503,7 +557,7 @@
       "return": 0.0745,
       "vs_qqq": 0.0028,
       "vs_smh": -0.0523,
-      "age_days": 11,
+      "age_days": 12,
       "correct": null
     },
     {
@@ -521,7 +575,7 @@
       "return": 0.1371,
       "vs_qqq": 0.0999,
       "vs_smh": 0.0679,
-      "age_days": 12,
+      "age_days": 13,
       "correct": null
     },
     {
@@ -539,7 +593,7 @@
       "return": -0.0068,
       "vs_qqq": -0.044,
       "vs_smh": -0.076,
-      "age_days": 12,
+      "age_days": 13,
       "correct": null
     },
     {
@@ -557,7 +611,7 @@
       "return": 0.2637,
       "vs_qqq": 0.2265,
       "vs_smh": 0.1944,
-      "age_days": 12,
+      "age_days": 13,
       "correct": null
     },
     {
@@ -575,7 +629,7 @@
       "return": 0.1237,
       "vs_qqq": 0.0802,
       "vs_smh": 0.022,
-      "age_days": 13,
+      "age_days": 14,
       "correct": null
     },
     {
@@ -593,7 +647,7 @@
       "return": 0.1362,
       "vs_qqq": 0.0927,
       "vs_smh": 0.0345,
-      "age_days": 13,
+      "age_days": 14,
       "correct": null
     },
     {
@@ -611,7 +665,7 @@
       "return": 0.0287,
       "vs_qqq": -0.0148,
       "vs_smh": -0.073,
-      "age_days": 13,
+      "age_days": 14,
       "correct": null
     },
     {
@@ -629,7 +683,7 @@
       "return": 0.1447,
       "vs_qqq": 0.0922,
       "vs_smh": 0.044,
-      "age_days": 14,
+      "age_days": 15,
       "correct": null
     },
     {
@@ -647,7 +701,7 @@
       "return": 0.1797,
       "vs_qqq": 0.1272,
       "vs_smh": 0.0791,
-      "age_days": 14,
+      "age_days": 15,
       "correct": null
     },
     {
@@ -665,7 +719,7 @@
       "return": 0.3172,
       "vs_qqq": 0.2647,
       "vs_smh": 0.2166,
-      "age_days": 14,
+      "age_days": 15,
       "correct": null
     },
     {
@@ -683,7 +737,7 @@
       "return": 0.0485,
       "vs_qqq": 0.0124,
       "vs_smh": -0.0086,
-      "age_days": 15,
+      "age_days": 16,
       "correct": null
     },
     {
@@ -701,7 +755,7 @@
       "return": 0.0644,
       "vs_qqq": 0.0284,
       "vs_smh": 0.0074,
-      "age_days": 15,
+      "age_days": 16,
       "correct": null
     },
     {
@@ -719,7 +773,7 @@
       "return": -0.0871,
       "vs_qqq": -0.0958,
       "vs_smh": -0.0802,
-      "age_days": 18,
+      "age_days": 19,
       "correct": null
     },
     {
@@ -737,7 +791,7 @@
       "return": -0.0533,
       "vs_qqq": -0.062,
       "vs_smh": -0.0464,
-      "age_days": 18,
+      "age_days": 19,
       "correct": null
     },
     {
@@ -755,7 +809,7 @@
       "return": -0.0479,
       "vs_qqq": -0.0566,
       "vs_smh": -0.041,
-      "age_days": 18,
+      "age_days": 19,
       "correct": null
     },
     {
@@ -773,7 +827,7 @@
       "return": 0.042,
       "vs_qqq": 0.0244,
       "vs_smh": 0.019,
-      "age_days": 19,
+      "age_days": 20,
       "correct": null
     },
     {
@@ -791,7 +845,7 @@
       "return": -0.0252,
       "vs_qqq": -0.0428,
       "vs_smh": -0.0482,
-      "age_days": 19,
+      "age_days": 20,
       "correct": null
     },
     {
@@ -809,7 +863,7 @@
       "return": -0.1079,
       "vs_qqq": -0.1255,
       "vs_smh": -0.1309,
-      "age_days": 19,
+      "age_days": 20,
       "correct": null
     },
     {
@@ -823,11 +877,11 @@
       "rating": "Overweight",
       "trader": "Buy",
       "research_manager": "Overweight",
-      "now": 440.11,
-      "return": -0.0208,
-      "vs_qqq": -0.0327,
-      "vs_smh": -0.0183,
-      "age_days": 20,
+      "now": 432.31,
+      "return": -0.0382,
+      "vs_qqq": -0.0501,
+      "vs_smh": -0.0356,
+      "age_days": 21,
       "correct": null
     },
     {
@@ -845,7 +899,7 @@
       "return": 0.1786,
       "vs_qqq": 0.1667,
       "vs_smh": 0.1812,
-      "age_days": 20,
+      "age_days": 21,
       "correct": null
     },
     {
@@ -863,7 +917,7 @@
       "return": 0.0867,
       "vs_qqq": 0.0748,
       "vs_smh": 0.0892,
-      "age_days": 20,
+      "age_days": 21,
       "correct": null
     },
     {
@@ -881,7 +935,7 @@
       "return": 0.023,
       "vs_qqq": -0.0071,
       "vs_smh": -0.0142,
-      "age_days": 21,
+      "age_days": 22,
       "correct": null
     },
     {
@@ -899,7 +953,7 @@
       "return": 0.0391,
       "vs_qqq": 0.009,
       "vs_smh": 0.0019,
-      "age_days": 21,
+      "age_days": 22,
       "correct": null
     },
     {
@@ -917,7 +971,7 @@
       "return": 0.0326,
       "vs_qqq": 0.0024,
       "vs_smh": -0.0046,
-      "age_days": 21,
+      "age_days": 22,
       "correct": null
     },
     {
@@ -935,7 +989,7 @@
       "return": 0.076,
       "vs_qqq": 0.0346,
       "vs_smh": 0.0172,
-      "age_days": 22,
+      "age_days": 23,
       "correct": null
     },
     {
@@ -953,7 +1007,7 @@
       "return": -0.0133,
       "vs_qqq": -0.0548,
       "vs_smh": -0.0721,
-      "age_days": 22,
+      "age_days": 23,
       "correct": null
     },
     {
@@ -971,7 +1025,7 @@
       "return": 0.1441,
       "vs_qqq": 0.1027,
       "vs_smh": 0.0853,
-      "age_days": 22,
+      "age_days": 23,
       "correct": null
     },
     {
@@ -989,7 +1043,7 @@
       "return": 0.4453,
       "vs_qqq": 0.3758,
       "vs_smh": 0.3424,
-      "age_days": 26,
+      "age_days": 27,
       "correct": null
     },
     {
@@ -1007,7 +1061,7 @@
       "return": 0.1973,
       "vs_qqq": 0.1278,
       "vs_smh": 0.0944,
-      "age_days": 26,
+      "age_days": 27,
       "correct": null
     },
     {
@@ -1025,7 +1079,7 @@
       "return": 0.0331,
       "vs_qqq": -0.0364,
       "vs_smh": -0.0698,
-      "age_days": 26,
+      "age_days": 27,
       "correct": null
     },
     {
@@ -1043,8 +1097,8 @@
       "return": 0.1002,
       "vs_qqq": 0.0377,
       "vs_smh": 0.0084,
-      "age_days": 27,
-      "correct": null
+      "age_days": 28,
+      "correct": true
     },
     {
       "date": "2026-11-25",
@@ -1061,8 +1115,8 @@
       "return": 0.1904,
       "vs_qqq": 0.1279,
       "vs_smh": 0.0986,
-      "age_days": 27,
-      "correct": null
+      "age_days": 28,
+      "correct": true
     },
     {
       "date": "2026-11-25",
@@ -1079,7 +1133,7 @@
       "return": 0.2678,
       "vs_qqq": 0.2053,
       "vs_smh": 0.176,
-      "age_days": 27,
+      "age_days": 28,
       "correct": null
     },
     {
@@ -1097,7 +1151,7 @@
       "return": 0.1163,
       "vs_qqq": 0.0748,
       "vs_smh": 0.1038,
-      "age_days": 28,
+      "age_days": 29,
       "correct": false
     },
     {
@@ -1115,7 +1169,7 @@
       "return": -0.0374,
       "vs_qqq": -0.0788,
       "vs_smh": -0.0499,
-      "age_days": 28,
+      "age_days": 29,
       "correct": null
     },
     {
@@ -1133,7 +1187,7 @@
       "return": 0.3795,
       "vs_qqq": 0.2653,
       "vs_smh": 0.2149,
-      "age_days": 29,
+      "age_days": 30,
       "correct": false
     },
     {
@@ -1151,7 +1205,7 @@
       "return": 0.2679,
       "vs_qqq": 0.1536,
       "vs_smh": 0.1033,
-      "age_days": 29,
+      "age_days": 30,
       "correct": false
     },
     {
@@ -1169,7 +1223,7 @@
       "return": 0.3206,
       "vs_qqq": 0.2064,
       "vs_smh": 0.156,
-      "age_days": 29,
+      "age_days": 30,
       "correct": null
     },
     {
@@ -1187,7 +1241,7 @@
       "return": 0.0653,
       "vs_qqq": 0.0142,
       "vs_smh": 0.0241,
-      "age_days": 32,
+      "age_days": 33,
       "correct": true
     },
     {
@@ -1205,7 +1259,7 @@
       "return": 0.0386,
       "vs_qqq": -0.0125,
       "vs_smh": -0.0026,
-      "age_days": 32,
+      "age_days": 33,
       "correct": true
     },
     {
@@ -1223,7 +1277,7 @@
       "return": 0.2631,
       "vs_qqq": 0.212,
       "vs_smh": 0.2219,
-      "age_days": 32,
+      "age_days": 33,
       "correct": null
     },
     {
@@ -1241,7 +1295,7 @@
       "return": 0.1343,
       "vs_qqq": 0.1063,
       "vs_smh": 0.1204,
-      "age_days": 33,
+      "age_days": 34,
       "correct": true
     },
     {
@@ -1259,7 +1313,7 @@
       "return": 0.1857,
       "vs_qqq": 0.1577,
       "vs_smh": 0.1718,
-      "age_days": 33,
+      "age_days": 34,
       "correct": true
     },
     {
@@ -1277,7 +1331,7 @@
       "return": -0.0126,
       "vs_qqq": -0.0407,
       "vs_smh": -0.0265,
-      "age_days": 33,
+      "age_days": 34,
       "correct": null
     },
     {
@@ -1295,7 +1349,7 @@
       "return": 0.1124,
       "vs_qqq": 0.0803,
       "vs_smh": 0.0997,
-      "age_days": 34,
+      "age_days": 35,
       "correct": false
     },
     {
@@ -1313,7 +1367,7 @@
       "return": -0.0002,
       "vs_qqq": -0.0322,
       "vs_smh": -0.0129,
-      "age_days": 34,
+      "age_days": 35,
       "correct": false
     },
     {
@@ -1331,7 +1385,7 @@
       "return": -0.1865,
       "vs_qqq": -0.2186,
       "vs_smh": -0.1992,
-      "age_days": 34,
+      "age_days": 35,
       "correct": null
     },
     {
@@ -1345,11 +1399,11 @@
       "rating": "Hold",
       "trader": "Hold",
       "research_manager": "Hold",
-      "now": 440.11,
-      "return": 0.0369,
-      "vs_qqq": 0.0124,
-      "vs_smh": 0.0282,
-      "age_days": 35,
+      "now": 432.31,
+      "return": 0.0186,
+      "vs_qqq": -0.006,
+      "vs_smh": 0.0098,
+      "age_days": 36,
       "correct": true
     },
     {
@@ -1367,7 +1421,7 @@
       "return": 0.131,
       "vs_qqq": 0.1064,
       "vs_smh": 0.1223,
-      "age_days": 35,
+      "age_days": 36,
       "correct": true
     },
     {
@@ -1385,7 +1439,7 @@
       "return": 0.1991,
       "vs_qqq": 0.1746,
       "vs_smh": 0.1904,
-      "age_days": 35,
+      "age_days": 36,
       "correct": null
     },
     {
@@ -1403,7 +1457,7 @@
       "return": 0.1796,
       "vs_qqq": 0.1824,
       "vs_smh": 0.2224,
-      "age_days": 36,
+      "age_days": 37,
       "correct": false
     },
     {
@@ -1421,7 +1475,7 @@
       "return": 0.1692,
       "vs_qqq": 0.172,
       "vs_smh": 0.212,
-      "age_days": 36,
+      "age_days": 37,
       "correct": true
     },
     {
@@ -1439,7 +1493,7 @@
       "return": 0.2395,
       "vs_qqq": 0.2423,
       "vs_smh": 0.2822,
-      "age_days": 36,
+      "age_days": 37,
       "correct": null
     },
     {
@@ -1457,7 +1511,7 @@
       "return": -0.1659,
       "vs_qqq": -0.1511,
       "vs_smh": -0.0945,
-      "age_days": 39,
+      "age_days": 40,
       "correct": false
     },
     {
@@ -1475,7 +1529,7 @@
       "return": -0.0695,
       "vs_qqq": -0.0547,
       "vs_smh": 0.0019,
-      "age_days": 39,
+      "age_days": 40,
       "correct": false
     },
     {
@@ -1493,7 +1547,7 @@
       "return": -0.902,
       "vs_qqq": -0.8872,
       "vs_smh": -0.8307,
-      "age_days": 39,
+      "age_days": 40,
       "correct": null
     },
     {
@@ -1511,7 +1565,7 @@
       "return": 0.1704,
       "vs_qqq": 0.1884,
       "vs_smh": 0.2514,
-      "age_days": 40,
+      "age_days": 41,
       "correct": true
     },
     {
@@ -1529,7 +1583,7 @@
       "return": -0.0482,
       "vs_qqq": -0.0302,
       "vs_smh": 0.0328,
-      "age_days": 40,
+      "age_days": 41,
       "correct": false
     },
     {
@@ -1547,7 +1601,7 @@
       "return": -0.0808,
       "vs_qqq": -0.0628,
       "vs_smh": 0.0002,
-      "age_days": 40,
+      "age_days": 41,
       "correct": null
     },
     {
@@ -1565,7 +1619,7 @@
       "return": 0.1687,
       "vs_qqq": 0.1639,
       "vs_smh": 0.2053,
-      "age_days": 41,
+      "age_days": 42,
       "correct": true
     },
     {
@@ -1583,7 +1637,7 @@
       "return": -0.0658,
       "vs_qqq": -0.0706,
       "vs_smh": -0.0293,
-      "age_days": 41,
+      "age_days": 42,
       "correct": false
     },
     {
@@ -1601,7 +1655,7 @@
       "return": -0.1406,
       "vs_qqq": -0.1454,
       "vs_smh": -0.104,
-      "age_days": 41,
+      "age_days": 42,
       "correct": null
     },
     {
@@ -1619,7 +1673,7 @@
       "return": 0.1119,
       "vs_qqq": 0.1139,
       "vs_smh": 0.1559,
-      "age_days": 42,
+      "age_days": 43,
       "correct": true
     },
     {
@@ -1637,7 +1691,7 @@
       "return": 0.2085,
       "vs_qqq": 0.2105,
       "vs_smh": 0.2526,
-      "age_days": 42,
+      "age_days": 43,
       "correct": false
     },
     {
@@ -1655,7 +1709,7 @@
       "return": -0.2084,
       "vs_qqq": -0.2064,
       "vs_smh": -0.1643,
-      "age_days": 42,
+      "age_days": 43,
       "correct": null
     },
     {
@@ -1673,7 +1727,7 @@
       "return": -0.0137,
       "vs_qqq": -0.0471,
       "vs_smh": -0.0179,
-      "age_days": 43,
+      "age_days": 44,
       "correct": false
     },
     {
@@ -1691,7 +1745,7 @@
       "return": 0.2355,
       "vs_qqq": 0.2021,
       "vs_smh": 0.2312,
-      "age_days": 43,
+      "age_days": 44,
       "correct": false
     },
     {
@@ -1709,7 +1763,7 @@
       "return": 0.0617,
       "vs_qqq": 0.0284,
       "vs_smh": 0.0575,
-      "age_days": 43,
+      "age_days": 44,
       "correct": null
     },
     {
@@ -1727,7 +1781,7 @@
       "return": 0.3017,
       "vs_qqq": 0.2539,
       "vs_smh": 0.261,
-      "age_days": 46,
+      "age_days": 47,
       "correct": true
     },
     {
@@ -1745,7 +1799,7 @@
       "return": 0.1785,
       "vs_qqq": 0.1307,
       "vs_smh": 0.1379,
-      "age_days": 46,
+      "age_days": 47,
       "correct": false
     },
     {
@@ -1763,7 +1817,7 @@
       "return": 0.2719,
       "vs_qqq": 0.2241,
       "vs_smh": 0.2312,
-      "age_days": 46,
+      "age_days": 47,
       "correct": null
     },
     {
@@ -1781,7 +1835,7 @@
       "return": 0.3576,
       "vs_qqq": 0.3682,
       "vs_smh": 0.459,
-      "age_days": 48,
+      "age_days": 49,
       "correct": true
     },
     {
@@ -1799,7 +1853,7 @@
       "return": -0.0644,
       "vs_qqq": -0.0538,
       "vs_smh": 0.037,
-      "age_days": 48,
+      "age_days": 49,
       "correct": false
     },
     {
@@ -1817,7 +1871,7 @@
       "return": -0.0641,
       "vs_qqq": -0.0535,
       "vs_smh": 0.0373,
-      "age_days": 48,
+      "age_days": 49,
       "correct": null
     },
     {
@@ -1835,7 +1889,7 @@
       "return": -0.0945,
       "vs_qqq": -0.0899,
       "vs_smh": -0.0111,
-      "age_days": 49,
+      "age_days": 50,
       "correct": false
     },
     {
@@ -1853,7 +1907,7 @@
       "return": -0.13,
       "vs_qqq": -0.1255,
       "vs_smh": -0.0467,
-      "age_days": 49,
+      "age_days": 50,
       "correct": false
     },
     {
@@ -1871,7 +1925,7 @@
       "return": 0.0064,
       "vs_qqq": 0.011,
       "vs_smh": 0.0898,
-      "age_days": 49,
+      "age_days": 50,
       "correct": null
     },
     {
@@ -1889,7 +1943,7 @@
       "return": -0.1005,
       "vs_qqq": -0.0824,
       "vs_smh": 0.0078,
-      "age_days": 50,
+      "age_days": 51,
       "correct": false
     },
     {
@@ -1907,7 +1961,7 @@
       "return": -0.0359,
       "vs_qqq": -0.0178,
       "vs_smh": 0.0724,
-      "age_days": 50,
+      "age_days": 51,
       "correct": true
     },
     {
@@ -1925,7 +1979,7 @@
       "return": -0.3322,
       "vs_qqq": -0.3141,
       "vs_smh": -0.224,
-      "age_days": 50,
+      "age_days": 51,
       "correct": null
     },
     {
@@ -1943,7 +1997,7 @@
       "return": -0.1268,
       "vs_qqq": -0.0745,
       "vs_smh": 0.0437,
-      "age_days": 53,
+      "age_days": 54,
       "correct": false
     },
     {
@@ -1961,7 +2015,7 @@
       "return": 0.1183,
       "vs_qqq": 0.1705,
       "vs_smh": 0.2888,
-      "age_days": 53,
+      "age_days": 54,
       "correct": true
     },
     {
@@ -1979,7 +2033,7 @@
       "return": -0.1708,
       "vs_qqq": -0.1186,
       "vs_smh": -0.0004,
-      "age_days": 53,
+      "age_days": 54,
       "correct": null
     },
     {
@@ -1997,7 +2051,7 @@
       "return": -0.1781,
       "vs_qqq": -0.1125,
       "vs_smh": 0.0011,
-      "age_days": 54,
+      "age_days": 55,
       "correct": false
     },
     {
@@ -2015,7 +2069,7 @@
       "return": -0.1864,
       "vs_qqq": -0.1207,
       "vs_smh": -0.0071,
-      "age_days": 54,
+      "age_days": 55,
       "correct": false
     },
     {
@@ -2033,7 +2087,7 @@
       "return": 0.1364,
       "vs_qqq": 0.202,
       "vs_smh": 0.3156,
-      "age_days": 54,
+      "age_days": 55,
       "correct": null
     },
     {
@@ -2051,7 +2105,7 @@
       "return": -0.0646,
       "vs_qqq": -0.0047,
       "vs_smh": 0.1003,
-      "age_days": 55,
+      "age_days": 56,
       "correct": false
     },
     {
@@ -2069,7 +2123,7 @@
       "return": -0.0972,
       "vs_qqq": -0.0372,
       "vs_smh": 0.0678,
-      "age_days": 55,
+      "age_days": 56,
       "correct": false
     },
     {
@@ -2083,11 +2137,11 @@
       "rating": "",
       "trader": "",
       "research_manager": "",
-      "now": 440.11,
-      "return": 0.0134,
-      "vs_qqq": 0.0734,
-      "vs_smh": 0.1784,
-      "age_days": 55,
+      "now": 432.31,
+      "return": -0.0045,
+      "vs_qqq": 0.0554,
+      "vs_smh": 0.1604,
+      "age_days": 56,
       "correct": null
     },
     {
@@ -2105,7 +2159,7 @@
       "return": 0.0718,
       "vs_qqq": 0.1198,
       "vs_smh": 0.2116,
-      "age_days": 56,
+      "age_days": 57,
       "correct": false
     },
     {
@@ -2123,7 +2177,7 @@
       "return": 0.1653,
       "vs_qqq": 0.2133,
       "vs_smh": 0.305,
-      "age_days": 56,
+      "age_days": 57,
       "correct": false
     },
     {
@@ -2141,7 +2195,7 @@
       "return": -0.0133,
       "vs_qqq": 0.0348,
       "vs_smh": 0.1265,
-      "age_days": 56,
+      "age_days": 57,
       "correct": null
     },
     {
@@ -2159,7 +2213,7 @@
       "return": 0.0663,
       "vs_qqq": 0.1038,
       "vs_smh": 0.1825,
-      "age_days": 57,
+      "age_days": 58,
       "correct": false
     },
     {
@@ -2177,7 +2231,7 @@
       "return": -0.0884,
       "vs_qqq": -0.0509,
       "vs_smh": 0.0278,
-      "age_days": 57,
+      "age_days": 58,
       "correct": false
     },
     {
@@ -2195,7 +2249,7 @@
       "return": 0.1368,
       "vs_qqq": 0.1743,
       "vs_smh": 0.2531,
-      "age_days": 57,
+      "age_days": 58,
       "correct": null
     },
     {
@@ -2213,7 +2267,7 @@
       "return": -0.0486,
       "vs_qqq": -0.0111,
       "vs_smh": 0.0611,
-      "age_days": 60,
+      "age_days": 61,
       "correct": false
     },
     {
@@ -2231,7 +2285,7 @@
       "return": -0.1264,
       "vs_qqq": -0.0888,
       "vs_smh": -0.0167,
-      "age_days": 60,
+      "age_days": 61,
       "correct": false
     },
     {
@@ -2249,7 +2303,7 @@
       "return": 0.093,
       "vs_qqq": 0.1581,
       "vs_smh": 0.256,
-      "age_days": 61,
+      "age_days": 62,
       "correct": true
     },
     {
@@ -2267,7 +2321,7 @@
       "return": -0.1244,
       "vs_qqq": -0.0593,
       "vs_smh": 0.0386,
-      "age_days": 61,
+      "age_days": 62,
       "correct": false
     },
     {
@@ -2285,7 +2339,7 @@
       "return": 0.1582,
       "vs_qqq": 0.2264,
       "vs_smh": 0.3237,
-      "age_days": 62,
+      "age_days": 63,
       "correct": false
     },
     {
@@ -2303,7 +2357,7 @@
       "return": -0.9341,
       "vs_qqq": -0.8659,
       "vs_smh": -0.7686,
-      "age_days": 62,
+      "age_days": 63,
       "correct": false
     }
   ]
