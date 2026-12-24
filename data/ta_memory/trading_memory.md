@@ -1240,7 +1240,7 @@ The 5-day alpha of +9.2% suggests the directional call was overly cautious, thou
 
 <!-- ENTRY_END -->
 
-[2026-12-14 | ALAB | Overweight | pending]
+[2026-12-14 | ALAB | Overweight | +10.9% | +4.8% | 5d | resolved:2026-12-22]
 
 DECISION:
 **Rating**: Overweight
@@ -1253,9 +1253,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of +4.8% confirms the immediate directional accuracy of the overweight call, though this short window is insufficient to validate the broader 3-6 month fundamental thesis. This rapid outperformance reinforces the view that the valuation reset was mispriced, validating my decision to initiate a position despite technical headwinds. Moving forward, I will prioritize quantifying the impact of high-beta volatility on entry sizing to avoid under-allocating during periods of strong mean reversion.
+
 <!-- ENTRY_END -->
 
-[2026-12-14 | VRT | Overweight | pending]
+[2026-12-14 | VRT | Overweight | +8.0% | +1.8% | 5d | resolved:2026-12-22]
 
 DECISION:
 **Rating**: Overweight
@@ -1268,9 +1271,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 1.8% alpha against the SPY confirms the directional accuracy of the bullish call, though the five-day window remains too short to validate the 3-6 month thesis. This short-term outperformance supports the view that the stock was fundamentally oversold, yet the high volatility necessitates ongoing caution regarding the stop-loss level. Moving forward, I will prioritize quantifying the specific technical triggers that initiate a move, rather than relying solely on oversold valuation metrics.
+
 <!-- ENTRY_END -->
 
-[2026-12-15 | CIEN | Overweight | pending]
+[2026-12-15 | CIEN | Overweight | -1.8% | -7.6% | 5d | resolved:2026-12-23]
 
 DECISION:
 **Rating**: Overweight
@@ -1283,9 +1289,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -7.6% alpha relative to the SPY over the initial 5-day window reflects an immediate failure of the directional call, though this period remains far too short to judge the long-term validity of the 3-6 month thesis. While the underperformance highlights the risks of catching a falling knife, the initial price degradation underscores the danger of ignoring technical momentum despite strong fundamentals. I will incorporate a mandatory relative strength filter in future analyses to avoid initiating positions while a stock is actively breaking down below key moving averages.
+
 <!-- ENTRY_END -->
 
-[2026-12-15 | ANET | Overweight | pending]
+[2026-12-15 | ANET | Overweight | +13.6% | +7.7% | 5d | resolved:2026-12-23]
 
 DECISION:
 **Rating**: Overweight
@@ -1297,6 +1306,9 @@ DECISION:
 **Price Target**: 270.0
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of +7.7% validates the bullish directional call, though this short window is insufficient to judge the multi-month secular thesis. This initial momentum supports the view that hyperscaler demand can override near-term macro headwinds and insider selling pressure. Moving forward, I will prioritize setting tighter entry tranches when high-beta assets exhibit significant ATR volatility to better manage the impact of sudden market moves.
 
 <!-- ENTRY_END -->
 
@@ -1475,6 +1487,36 @@ DECISION:
 **Investment Thesis**: The investment thesis is anchored in the transformative nuclear-powered, co-located data center model tied to massive AI demand and PJM capacity shortfalls, supported by a forward EPS of $32.18 and TTM FCF generation of $941.6 million. While the conservative and neutral camps appropriately highlight severe balance sheet risks—specifically a debt-to-equity ratio of 596.94%, a current ratio of 0.89, ongoing insider selling, and high technical volatility with an ATR of 17.53—these fundamental and structural tailwinds outweigh short-term solvency fears. To mitigate the risk of technical overextension and high leverage in a 5% interest rate environment, a reduced position size of 2.5% combined with a lower entry target of 395.0 and a 380.0 stop-loss provides a disciplined way to participate in the breakout. What would change this thesis is an adverse regulatory ruling on data center power sharing, an unsustainable spike in interest rates that compromises debt service, or a decisive breakdown below the 380.0 stop-loss level.
 
 **Price Target**: 367.31
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-24 | NRG | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain a Hold rating on NRG with no capital deployment, keeping the 10,000.00 USD portfolio entirely in cash. Monitor the 200-day SMA resistance and the Bollinger Upper Band near 110.71 closely before committing capital.
+
+**Investment Thesis**: The debate highlights a critical tension between short-term technical momentum and severe underlying structural vulnerabilities. The aggressive analyst points to a fortified $4.7 billion cash position and positive technical indicators such as a rising RSI at 62.72 and expansion above the 10-day EMA. However, the conservative analyst correctly emphasizes that this cash is defensive against a massive $27.5 billion total liability stack in a 5.02% 10-year Treasury yield environment. Furthermore, the neutral analyst highlights that proximity to the Bollinger Upper Band of 110.71 and heavy overhead resistance near the 200-day SMA make an immediate entry uncompensated. While the technical momentum is attractive, the macroeconomic debt-servicing headwinds and valuation-to-liability disconnect keep the evidence finely balanced, making a Hold stance the most prudent strategy until a confirmed breakout or a pullback to deeper support occurs.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-24 | AAON | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain a Hold position on AAON by preserving the current cash allocation while monitoring for a decisive test of the 10 EMA support at 86.50 or a breakout above the 200 SMA at 94.23. The time horizon is 3-6 months, balancing secular AI data center growth against significant near-term financial gravity and high valuation multiples.
+
+**Investment Thesis**: The debate demonstrates a fundamental deadlock between robust structural growth drivers and severe macro and financial headwinds. The aggressive case highlights AAON's pivotal role in AI data center cooling through the BASX acquisition, supported by a solid debt-to-equity ratio of 37.49% and positive short-term momentum above the 50 SMA. However, the conservative and neutral analyses successfully show that these strengths are directly countered by significant negative free cash flow of $122.43 million, persistent insider selling throughout 2026, a high TTM P/E of 36.23, and a restrictive 5% interest rate environment that punishes cash-burning growth. While prior lessons in ANET and VRT indicate that hyperscaler demand can sometimes override near-term headwinds, past trades in AAON also show the risks of catching falling knives without solid technical confirmation. Because the evidence remains balanced between exciting secular tailwinds and heavy valuation friction, a Hold stance is warranted until the company demonstrates free cash flow recovery or breaks decisively above its 200 SMA.
+
+**Price Target**: not provided
 
 **Time Horizon**: 3-6 months
 

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-24",
+  "previous": "2026-12-23",
+  "headline": "The US and China extended their trade truce by six months and the President warned the chip export bill risks a trade war, so AI hardware bounced on Wednesday (Semis ETF +1.8%, neoclouds +4.0%) even as core inflation hit a three-year high and the 10-year yield rose to 5.03%.",
+  "regime": "Relief rally in thin holiday trade: the S&P closed at 7,378 (+0.8% on the day, +5.8% over five days), the Nasdaq +1.1% and VIX fell to 15.6. Every AI-bottleneck segment rose on Wednesday except hyperscalers and software, which were flat; over five days power (+10.6%), servers (+9.5%) and compute (+9.2%) lead, while foundry equipment (-1.0%) and memory (+0.6%) lag because the export bill targets them most directly. The Semis ETF at 451.68 is still below Monday's 465.93, so Tuesday's export-bill damage has been only partly repaired. The backdrop is not easy: core inflation is at a three-year high (a4d167a2efbd) and the 10-year sits above 5%, so the bounce rests on politics (88327db6a287, 6a353266cf47) rather than on cheaper money.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 77,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "SpaceX's $50bn Arizona supercomputer depends on $3.6bn of grid upgrades and no on-site generation (d2f580d55433); power is the catch on doubling Colossus 2 by Jan 5 (b084f785bd85)",
+        "Quanta reports a record backlog from grid, generation and data-centre work (5c099be9562d); Amazon signs a 20-year nuclear contract and backs 12 small reactors (07349199e2cd)",
+        "Tape: power_nuclear +10.6% and grid_electrical +7.6% over five days, the first and fourth best segments",
+        "Against: Quanta screens 28% above fair value on cash flow (ab8efc4615cf); Eaton has lost about a quarter of its value (c8dca8157798); Vertiv fell 6.9% on Tuesday (259e437b8bf8); BofA cut its Oklo target (d24339ce18f3)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the largest single AI site announced this month is gated by grid work, and the power and grid groups led the rebound. Only +1 because the valuation objections (Quanta, GE Vernova) are getting louder."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 60,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "SpaceX is reported on track to buy about $250bn of Nvidia chips next year (9a8338ac4345)",
+        "Jabil beat and raised its fiscal 2027 outlook on AI demand (8e57afb0a443, e1315df6c954); HPE's quarterly sales rose about 50% (cd92a7c7dd12)",
+        "Tape: compute +9.2% and servers +9.5% over five days",
+        "Against: Nvidia may rein in its $70bn investment programme in 2027 (fd300f778d5a); Micron, Broadcom and CrowdStrike insiders sold into the bounce (4e7f01ae8521); foundry equipment is down 1.0% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+2: two suppliers reported actual sales growth (Jabil, HPE) rather than forecasts, and one buyer's 2027 order is put at $250bn. Held to +2 because that buyer funds itself by raising capital every quarter."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 94,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Analysts see large upside for IREN only 'despite funding risks' (2b7a4782cb56); Nebius is losing analyst confidence over capacity constraints (22d7cd5097bf); TeraWulf is raising more debt for its Justified site (2444c5c7aaec)",
+        "Burry says Oracle could fail if its biggest customer stumbles (a8e486cfd2ca)",
+        "Against: Altimeter bought back into CoreWeave as 'too cheap to ignore' (08cfabe0ff7e); CoreWeave +18.2% over five days and Applied Digital +8% (4933c97ef891); a $5.2bn Texas lease was signed (1ccfbcfc55cc); Nebius may need to borrow less than feared (8e52cbfe5518)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: a well-funded investor is buying the equity and a new multibillion-dollar lease got signed, so capital has not closed to the group. The balance sheets have not changed, so the cut is small."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: SK Hynix finished a 20tn won buyback six weeks early (0e4d51413e6d); Tom Lee says Micron's bears crowded in late (8e31960bf1d9); all three memory names screen cheap (89772cc038c3)",
+        "Against: Micron insiders sold into the rally (4e7f01ae8521); Sandisk is 70% below its June high on fears flash prices have peaked (27e3d30b9e39, 65c99ec6563b); memory is +0.6% over five days against +9% for compute"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. Yesterday's test was one more day of clean cash-return evidence; today brought a completed buyback but also insider selling and the weakest five-day tape after foundry equipment, so the test was not met."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Burry calls Oracle's bet 'catastrophically stupid'; the stock is down 39% this year (a8e486cfd2ca) and Ellison lost a third of his fortune (22ab398e7699)",
+        "Amazon adds a 20-year nuclear contract and 12 reactors to its commitments (07349199e2cd)",
+        "Against: Alphabet is called the cheapest it has been on one measure and gets a $400 target on cloud and TPUs (d27901a4de36, 8d98c44cce62); hyperscalers +7.9% over five days"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 78: Oracle remains the clear case and Alphabet the clear exception; no new cash-flow or borrowing figure today."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Core inflation is at a three-year high (a4d167a2efbd) and the 10-year yield rose to 5.03%; recession odds for 2027 are rising (4c26983338f7)",
+        "Apple, Nvidia and Microsoft are nearly 45% of the largest tech ETF (99acfa3c08be); insiders at Micron, Broadcom and CrowdStrike sold millions into the bounce (4e7f01ae8521)",
+        "Anthropic rose 10% in a day on a rumoured lease (1ccfbcfc55cc, 6d43fd4dca8b), which is how a crowded stock trades",
+        "Against: VIX 15.6, down 23.5% in five days; S&P +5.8% in five days; Burry is now bullish on Broadcom (e8bf34dd7683)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 88: hotter inflation and a higher yield support it, a falling VIX and a strong week argue against. The two roughly cancel."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 93,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Chanos: SpaceX must raise capital 'every three months' to pay a reported $250bn Nvidia bill, about a third of Nvidia's sales (9a8338ac4345)",
+        "Nvidia's $70bn of investments in customers faces a test and could be reined in during 2027 (fd300f778d5a); Nvidia will keep ownership of some systems, which hit Dell (5a0e9c0874c7)",
+        "Anthropic pays SpaceX $1.25bn a month for compute (a76f0c977945), so demand is circular among a few firms"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 93: today's items describe the same structure in more detail but add no new guarantee or default."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 65,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "SpaceX pays for its own $3.6bn of grid upgrades (d2f580d55433); Amazon signs 20-year power (07349199e2cd)",
+        "Arista +13.6% over five days; BofA sees 24% upside in Coherent after the export sell-off (422b7c21b0d3); Vertiv completed a 30 MW liquid-cooling site for a hyperscaler in Mumbai (c7296b7150fe)",
+        "Against: networking_optical is only +2.1% and cooling +2.4% over five days, well behind compute; Applied Opto is still down on the week"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the supplier leg that broke on Tuesday steadied (optical +2.4% on Wednesday) and the best-funded supplier, Arista, led. Small because the group still lags the chips it sold off with."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 86,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "Singapore is reported ready to charge Nvidia customer Megaspeed in a widening chip-smuggling case (639c61ba4098)",
+        "China threatens to curb rare-earth sales in response to the export bill (88327db6a287, ddeacf9007d3); ASML is in focus as a target of the curbs (ba30a145db82)",
+        "Against: the trade truce was extended six months (88327db6a287); the President says the bill risks 'a serious trade war' (6a353266cf47); a court found no credible evidence of misconduct in Nvidia's China sales (7f13e164c965); NVDA +14.2% over five days"
+      ],
+      "change": "weaker",
+      "change_note": "-2: a truce extension and a court win remove two near-term triggers. The bill has still passed with a veto-proof margin and a new criminal case is opening in Singapore, so most of the risk stands."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "+9.2% in five days on truce and veto hopes; the bill is still unsigned and a smuggling case is widening." },
+    "foundry_equipment": { "stance": "neutral", "note": "The only segment down over five days; Deutsche sees a valuation reset, but tool makers are the bill's direct targets." },
+    "memory_storage": { "stance": "underweight", "note": "Cheap on earnings, but insiders are selling and the group barely joined the bounce." },
+    "networking_optical": { "stance": "neutral", "note": "Steadied after Tuesday; Arista leads, China-exposed photonics lag, and the watchlist already holds five names." },
+    "servers": { "stance": "neutral", "note": "Jabil and HPE reported real growth; Dell at 10x forward earnings is 39% off its high on Nvidia's ownership change." },
+    "power_nuclear": { "stance": "neutral", "note": "Best five-day segment (+10.6%); contracted generators yes, reactor developers no. NRG lags the group at 11x earnings." },
+    "grid_electrical": { "stance": "overweight", "note": "SpaceX's site needs $3.6bn of grid work and Quanta's backlog is a record; valuations are the main objection." },
+    "cooling_thermal": { "stance": "neutral", "note": "+29% in a month but only +2.4% this week; demand intact, valuation exposed." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "CoreWeave +18% on Altimeter's buying; the debt is unchanged and every name fails the cash-flow gate." },
+    "hyperscalers": { "stance": "neutral", "note": "Alphabet looks cheap and funded; Oracle is the cautionary case." },
+    "ai_software": { "stance": "underweight", "note": "Palantir +13.6% in a week and Anthropic +10% in a day on a rumour: momentum, not value." }
+  },
+  "risks": [
+    "The export bill is signed or a veto is overridden, and China follows through on rare-earth curbs.",
+    "Core inflation at a three-year high pushes the 10-year further above 5% and compresses multiples across the AI trade.",
+    "The week's gains came in thin holiday volume and could reverse when full trading resumes in January.",
+    "A funding failure at a neocloud or at a large private buyer exposes how circular AI demand has become.",
+    "Power and grid stocks are now the leaders and are priced for it; they fell with chips on Tuesday."
+  ],
+  "watch": [
+    "The President's decision on the export bill and any response from Beijing on rare earths.",
+    "The 10-year yield against 5.00% after the inflation print.",
+    "Whether foundry equipment and memory join the rebound or keep lagging.",
+    "Musk's Jan 5 deadline for doubling Colossus 2 and what it says about power availability.",
+    "NRG and Dell after today's TradingAgents runs, and volume in the shortened Thursday session."
+  ]
+}

@@ -2,7 +2,7 @@
   "AAON": {
     "segment": "cooling_thermal",
     "added": "2026-11-12",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-11-12",
@@ -18,8 +18,15 @@
         "date": "2026-12-10",
         "rating": "Overweight",
         "kind": "recheck"
+      },
+      {
+        "date": "2026-12-24",
+        "rating": "Hold",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-12-24",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "ALAB": {
     "segment": "networking_optical",
@@ -142,26 +149,16 @@
   },
   "DELL": {
     "segment": "servers",
-    "added": "2026-11-03",
+    "added": "2026-12-24",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-11-03",
-        "rating": "Overweight",
+        "date": "2026-12-24",
+        "rating": null,
         "kind": "new"
-      },
-      {
-        "date": "2026-11-12",
-        "rating": "Overweight",
-        "kind": "recheck"
-      },
-      {
-        "date": "2026-11-26",
-        "rating": "Hold",
-        "kind": "recheck"
       }
     ],
-    "dropped": "2026-11-26",
+    "dropped": "2026-12-24",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "ETN": {
@@ -337,16 +334,16 @@
   },
   "NRG": {
     "segment": "power_nuclear",
-    "added": "2026-12-09",
+    "added": "2026-12-24",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-24",
         "rating": "Hold",
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-09",
+    "dropped": "2026-12-24",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "NVDA": {

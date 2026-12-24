@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-24",
+  "picks": [
+    {
+      "ticker": "NRG",
+      "segment": "power_nuclear",
+      "why": "Power is the scarce input and the watchlist holds only one generator; NRG trades at 11.4x forward earnings with a 6% free-cash-flow yield and 24% revenue growth. It is 43% off its high and was the weakest name in the best segment this week, so the price leaves more room than Vistra's.",
+      "risk": "It carries heavy debt and a large retail business, so it may not capture data-centre power pricing the way contracted nuclear owners do.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "DELL",
+      "segment": "servers",
+      "why": "Revenue is up 103% on AI servers and the stock trades at 10.3x forward earnings, 39% below its high and close to its 200-day average. Jabil's and HPE's results this week show the server demand is real, and the watchlist has only one server name.",
+      "risk": "Nvidia keeping ownership of some systems could move revenue and margin away from Dell, and an 11% operating margin leaves little cushion.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "vendor-financed-ai-demand"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Top score, but foundry equipment is the export bill's direct target and the only segment down this week; wait for the veto decision." },
+    { "ticker": "TER", "reason": "Same export exposure as ONTO at a higher multiple." },
+    { "ticker": "CAMT", "reason": "No free-cash-flow figure and the worst five-day move in its segment." },
+    { "ticker": "VST", "reason": "Good business but only 19% off its high after a 20% month; NRG is the cheaper way into the same segment." },
+    { "ticker": "NOW", "reason": "7% cash yield is attractive, but ai_software is rated underweight." },
+    { "ticker": "PRIM", "reason": "Overweight segment, but revenue is falling 10% and operating margin is 3%; the watchlist already has three grid names." }
+  ]
+}
