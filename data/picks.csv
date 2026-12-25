@@ -129,3 +129,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-24,NRG,new,power_nuclear,108.79,677.26,451.68,Hold,Hold,Hold
 2026-12-24,AAON,recheck,cooling_thermal,88.39,677.26,451.68,Hold,Hold,Hold
 2026-12-24,DELL,new,servers,360.77,677.26,451.68,,,
+2026-12-25,VST,new,power_nuclear,148.74,680.84,448.65,Overweight,Buy,Overweight
+2026-12-25,STX,recheck,memory_storage,601.03,680.84,448.65,Overweight,Buy,Overweight
+2026-12-25,AVGO,new,compute,398.38,680.84,448.65,,,

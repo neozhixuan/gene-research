@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-25",
+  "session": "US open Mon 28 Dec, 22:30 SGT (US markets are closed Fri 25 Dec for Christmas)",
+  "written_at": "2026-12-25T20:05:00+08:00",
+  "lean": "wait",
+  "bottom_line": "There is no US session tonight: markets are closed for Christmas and reopen Monday 28 Dec, with futures resuming Sunday 27 Dec at 5pm Chicago time. The ratings in power and grid still hold, but the President's promise to sign the chip export bill hits the worldview's top named risk and puts the optical, foundry and memory ratings in doubt. Use the weekend to see whether the bill is signed and how Beijing answers before acting on anything chip-related.",
+  "what_changed": [
+    "The President said he will not veto the chip export bill and will sign it. This is the worldview's first named risk; foundry equipment and optical are each down 9.2% over five days and memory 7.7%.",
+    "S&P cut Nvidia's credit rating to AA- with a negative outlook over its financial support for customers, which strengthens the vendor-financing thesis (bearish, 95).",
+    "PJM's capacity auction fell 16.3 GW short of its reliability requirement, which supports the power thesis (bullish, 79) and the TLN, VST, ETN, POWL and PWR ratings.",
+    "Thursday's close: S&P +0.7%, Semis ETF -0.7%, VIX 14.8, 10-year at 5.03%. No US trading, futures settlements or AI earnings since then because of the holiday.",
+    "New today: VST rated Overweight; STX re-checked and kept at Overweight; AVGO was not run (limit of two runs)."
+  ],
+  "names": [
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 207.05, "since_rated": 0.107, "catalyst": "Earnings 9 Feb", "take": "Up 10.7% since rated in a group that fell 9.2% this week; no need to chase before the bill news settles." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 234.54, "since_rated": 0.239, "catalyst": "Earnings 9 Feb", "take": "Up 23.9% since rated, well above the price the agents saw; the thesis is working but the entry is gone, so wait for a pullback." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 267.35, "since_rated": 0.07, "catalyst": "Earnings 11 Mar", "take": "Segment is neutral against an Overweight rating; hold off until optical stops falling." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 94.15, "since_rated": -0.121, "catalyst": "Earnings 3 Mar", "take": "Down 12.1% since rated and 14.1% behind QQQ; the rating is not working, so trust the neutral segment view and wait." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 335.28, "since_rated": 0.0, "catalyst": "Earnings 2 Feb", "take": "Flat since rated in an overweight segment; rating and worldview agree, and the price is the one the agents saw." },
+    { "ticker": "JBL", "segment": "servers", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 311.46, "last_price": 300.94, "since_rated": -0.034, "catalyst": "Earnings 17 Mar", "take": "Slightly cheaper than when rated after a 34% week; reasonable for a small position, not urgent." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-11", "rated_price": 136.25, "last_price": 138.6, "since_rated": 0.017, "catalyst": "Earnings 28 Jan", "take": "Rating and worldview disagree: the segment is now underweight and the rating predates the signing news. Trust the worldview and wait." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 632.33, "since_rated": 0.003, "catalyst": "Earnings 2 Feb", "take": "Its Marvell deal needs Beijing's approval, which is exactly what the bill puts at risk; wait." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 166.42, "since_rated": 0.115, "catalyst": "Earnings 2 Feb", "take": "Thesis intact, but up 11.5% since rated; a smaller size or a limit below the last close makes sense." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 667.85, "since_rated": 0.024, "catalyst": "Earnings 18 Feb", "take": "Rated Overweight four times and the segment is overweight; holds, with valuation the main objection." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 601.03, "last_price": 601.03, "since_rated": 0.0, "catalyst": "Earnings 26 Jan", "take": "Re-rated Overweight today, but the worldview rates memory underweight after a 7.7% weekly fall. The two disagree; wait for earnings on 26 Jan or a floor in the group." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 422.12, "last_price": 439.32, "since_rated": 0.041, "catalyst": "Earnings 25 Feb", "take": "The PJM shortfall directly helps a PJM generator; rating holds, up 4.1% in two days." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 348.11, "since_rated": -0.02, "catalyst": "Earnings 14 Jan", "take": "Segment is now underweight and earnings are three weeks out; wait for the bill's terms and the January report." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 397.33, "since_rated": 0.004, "catalyst": "Earnings 28 Jan", "take": "Best cooling name this week and near the rated price; a small position is defensible." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 185.55, "since_rated": 0.077, "catalyst": "Earnings 10 Feb", "take": "Worst cooling name this week and up 7.7% since rated; no hurry." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 148.74, "last_price": 148.74, "since_rated": 0.0, "catalyst": "Earnings 25 Feb", "take": "New today at the price the agents saw, in an overweight segment, but it rose 14% in a week; start small if at all." }
+  ],
+  "trust": "51 ratings have been graded so far. Picks rated Buy or Overweight average +0.4% against QQQ, ahead of the screen's top name (-10.4%) and a random shortlist pick (-3.8%), but all 133 picks together trail QQQ by 0.9%, so the edge is thin.",
+  "if_buying": [
+    "Nothing can be bought tonight; the next US open is Monday 28 Dec at 22:30 SGT, in thin holiday volume.",
+    "Overweight means a small starting position. The names where rating and worldview agree are ETN, PWR, TLN and VST.",
+    "Wait on KLAC, TSM, STX, LITE and CRDO until the bill is signed and Beijing has responded.",
+    "Use limit orders on Monday: ANET, POWL and ALAB are 10-24% above the prices the agents saw."
+  ],
+  "sources": [
+    { "title": "Market Holidays December 2026: Trading Hours and Closures", "url": "https://finpip.com/news/market-holidays-december-2026/" },
+    { "title": "Is the Stock Market Open on Christmas Day 2026? CME Futures Hours", "url": "https://www.financecalendar.com/event/cme-futures-christmas-day-2026/" },
+    { "title": "NYSE & Nasdaq: Christmas, Friday 25 December 2026", "url": "https://www.financecalendar.com/event/nyse-nasdaq-christmas-2026/" },
+    { "title": "Earnings Calendar", "url": "https://www.nasdaq.com/market-activity/earnings" }
+  ]
+}

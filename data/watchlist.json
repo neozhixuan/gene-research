@@ -97,16 +97,16 @@
   },
   "AVGO": {
     "segment": "compute",
-    "added": "2026-12-10",
+    "added": "2026-12-25",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-25",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-10",
+    "dropped": "2026-12-25",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "CIEN": {
@@ -469,6 +469,11 @@
         "date": "2026-12-10",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-25",
+        "rating": "Overweight",
+        "kind": "recheck"
       }
     ]
   },
@@ -566,27 +571,15 @@
   },
   "VST": {
     "segment": "power_nuclear",
-    "added": "2026-11-10",
-    "status": "dropped",
+    "added": "2026-12-25",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-11-10",
+        "date": "2026-12-25",
         "rating": "Overweight",
         "kind": "new"
-      },
-      {
-        "date": "2026-11-19",
-        "rating": "Overweight",
-        "kind": "recheck"
-      },
-      {
-        "date": "2026-12-09",
-        "rating": "Hold",
-        "kind": "recheck"
       }
-    ],
-    "dropped": "2026-12-09",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "WDC": {
     "segment": "memory_storage",

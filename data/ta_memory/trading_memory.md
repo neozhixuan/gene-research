@@ -1528,3 +1528,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-25 | VST | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a scaled position in VST with a moderate 0.75x to 1x allocation, capturing structural energy demand while managing elevated leverage risks. Deploy entry tranches near current levels around 148.74, utilizing an ATR-based stop-loss at 142.87 to protect capital over a 3-6 month time horizon.
+
+**Investment Thesis**: The investment thesis is driven by the structural supply shortage in the PJM grid featuring a 16.3 GW capacity shortfall, which grants VST elite pricing power as an AI data center energy backbone. While the conservative and neutral perspectives highlight legitimate concerns regarding a 336% debt-to-equity ratio, sustained insider selling, and high 5.02% Treasury yields, these risks are mitigated by VST's robust 46% ROE, strong operational cash flow, and positive technical momentum reclaiming the 200 SMA. The fundamental demand narrative decisively outweighs the macroeconomic and leverage headwinds when paired with a disciplined, scaled execution strategy. This thesis would change if sustained selling pressure breaches the 142.87 stop-loss level or if adverse regulatory changes impair data center expansion plans.
+
+**Price Target**: 201.0
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-25 | STX | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a scaled Overweight position in STX at current levels around $601.03, deploying a reduced tranche size to manage high ATR volatility. Accumulate gradually while monitoring moving average support and overhead resistance over a 3-6 month horizon.
+
+**Investment Thesis**: The fundamental bull case and institutional accumulation outweigh the conservative macro and technical warnings, supported by $3.67 billion in operating cash flow, positive shareholders' equity, and an attractive forward P/E of 9.29. Although the stock faces overhead resistance below the 200-day moving average ($718.85) and an elevated 10-year Treasury yield, waiting for full textbook confirmation would forfeit the value-arbitrage window. Past performance demonstrates that disciplined, staged entry into fundamentally strong assets can capture rapid recovery rallies despite short-term technical damage. The thesis would be invalidated if key support levels fail decisively and selling pressure overwhelms the fundamental cash floor.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
