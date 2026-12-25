@@ -1312,7 +1312,7 @@ The 5-day alpha of +7.7% validates the bullish directional call, though this sho
 
 <!-- ENTRY_END -->
 
-[2026-12-16 | POWL | Overweight | pending]
+[2026-12-16 | POWL | Overweight | +0.4% | -2.8% | 5d | resolved:2026-12-24]
 
 DECISION:
 **Rating**: Overweight
@@ -1325,9 +1325,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -2.8% alpha against the SPY confirms the stock's immediate relative weakness, though the five-day window is far too brief to assess a three-to-six-month value thesis. This underperformance underscores the risks of ignoring the prevailing bearish technical momentum cited in the initial analysis. Moving forward, I will prioritize confirming a technical trend reversal alongside deep value metrics to avoid catching a falling knife.
+
 <!-- ENTRY_END -->
 
-[2026-12-16 | HUBB | Hold | pending]
+[2026-12-16 | HUBB | Hold | +3.9% | +0.7% | 5d | resolved:2026-12-24]
 
 DECISION:
 **Rating**: Hold
@@ -1339,6 +1342,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 0.7% alpha over five days is insufficient to validate or invalidate a 3-6 month thesis, as the window captures only short-term noise rather than structural trend confirmation. The positive raw return underscores the risk of remaining on the sidelines during technical bounces, but the brief duration prevents us from concluding that the bearish technical signals were premature. Moving forward, I will refine my entry strategy by setting a secondary scale-in point at RSI oversold levels to capture momentum reversals while still respecting the trend-following discipline.
 
 <!-- ENTRY_END -->
 

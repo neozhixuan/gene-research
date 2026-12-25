@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-25",
+  "previous": "2026-12-24",
+  "headline": "The President now says he will sign the chip export bill, and S&P's cut of Nvidia's credit rating over its support for customers is being priced, so Thursday split the AI trade: chips, tools, memory and optical fell while power, servers and the funded buyers rose with a record-calm index.",
+  "regime": "A holiday rally in the index that the chip supply chain did not join: the S&P closed Thursday at 7,431 (+0.7%, +3.3% over five days) and VIX fell to 14.8, but the Semis ETF lost 0.7% to 448.65 and is down 3.9% over five days. Foundry equipment (-9.2% over five days), optical (-9.2%) and memory (-7.7%) are the bill's targets and are being sold; power (+6.6%), hyperscalers (+4.3%), software (+3.7%) and servers (+3.2%) lead. Money is rotating inside the AI trade from export-exposed hardware to domestic power and funded buyers, not leaving it. Rates give no help with the 10-year at 5.03%, and US markets are shut today, so the next read comes on Monday in thin volume.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 79,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "PJM's capacity auction fell 16.3 GW short of its reliability requirement and its CEO warns of possible outages in 2027 (166d6c7d504d)",
+        "Jefferies says SpaceX adding 10 GW of computing in 2027 could re-rate power stocks (f040276da686, 1a6e68eed4a2); data-centre load at Berkshire's Iowa utility could grow 50% or more in five years (e91c0e0346b4)",
+        "Tape: power_nuclear +6.6% and grid_electrical +2.5% over five days while chips fell; Vistra +14% in a week (c1ef9110c3dc)",
+        "Against: GE Vernova is still a third below its June high (edeede162899); NuScale lost its Romania project (2d6902a349f5); cooling is -0.3% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a grid operator reported a measured 16.3 GW shortfall, which is a hard number rather than a forecast, and power led on a day chips fell. Capped at +2 because reactor developers keep losing projects and cooling did not follow."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 59,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Dell holds $132bn of AI orders (e80b2a00e11a); HPE's quarter leaned on AI systems with a higher outlook (cdc9563807b0); Coherent is expanding capacity under a long-term agreement (b8f6d27236cb)",
+        "Kindig expects a supply squeeze in 2027 as Nvidia, Google and AMD build larger systems (2255f6b4bfe0); Micron says AI memory is getting harder to make (5bdee86ea345)",
+        "Against: Semis ETF -3.9%, foundry equipment -9.2% and optical -9.2% over five days; AI chip rents are reported falling (b0d6eb65ba13); one customer was 44% of Super Micro's sales (1cb527cab741)"
+      ],
+      "change": "weaker",
+      "change_note": "-1: order books are intact (Dell, HPE), but the tape in the supply chain turned down and falling chip rents are the first price signal that supply is catching up somewhere."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 94,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "CoreWeave's $846m interest bill decides its recovery (91bb0f2ee0b2), and it is named the real loser from Nvidia's rating cut because it depends on Nvidia's support (7f13cbdee1ec)",
+        "TeraWulf lands a $5.25bn bond deal and Jefferies cuts its target with the stock down 64% (38099eae4f50, f294f8a7495b); IREN is down 64% this year with a slipping supplier timeline (e7d72f2463b6)",
+        "Against: Gerstner bought more CoreWeave (da71c2b8e632); CRWV +10.5% over five days; Nebius signed a $778m six-year contract (74a88547c115); TeraWulf energised a 168 MW building (5f5fb97d90c5)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 94: the rating cut on their main backer and another $5bn of debt support it, a holiday bounce and new contracts argue against. All twelve names dropped by the cash-flow gate today are in or near this group."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: Micron trades at 4.0x forward earnings after a record quarter (37fd846b519d, 9ba16bf65423)",
+        "Against: a shrinking multiple is read as a warning that earnings will miss (37fd846b519d); long-term contracts may protect less than hoped (94aae76e018f); Sandisk is 70% off its high (f927a4d804af); memory -7.7% over five days, Micron -11.6%"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. The group fell 7.7% in five days and the cheapness is now being argued as a warning rather than an opportunity."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Alphabet is set for its first losing year since 2022 as AI spending strains cash (0b87add3cd2a); Oracle fails today's cash-flow gate and was flat over five days",
+        "Against: hyperscalers +4.3% over five days with Microsoft +6.2%; Google's TPUs are called a possible 'new AWS' (84a73235a33e)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 78: Alphabet's cash strain is restated, not newly measured, and the group is rising. No new capex or borrowing figure."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 87,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "The 10-year holds at 5.03% and the Fed is described as forced to stay tough on inflation (3f8725693fa3); one strategist sees the S&P retesting its March low, 15% down (f45d2a9ad11a)",
+        "Anthropic is up 80% in a month with a January lock-up expiry ahead (d100e1c12b7b); Burry sees only a small place for frontier models in five years (08f18122dd02)",
+        "Against: VIX 14.8, down 47.6% in a month; the index made gains while semis fell, so the selling is specific, not a general unwind"
+      ],
+      "change": "weaker",
+      "change_note": "-1: the market absorbed a rating cut and a bill signing with the VIX under 15, which is not how a crowded trade breaks. Rates are unchanged, so the cut is small."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "S&P cut Nvidia to AA- with a negative outlook and flagged its financial support for customers (7f13cbdee1ec); the cut puts the web of guarantees behind data-centre financing in focus (a8ac5f8f46f1)",
+        "Nvidia is reported changing its payment terms amid the scrutiny (4b07e00c45ca)",
+        "One unnamed customer was 44% of Super Micro's $19.9bn quarter (1cb527cab741), so demand remains concentrated in a few buyers"
+      ],
+      "change": "stronger",
+      "change_note": "+2: a rating agency has now put a cost on the guarantees and Nvidia is changing payment terms in response. That is an independent party confirming the structure, which yesterday's items were not."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Google's own TPU chips are now seen as a serious rival to Nvidia's (84a73235a33e); Mizuho calls Broadcom, which builds custom chips for funded buyers, the safest AI chip bet (2d78db951426)",
+        "Tape: hyperscalers +4.3% over five days, Arista +6.8% as best in optical, Trane +1.9% as best in cooling",
+        "Against: networking_optical as a group is -9.2% over five days; Applied Opto -13.6%; Celestica -4.3%"
+      ],
+      "change": "stronger",
+      "change_note": "+1: within each supplier group the name selling to funded buyers led (Arista, Trane) while the group fell, which is the pattern this thesis predicts. Small because the optical group average is poor."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 89,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "The President told NBC he will not veto the chip export bill and will sign it (9d2af8423b59, 459fcf6b4e9d); the bill follows allegations that Nvidia chips reached China (fc0a2b6ba09e)",
+        "A Gabelli manager expects a 10-20% revenue hit to ASML (81bf67a505f2); Lumentum's $115bn Marvell deal still needs Beijing's approval (fc0a2b6ba09e); Marvell -9.1% and Teradyne -13.7% over five days",
+        "Against: the trade truce holds and rare-earth stocks rebounded (9d2af8423b59, 6fa250a8608e); ASML is expanding DUV capacity 30% regardless (81bf67a505f2); NVDA +2.9% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+3: yesterday's -2 rested on a possible veto, and that is now off the table. Not higher because the truce survived the announcement and Nvidia itself held up."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "Nvidia held (+2.9% in five days) through a rating cut and the bill; custom-chip suppliers to funded buyers look safer than merchant GPU exposure." },
+    "foundry_equipment": { "stance": "underweight", "note": "Worst five-day segment (-9.2%) and the bill's direct target is about to become law; cheap, but the revenue hit is unquantified." },
+    "memory_storage": { "stance": "underweight", "note": "-7.7% in five days; Micron at 4x forward earnings is being read as a peak signal." },
+    "networking_optical": { "stance": "neutral", "note": "-9.2% in five days with Arista the exception; the watchlist already holds five names and the Lumentum deal needs Beijing." },
+    "servers": { "stance": "neutral", "note": "Dell's $132bn of orders and HPE's outlook are real; customer concentration at Super Micro is the caution." },
+    "power_nuclear": { "stance": "overweight", "note": "PJM is 16.3 GW short, which is pricing power for contracted generators; still avoid reactor developers." },
+    "grid_electrical": { "stance": "overweight", "note": "Same shortage, slower tape (+2.5% in five days); the watchlist already holds three names." },
+    "cooling_thermal": { "stance": "neutral", "note": "Flat week after +27% in a month; demand intact, valuation exposed." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Their backer's rating was cut over its support for them; every name fails the cash-flow gate." },
+    "hyperscalers": { "stance": "neutral", "note": "Leading the tape and gaining chip independence, but Alphabet's cash strain and Oracle's balance sheet remain." },
+    "ai_software": { "stance": "underweight", "note": "+3.7% in five days on momentum; ServiceNow at a 7% cash-flow yield is the one value case." }
+  },
+  "risks": [
+    "The export bill is signed and Beijing answers with rare-earth curbs or by blocking the Lumentum-Marvell deal.",
+    "S&P's negative outlook on Nvidia leads to a second cut or to Nvidia withdrawing support from neoclouds.",
+    "The 10-year stays above 5% into January and multiples compress when full volume returns.",
+    "Power stocks are now the consensus leaders; a delay at a large site or a regulatory cap on capacity prices would hit them hard.",
+    "Falling GPU rental prices spread from neoclouds to chip orders."
+  ],
+  "watch": [
+    "The date the export bill is signed and Beijing's first response.",
+    "Monday's open: whether foundry equipment, memory and optical find a floor or extend the five-day slide.",
+    "Any change to Nvidia's customer financing after the rating cut and the reported payment-term change.",
+    "The 10-year yield against 5.00%.",
+    "Vistra and Broadcom after today's TradingAgents runs, and Musk's Jan 5 Colossus 2 deadline."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "picks": [
+    {
+      "ticker": "VST",
+      "segment": "power_nuclear",
+      "why": "PJM's auction came up 16.3 GW short, which hands pricing power to generators that already own plants, and Vistra trades at 15.1x forward earnings with 28% revenue growth and a 23% operating margin. The watchlist holds only one power name (Talen) in a segment the worldview now rates overweight.",
+      "risk": "The stock is up 14% in a week and only 18% off its high, so a cap on capacity prices or a turn in the power trade would leave little margin of safety at a 2% free-cash-flow yield.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "AVGO",
+      "segment": "compute",
+      "why": "Broadcom builds the custom chips that funded buyers such as Google use instead of merchant GPUs, with 97% revenue growth and a 52% operating margin at 12.9x forward earnings. The watchlist has no compute name, and this one is less exposed to the vendor-financing problem S&P just flagged at Nvidia.",
+      "risk": "The export bill or a pause in hyperscaler capex would hit custom-chip orders, and insiders sold into last week's bounce.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply", "vendor-financed-ai-demand"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Top score and 56% off its high, but foundry equipment is the export bill's direct target and the bill is about to be signed." },
+    { "ticker": "TER", "reason": "Same segment and same bill risk; -13.7% in five days with no floor yet." },
+    { "ticker": "ASML", "reason": "A 10-20% revenue hit is being argued and 21x forward earnings does not price it." },
+    { "ticker": "NOW", "reason": "7% cash-flow yield is interesting, but ai_software is underweight and outside the bottleneck thesis." },
+    { "ticker": "PRIM", "reason": "Revenue down 10% and a 3% operating margin; grid is already covered by three better names." },
+    { "ticker": "BWXT", "reason": "27x forward earnings on 10% growth; one power pick is enough today." }
+  ]
+}
