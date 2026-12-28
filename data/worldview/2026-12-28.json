@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-28",
+  "previous": "2026-12-25",
+  "headline": "The chip export bill becomes law without a signature and OpenAI is reported to have missed its internal fourth-quarter revenue target, so the US reopens with both the supply chain and the labs' demand in question, and VIX up 16% after strikes on Cuba.",
+  "regime": "The equity tape is still Thursday's close: S&P 7,431 (+3.3% over five days) with the Semis ETF at 448.65 (-3.9%), foundry equipment and optical each -9.2% and memory -7.7%, against power +6.6% and hyperscalers +4.3%. What moved over the long weekend is risk: VIX rose 16% to 17.2, Asian markets and chip shares fell on the export bill, and OpenAI's suppliers were marked down premarket. The rotation from export-exposed hardware to domestic power and funded buyers still holds, but a missed revenue target at the largest lab tests the buyers themselves. The 10-year at 5.03% and a Fed signalling a tougher 2027 give no cushion in thin year-end volume.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 79,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "The Energy Department proposed a rule to block foreign-made inverters, batteries and grid gear, which favours domestic suppliers (3b3c8c2873c3)",
+        "Three industrials report record order books as data centres and grid upgrades strain the same electrical supply chain (6d78d2c029d5)",
+        "Tape: power_nuclear +6.6% and grid_electrical +2.5% over five days, +12.9% and +15.6% over a month",
+        "Against: higher rates press on data-centre owners, the customers (95aa18c66eca); Musk claims space will be the cheapest place for AI within 36 months (15c0df4c1f32); cooling -0.3% over five days"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 79. The Monday sketch from the digest alone produced this thesis independently (record order books, a protective federal rule), but there is no new measured shortage and no new prices since Thursday."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 56,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "Anthropic's compute spending more than quadrupled to $18.8bn in nine months (85506f2024c3) and Citi estimates it pays SpaceX up to 3.6x cloud rates for temporary capacity (28d4b7f6bb8a)",
+        "Dell has a record AI backlog (90218b54a7e0); memory prices stick because demand runs ahead of supply (ba9970fc7c4e)",
+        "Against: OpenAI reportedly missed its internal Q4 target and its growth has slowed since a $50bn run rate in the summer (6ad0ed6d6145); SK Hynix started HBM4E mass production ahead of schedule (527f5a53f18f); Semis ETF -3.9% over five days"
+      ],
+      "change": "weaker",
+      "change_note": "-3: a reported revenue miss at the largest buyer of compute is the first demand-side crack, where earlier doubts were about supply prices. Not lower because Anthropic is still paying a premium for capacity and it is one report of an internal target."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "CoreWeave, Nebius and Oracle fell premarket on the OpenAI miss (6ad0ed6d6145); TeraWulf's $19.29bn of projected rent rests on one tenant (b8bc0215faff)",
+        "Nvidia plans to retain ownership of some chips, which changes the economics for those who rent out GPU time (e540770d3961); SemiAnalysis expects at least four neocloud acquisitions in 2027 as money becomes the bottleneck (ec259fd12f42)",
+        "AI debt markets are cooling (1b783439457d); Chanos asks why any business wholly dependent on Nvidia should trade above it (baa1de426fe4)",
+        "Against: CRWV +10.5% over five days; forced acquisitions put a floor under the better assets (ec259fd12f42)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the tenant's revenue is now in doubt as well as the landlords' debt, and the main supplier is moving to own the chips itself. Small because it was already 94."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: memory may stay short longer than is priced (23df8e085d01); Micron is 30% off its peak after record earnings (d5e5dbfd308d)",
+        "Against: Porter Collins says value investors pitching memory marks the tail end of the cycle (e6eb90df34f5); analysts cut Sandisk's fair value on 2028 demand questions (5554e8b7c1ac); memory -7.7% over five days"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. Today's items are opinion on both sides and the group has not found a floor."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Alphabet is down 10% in 2026 and heading for a losing year (c8d35f944873, 5bacf4ddc9ee); Microsoft's $360 AI product faces scrutiny of workplace adoption (e10c7b0dd25b)",
+        "Against: hyperscalers +4.3% over five days with Microsoft +6.2%; domestic users of chips are named the winners of the export bill (3fe77f41cd09)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 78. Monday check: this thesis did not appear in the sketch from the digest alone and survives on carried-forward evidence; no new capex, borrowing or cash-flow figure today."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "VIX +16% to 17.2 after strikes on Cuba and the chip bill (8a83c665e104, fe4887ba10da); the 10-year holds at 5.03%",
+        "The Fed under Warsh signals a tougher 2027 rate path (95aa18c66eca) and government spending may keep rates elevated (5d26552eab39)",
+        "Burry says he is close to shorting Anthropic, with large share unlocks ahead (9d7276eccfaa)",
+        "Against: the S&P had its strongest pre-Christmas rally on record (f7c3042d387e); VIX at 17 is still calm"
+      ],
+      "change": "stronger",
+      "change_note": "+1: restores Thursday's cut. Volatility rose on the first shock after a record-calm rally and the rate outlook hardened; small because 17 is not stress."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Nvidia will retain ownership of chips where there are questions, so the vendor becomes the lessor (e540770d3961)",
+        "Anthropic has no investment-grade rating five weeks after its IPO while AI debt markets cool (1b783439457d); lenders are reported worried about its revenue growth (b8bc0215faff)",
+        "OpenAI's reported miss weakens the revenue that the financing chain depends on (6ad0ed6d6145)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 95. Nvidia keeping title to its chips confirms the structure but also shrinks its credit exposure, so it cuts both ways."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 65,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "The export bill is read as favouring domestic chip users such as Meta and Microsoft (3fe77f41cd09)",
+        "Tape: hyperscalers +4.3%, servers +3.2% and Arista +6.8% over five days while the chip supply chain fell",
+        "Against: Oracle fell premarket with the neoclouds on the OpenAI miss (6ad0ed6d6145); Microsoft was named in a federal offshoring memo (149737825eb2); networking_optical -9.2% over five days"
+      ],
+      "change": "weaker",
+      "change_note": "-1: Monday check: in the digest alone this rests on one commentator's quote and Thursday's tape, so it partly survives by being carried forward. A funded buyer's own AI revenue is being questioned today."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 90,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "The President will let the Export Controls Modernization Act become law without signing and warns China will accelerate its own chipmaking (f5ba2b2ba2a6, 8a83c665e104); chip shares fell (5b3c0bcdaf09)",
+        "Criminal charges against Megaspeed raise scrutiny of Nvidia's chip flows to China (007f23939639); China is considering rare-earth retaliation and Micron is spending up to $3bn on its domestic supply chain as cover (cdfa4b75e4f3, f61eae78ba8a)",
+        "Against: Nvidia is described as historically cheap after its governance controversies (153372b028af); every analyst rates one equipment maker a buy (d5032628de80)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the bill is now certain to be law and criminal charges have followed. Small because Thursday already priced a signing; the new part is the retaliation risk."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "Nvidia at 8.5x forward earnings is cheap, but the export law, criminal charges in its channel and its customers' revenue all argue for waiting." },
+    "foundry_equipment": { "stance": "underweight", "note": "The bill's direct target is now law and rare-earth retaliation is being discussed; -9.2% in five days with no floor yet." },
+    "memory_storage": { "stance": "underweight", "note": "-7.7% in five days; early HBM4E output adds supply and the cheapness is argued as a late-cycle sign." },
+    "networking_optical": { "stance": "neutral", "note": "-9.2% in five days with Arista the exception; the watchlist already holds five names." },
+    "servers": { "stance": "neutral", "note": "Dell's record backlog is real; Super Micro wants 75% more authorised shares, which is the dilution risk in this group." },
+    "power_nuclear": { "stance": "overweight", "note": "Leads the tape (+6.6% in five days) and is the least exposed to export rules; prefer contracted generators and component makers to reactor developers." },
+    "grid_electrical": { "stance": "overweight", "note": "Record order books and a federal rule against foreign grid equipment; the watchlist already holds three names." },
+    "cooling_thermal": { "stance": "neutral", "note": "Flat week after +27% in a month; demand intact, valuation exposed." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Their tenants' revenue is now in doubt as well as their own debt; every name fails the cash-flow gate." },
+    "hyperscalers": { "stance": "neutral", "note": "Beneficiaries of the export bill on paper, but Oracle trades with the neoclouds and Alphabet ends a losing year." },
+    "ai_software": { "stance": "underweight", "note": "Adoption is being questioned at Microsoft; ServiceNow at a 7% cash-flow yield and half its high is the one value case." }
+  },
+  "risks": [
+    "OpenAI's reported miss is confirmed and its suppliers and lenders reprice commitments made on higher growth.",
+    "Beijing answers the export law with rare-earth curbs or by blocking the Lumentum-Marvell deal.",
+    "The 10-year stays above 5% into January and a tougher Fed compresses multiples when full volume returns.",
+    "The Cuba strikes widen and thin year-end markets turn a VIX of 17 into a disorderly move.",
+    "Power stocks are the consensus leaders; any sign that lab demand is slowing would reach them last but hard."
+  ],
+  "watch": [
+    "Monday's US open: how far CoreWeave, Nebius and Oracle fall on the OpenAI report, and whether power holds.",
+    "Any confirmation or denial from OpenAI of the missed fourth-quarter target.",
+    "Beijing's first response to the export law, especially on rare earths.",
+    "VIX against 20 and the 10-year against 5.00%.",
+    "BWX Technologies and ServiceNow after today's TradingAgents runs."
+  ]
+}

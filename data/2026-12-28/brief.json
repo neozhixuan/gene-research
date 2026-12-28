@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-28",
+  "session": "US open Mon 28 Dec, 22:30 SGT",
+  "written_at": "2026-12-28T20:10:00+08:00",
+  "lean": "wait",
+  "bottom_line": "Most of the 16 Overweight ratings were made before the chip export bill became certain law and before the report that OpenAI missed its fourth-quarter target, and both hit risks the worldview names. Nasdaq-100 futures are down about 0.7-0.9% into a thin year-end session, so tonight is a night to watch the open rather than add. The power and grid names are the ones the worldview still backs; the chip, memory and optical names are where rating and worldview disagree.",
+  "what_changed": [
+    "Futures are lower after the three-day break: Nasdaq-100 about -0.7% to -0.9%, S&P 500 about -0.4%, Dow about -0.2%, on chip export worries and a US strike on Cuba. This touches the 'crowded at high rates' thesis.",
+    "The President will let the chip export bill become law without signing it; Asian markets and chip shares fell. This is the worldview's export risk (bearish 90) and bears on KLAC, TSM, LITE, CRDO, ALAB and CIEN.",
+    "OpenAI reportedly missed its internal fourth-quarter revenue target and its suppliers fell premarket. This is the first named risk and weakens 'demand outruns supply' (now 56).",
+    "VIX rose 16% to 17.2 at the last reading and the 10-year is at 5.03%; Fed minutes are due Wednesday and markets close Friday 1 January.",
+    "No AI-supplier earnings were found since the last close; the first reports on this list are TSM on 14 January and STX on 26 January."
+  ],
+  "names": [
+    { "ticker": "ALAB", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 187.07, "last_price": 207.05, "since_rated": 0.107, "catalyst": "Earnings 9 Feb", "take": "Up 10.7% since rated and in a neutral segment that fell 9.2% in five days; wait for the open." },
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 234.54, "since_rated": 0.239, "catalyst": "Earnings 9 Feb", "take": "Up 23.9% since rated; the agents saw a much lower price, so this is not the entry they judged." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 267.35, "since_rated": 0.07, "catalyst": "Earnings 11 Mar", "take": "Up 7% in a neutral segment exposed to the export law; no hurry." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 94.15, "since_rated": -0.121, "catalyst": "Earnings 3 Mar", "take": "Down 12.1% since rated and chips are weak again premarket; cheaper, but the rating has been wrong so far." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 335.28, "since_rated": 0.0, "catalyst": "Earnings 2 Feb", "take": "Flat since rated in an overweight segment with no export exposure; rating and worldview agree." },
+    { "ticker": "JBL", "segment": "servers", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 311.46, "last_price": 300.94, "since_rated": -0.034, "catalyst": "Earnings 17 Mar", "take": "Down 3.4%; servers are neutral and depend on lab spending, which the OpenAI report questions." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-28", "rated_price": 138.6, "last_price": 138.6, "since_rated": 0.0, "catalyst": "Earnings 28 Jan", "take": "Re-rated Overweight today, but the worldview is underweight foundry equipment because of the export law; trust the worldview tonight and wait." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 632.33, "since_rated": 0.003, "catalyst": "Earnings 2 Feb", "take": "Its Marvell deal needs Beijing's approval just as the export law lands; wait for China's response." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 166.42, "since_rated": 0.115, "catalyst": "Earnings 2 Feb", "take": "Right segment, but up 11.5% since rated; better on a pullback than at the open." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 667.85, "since_rated": 0.024, "catalyst": "Earnings 18 Feb", "take": "Overweight segment, four consistent ratings and only 2.4% above the rated price; one of the cleaner cases." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 601.03, "last_price": 601.03, "since_rated": 0.0, "catalyst": "Earnings 26 Jan", "take": "The worldview is underweight memory after a 7.7% five-day fall; rating and worldview disagree, so wait." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 422.12, "last_price": 439.32, "since_rated": 0.041, "catalyst": "Earnings 25 Feb", "take": "Overweight segment and up 4.1%; holds, but power is the consensus leader, so size small." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 348.11, "since_rated": -0.02, "catalyst": "Earnings 14 Jan", "take": "Underweight segment, export law now certain and earnings in 17 days; wait." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 397.33, "since_rated": 0.004, "catalyst": "Earnings 28 Jan", "take": "Flat since rated, sells to funded buyers and has no export exposure; holds at small size." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 185.55, "since_rated": 0.077, "catalyst": "Earnings 10 Feb", "take": "Up 7.7% and more tied to neocloud and lab build-outs than Trane; wait to see how it takes the OpenAI news." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 148.74, "last_price": 148.74, "since_rated": 0.0, "catalyst": "Earnings 25 Feb", "take": "At the rated price in an overweight segment; rating and worldview agree." }
+  ],
+  "trust": "53 ratings have been graded so far. Picks rated Buy or Overweight are 0.4% ahead of QQQ on average, while all 136 picks average 0.9% behind, roughly the same as the whole universe (-0.8%), so the edge is thin.",
+  "if_buying": [
+    "Overweight means a small starting position, not a full one; nothing on the list is rated Buy.",
+    "If acting tonight, the cases where rating and worldview agree are ETN, PWR, VST, TLN and TT.",
+    "Wait on KLAC, TSM, STX and the optical names until China's response to the export law and the OpenAI report are clearer.",
+    "Volume is thin this week and futures are down; use limit orders rather than buying at the open."
+  ],
+  "sources": [
+    { "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal as Final Trading Week Begins - TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins" },
+    { "title": "US Stock Market After 3-Days Break: Dow, S&P 500, Nasdaq Futures Fall On Chip Worries; Dec 28 - Jan 1 Outlook", "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html" },
+    { "title": "Dow Futures Slip as Chip Export Friction Clouds Final Trading Week - FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/28/dow-futures-slip-as-chip-export-friction-clouds-final-trading-week/" },
+    { "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down", "url": "https://www.clickorlando.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/" }
+  ]
+}

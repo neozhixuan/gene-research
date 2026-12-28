@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-28",
+  "picks": [
+    {
+      "ticker": "BWXT",
+      "segment": "power_nuclear",
+      "why": "It makes nuclear components and naval reactors, so it earns money from the nuclear build-out today (10% revenue growth, 10% operating margin, positive free cash flow) rather than on a reactor design that may never be licensed. It sits in the overweight power segment, where the watchlist holds only two generators, and it is 42% below its high with no exposure to the chip export law.",
+      "risk": "At 27 times forward earnings and a 2% free-cash-flow yield it is not cheap, so a slip in government orders or a slowdown in AI power demand would cut the multiple.",
+      "thesis_ids": ["power-is-the-binding-constraint"]
+    },
+    {
+      "ticker": "NOW",
+      "segment": "ai_software",
+      "why": "A 7% free-cash-flow yield with 20% revenue growth at 16.8 times forward earnings and half its 52-week high is the rare case in this universe where the price already limits the downside. It needs no vendor financing and has no China export exposure, so it is a test of whether cash-generating software holds up while the crowded hardware trade unwinds.",
+      "risk": "If AI agents let customers replace workflow software seats rather than buy more, revenue growth slows and the cash-flow yield turns out to be a peak figure.",
+      "thesis_ids": ["ai-trade-crowded-at-high-rates", "funded-buyers-take-share"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Top score, but foundry equipment is the export law's direct target and is down 9.2% in five days with no floor." },
+    { "ticker": "NVDA", "reason": "8.5x forward earnings is cheap, but the export law, criminal charges in its sales channel and its customer financing are all unresolved." },
+    { "ticker": "LRCX", "reason": "Same export exposure as ONTO, with rare-earth retaliation now being discussed." },
+    { "ticker": "TER", "reason": "Worst five-day name in the worst segment (-13.7%) and 18x forward earnings." },
+    { "ticker": "PRIM", "reason": "Right segment, but revenue is falling 10% with a 3% operating margin and the watchlist already holds three grid names." },
+    { "ticker": "SMR", "reason": "Reactor developer burning cash at a -19% free-cash-flow yield; fails the Buffett test." }
+  ]
+}

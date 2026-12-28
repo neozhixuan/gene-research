@@ -132,3 +132,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-25,VST,new,power_nuclear,148.74,680.84,448.65,Overweight,Buy,Overweight
 2026-12-25,STX,recheck,memory_storage,601.03,680.84,448.65,Overweight,Buy,Overweight
 2026-12-25,AVGO,new,compute,398.38,680.84,448.65,,,
+2026-12-28,BWXT,new,power_nuclear,141.05,680.84,448.65,Hold,Hold,Hold
+2026-12-28,KLAC,recheck,foundry_equipment,138.6,680.84,448.65,Overweight,Hold,Hold
+2026-12-28,NOW,new,ai_software,80.26,680.84,448.65,,,

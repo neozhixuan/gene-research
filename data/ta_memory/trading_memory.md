@@ -1558,3 +1558,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-28 | KLAC | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a cautious, scaled accumulation in KLAC to capture its elite fundamentals while mitigating near-term technical friction. Deploy a modest initial position utilizing a strict stop-loss below the Bollinger Lower Band support at 131.31, while reserving cash to scale in further as price confirmation occurs above key moving averages.
+
+**Investment Thesis**: The decision is anchored by synthesizing KLA Corporation's formidable fundamental moat—highlighted by 42.64% operating margins, strong free cash flow generation, and structural demand for yield management in AI chip fabrication—against legitimate macro and technical headwinds such as 34.5% China revenue exposure and a bearish position relative to primary moving averages. While the conservative analyst rightfully highlights the risks of high volatility (ATR of 8.76) and institutional selling pressure, the aggressive and neutral analysts make a compelling case that waiting for a full breakout above the 50-day SMA risks missing the initial recovery of an oversold market leader priced at a forward P/E of 19.49. Adopting the neutral analyst's staged-entry approach allows us to participate in the upside while strictly managing the downside risk dictated by current market volatility. This thesis would be invalidated if structural export controls severely impair forward revenue guidance or if macroeconomic deterioration breaks fundamental support completely.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-28 | BWXT | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain the current cash position of 10,000.00 USD without immediate entry into BWXT. Wait for a decisive breakout above the upper Bollinger Band resistance at 143.34 or a pull-back toward the 50-day SMA at 127.41 before deploying capital. The holding period is 3-6 months to assess structural trend confirmation.
+
+**Investment Thesis**: The evidence remains finely balanced between strong structural long-term growth and severe near-term valuation hurdles. On one hand, the aggressive case highlights BWXT's entrenched position as the backbone of U.S. nuclear infrastructure, bolstered by TRISO fuel expansion and guaranteed defense contracts. On the other hand, the conservative and neutral stances appropriately caution against a stretched PEG ratio of 3.98, a high debt-to-equity ratio of 142.6%, and technical proximity to the upper Bollinger Band resistance at 143.34. The current price of 141.05 sitting just below major overhead resistance makes a blind entry asymmetric in the wrong direction, while the elevated valuation leaves the stock vulnerable to multiple compression in a high-interest-rate environment. Consequently, a Hold is justified until price action confirms a sustainable breakout or provides a low-risk pullback to moving average supports.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+

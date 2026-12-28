@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "BWXT",
+    "segment": "power_nuclear",
+    "kind": "new"
+  },
+  {
+    "ticker": "KLAC",
+    "segment": "foundry_equipment",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "NOW",
+    "segment": "ai_software",
+    "kind": "new"
+  }
+]
