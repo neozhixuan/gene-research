@@ -1,0 +1,17 @@
+[
+  {
+    "ticker": "NVDA",
+    "segment": "compute",
+    "kind": "new"
+  },
+  {
+    "ticker": "ALAB",
+    "segment": "networking_optical",
+    "kind": "recheck"
+  },
+  {
+    "ticker": "LRCX",
+    "segment": "foundry_equipment",
+    "kind": "new"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "picks": [
+    {
+      "ticker": "NVDA",
+      "segment": "compute",
+      "why": "At 8.5x forward earnings, 42% off its high, with revenue up 103% and a 66% operating margin, the price already assumes much of the export and custom-chip damage. A reported $250bn SpaceX order for 2027 and TSMC's sold-out advanced lines support demand, and the watchlist holds no compute name.",
+      "risk": "The Blackwell China ban widens, or custom chips from Broadcom and Google take enough share that 2027 earnings fall short on 5 January and after.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "nvidia-key-person-and-export-risk", "funded-buyers-take-share"]
+    },
+    {
+      "ticker": "LRCX",
+      "segment": "foundry_equipment",
+      "why": "Lam trades at 15.2x forward earnings, 58% off its high, with revenue up 54% and a 37% operating margin, and it sells to whichever chipmaker wins. TSMC raising advanced prices and customers prepaying Micron for capacity point to more wafer-fab spending, and the group bounced 3.0% on the day.",
+      "risk": "The export law cuts China sales, a large share of equipment revenue, faster than leading-edge and memory orders replace them.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "nvidia-key-person-and-export-risk"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Top score but smaller and more volatile than Lam in the same underweight segment; one equipment pick is enough." },
+    { "ticker": "TER", "reason": "Same segment as Lam at a higher multiple (18.8x)." },
+    { "ticker": "PRIM", "reason": "Overweight segment, but revenue is down 10% with a 3% operating margin, and grid already has three watchlist names." },
+    { "ticker": "MRVL", "reason": "Second compute name at 18.7x against Nvidia's 8.5x, with the Lumentum deal exposed to Beijing." },
+    { "ticker": "SMR", "reason": "Burns cash (FCF yield -19%) and has lost its Romania project." },
+    { "ticker": "DLR", "reason": "Real cash flow, but 58.8x forward earnings in an underweight segment while credit for data centres tightens." }
+  ]
+}

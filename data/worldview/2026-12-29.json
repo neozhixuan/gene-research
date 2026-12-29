@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-29",
+  "previous": "2026-12-28",
+  "headline": "Chips led Monday's fall on a new China ban for Nvidia's Blackwell, yet the suppliers with pricing power showed it: TSMC is reported to be raising advanced prices up to 10%, Micron's customers are paying upfront for capacity, and credit for AI clouds has dried up.",
+  "regime": "The S&P slipped 0.2% to 7,419 and the Nasdaq 0.4% after strikes on Cuba and tighter chip export rules, but VIX at 15.95 and a Semis ETF up 0.7% on the day say the shock was absorbed. Over five days the split is unchanged: foundry equipment -6.9%, optical -8.7% and memory -3.8%, against grid +1.6%, power +1.0% and hyperscalers +1.8%. Foundry equipment bounced 3.0% on the day, its first sign of a floor, while servers fell 2.0% on Dell. The 10-year at 5.04% after a Fed rate rise still gives no cushion in thin year-end volume.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 80,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "SpaceX's proposed Arizona supercomputer includes $3.6bn of grid improvements it will pay for itself, and Musk calls electric power the fundamental limit (910a50a7fa63)",
+        "SemiAnalysis models the first million-dollar journeyman electrician by 2029, which is why Meta and Amazon are building modular (36dc1dfbf76f)",
+        "Tape: grid_electrical +1.6% and power_nuclear +1.0% over five days while the chip chain fell; +9.7% and +5.4% over a month",
+        "Against: Constellation and NRG sank this year while a plain New York utility won (9884fcb89d72); NuScale lost its Romania project (1e5436d82101); cooling -1.3% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a buyer paying $3.6bn for its own grid connection and a priced labour shortage are measured signs of the constraint, which Monday lacked. Small because the merchant generators have not been the winners."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 58,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "TSMC is reported to plan up to a 10% rise in advanced chip prices and a surcharge for extra HPC orders, with 2nm and 3nm lines already committed (f6e24a5b21c4)",
+        "Micron has multi-year contracts in which customers pay upfront to fund capacity (a13931c5302a); DRAM contract prices are forecast up 3-8% in Q1 2027 (2dbd6dfd2ae3)",
+        "SpaceX is reported on track to buy about $250bn of Nvidia chips in 2027 (463f5cd5f138)",
+        "Against: OpenAI's reported miss tests AMD's 6-gigawatt deal (48efe5f7ad72); NAND is forecast to be oversupplied in 2027 (2dbd6dfd2ae3); Semis ETF -3.7% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+2: price rises at the foundry and prepayment for memory are suppliers' evidence of shortage, better than buyers' announcements. Recovers only part of Monday's cut because the OpenAI miss is not denied and NAND is turning to surplus."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "SemiAnalysis: credit for AI clouds vanished in about two weeks and buyers will scoop up distressed capacity in 2027 (a6a6b5cc729b)",
+        "CoreWeave was removed from the Nasdaq-100 (3443aee70959); rental pricing falls when the chip shortage ends (b694b936a995)",
+        "Oracle, CoreWeave and Nebius fell on the OpenAI miss (48efe5f7ad72); NBIS -11.6% over five days",
+        "Against: CRWV +4.1% over five days and a short-squeeze case is being made (8146a2e2bf46); IREN plans a 1.2 GW Texas campus (0b420d292ee1)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 95. Index removal and the credit report confirm the thesis but it has no room to rise, and the group gained 1.4% on the day."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: Micron's customers prepay for capacity (a13931c5302a); DRAM contract prices are still rising (2dbd6dfd2ae3)",
+        "Against: NAND oversupply is forecast for 2027 (2dbd6dfd2ae3); the US took CXMT off its military blacklist, adding a Chinese DRAM competitor (de664a6f7d6c, f60972e6a029); SK Hynix is bringing output forward (c0d4bb5ee574)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. DRAM and NAND are now diverging, which a single memory thesis cannot express; revisit as a DRAM-only claim if contract prices hold."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Analysts project only $33.7bn of fiscal 2027 free cash flow at Microsoft, and argue a capex slowdown would help the spenders (6b4b2789bd12)",
+        "Alphabet's low trailing P/E is flattered by paper gains on stakes such as SpaceX (4a73419ec8c7)",
+        "Against: hyperscalers +1.8% over five days with Amazon +3.6% (57d2dc10b254)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 78. The Microsoft cash-flow projection supports the claim but it is a forecast inside an opinion piece, not a reported figure."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Chips are expected to deliver half of the S&P 500's 2027 earnings growth, with Nvidia and Micron carrying almost half of that (596c1b47a63e, 4f21060462a6)",
+        "The Fed raised rates and pushed its 2% inflation goal out to 2029 (16b71f762d77, 4ab1cce1195d); the 10-year is 5.04%",
+        "Eisman says the easy money in AI has been made (37f1ab431cbb); Burry is close to shorting Anthropic after an 89% month (ed6c87fd29ec)",
+        "Against: VIX fell back to 15.95; Morgan Stanley targets 8,700 (4ab1cce1195d)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 88. Earnings concentration in two chip names is new evidence of crowding, offset by volatility fading a day after the Cuba strikes."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "'They need the money': OpenAI's reported miss tests the AMD deal that was built on its growth (48efe5f7ad72)",
+        "Microsoft and Nvidia are putting billions into IREN, a neocloud with a $20.3bn contract (af2893366777); Micron is taking a $200m equity stake in a supplier it signed a $600m deal with (3bdaa85cafb3)",
+        "Against: Micron's customers paying upfront is financing that runs from buyer to supplier, the healthy direction (a13931c5302a)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 95. More circular deals today, but customer prepayment to Micron shows part of the chain is funded with real cash."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "With credit gone, SemiAnalysis expects cash-rich buyers to take distressed AI cloud capacity in 2027 (a6a6b5cc729b)",
+        "SpaceX pays for its own grid upgrades and is reported to be ordering $250bn of chips (910a50a7fa63, 463f5cd5f138); Google may ship up to 10m TPUs against 8.8m Rubin GPUs (9ed018a344f6)",
+        "Tape: hyperscalers +1.8%, ANET +3.8% and AVGO +3.5% over five days",
+        "Against: hyperscalers -0.9% on the day; Oracle -2.3% over five days; networking_optical -8.7%"
+      ],
+      "change": "stronger",
+      "change_note": "+1: recovers Monday's cut. The evidence today is about who has money (SpaceX, Google, Micron's customers) and no longer one commentator's quote."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 91,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "Nvidia's Blackwell chips face a new China ban as the path is cleared for tougher rules; Nvidia, AMD and Micron led the sell-off (284e915419b4, 96a1ba3f7e46)",
+        "Broadcom's custom chips are gaining share with model developers (2be02f8bf4ce) and Google may out-ship Nvidia in 2027 (9ed018a344f6)",
+        "The US removed CXMT from its military blacklist, a policy that cuts against Micron and SK Hynix (f60972e6a029); controls are described as at a crossroads (34cc4373e6e2)",
+        "Against: expectations for Nvidia are low ahead of 5 January (c067ad4f7679); foundry_equipment +3.0% on the day"
+      ],
+      "change": "stronger",
+      "change_note": "+1: the law has produced its first concrete rule against a current Nvidia product. Small because equipment stocks rose on the day, which suggests the bill is largely priced there."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "Nvidia at 8.5x forward earnings with a reported $250bn order is cheap, but Blackwell is banned in China and custom chips are taking share; the watchlist holds no compute name." },
+    "foundry_equipment": { "stance": "underweight", "note": "-6.9% in five days, but +3.0% on the day and TSMC raising prices says the leading edge is sold out; a first sign of a floor, not yet a turn." },
+    "memory_storage": { "stance": "underweight", "note": "DRAM prices rise and customers prepay Micron, but NAND turns to surplus in 2027 and CXMT is off the blacklist." },
+    "networking_optical": { "stance": "neutral", "note": "-8.7% in five days with Arista +3.8% the exception; the watchlist already holds five names." },
+    "servers": { "stance": "neutral", "note": "Dell fell on pending legislation and a bank's sector note; backlog intact, policy risk new." },
+    "power_nuclear": { "stance": "overweight", "note": "Demand evidence strengthens, but Constellation and NRG lagged and NuScale lost Romania; prefer contracted generators to developers." },
+    "grid_electrical": { "stance": "overweight", "note": "Buyers pay for their own grid upgrades and electricians are the scarce input; the watchlist already holds three names." },
+    "cooling_thermal": { "stance": "neutral", "note": "-1.3% in five days after +20% in a month; Vertiv is argued as cheap, demand intact." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Credit has vanished and CoreWeave left the Nasdaq-100; only cash-generating landlords such as Digital Realty stand apart." },
+    "hyperscalers": { "stance": "neutral", "note": "Best placed to buy distressed capacity, but free cash flow is thin and Oracle trades with the neoclouds." },
+    "ai_software": { "stance": "underweight", "note": "Salesforce slides despite Agentforce usage figures; adoption is not yet showing up as revenue." }
+  },
+  "risks": [
+    "The Blackwell ban widens to other products or Beijing retaliates on rare earths.",
+    "OpenAI's reported miss is confirmed and AMD, Oracle and the neoclouds reprice commitments built on its growth.",
+    "Nvidia disappoints on 5 January when chips are expected to supply half of the S&P's 2027 earnings growth.",
+    "The 10-year stays above 5% into January after the Fed's rise and compresses multiples when full volume returns.",
+    "NAND oversupply spreads to DRAM as CXMT and early SK Hynix output add supply."
+  ],
+  "watch": [
+    "Whether foundry equipment's 3.0% bounce holds for a second session.",
+    "The text and scope of the Blackwell China rule, and Beijing's response.",
+    "Confirmation of TSMC's price rise, and any OpenAI statement on its fourth quarter.",
+    "VIX against 20 and the 10-year against 5.00%.",
+    "Nvidia and Lam Research after today's TradingAgents runs."
+  ]
+}
