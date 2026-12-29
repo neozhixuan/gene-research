@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-29",
+  "session": "US open Tue 29 Dec, 22:30 SGT",
+  "written_at": "2026-12-29T20:10:00+08:00",
+  "lean": "small",
+  "bottom_line": "The ratings broadly hold, but only at small size. Futures are flat after Monday's modest fall, and no AI supplier reported overnight; the reason for care is that the new Blackwell China ban and the CXMT delisting hit the worldview's own export risk, and eleven of the sixteen names sit in segments it rates neutral or underweight.",
+  "what_changed": [
+    "Early Tuesday S&P 500 futures were little changed, Nasdaq-100 futures about +0.1% and Dow futures -0.1%; Monday closed S&P -0.2%, Nasdaq -0.4% after the Cuba strike.",
+    "Oil is up again: WTI +1.3% to $80.95 and Brent +1.3% to $91.29. With the 10-year at 5.04% this feeds the 'rates stay above 5%' risk.",
+    "Nvidia's Blackwell faces a new China ban, the first concrete rule under the export law. It touches the export-risk thesis (bearish 91) and the day's new Nvidia rating directly.",
+    "The Pentagon took CXMT off its military list, adding a Chinese DRAM competitor; this is the memory-supply risk and weighs on the storage name STX by association.",
+    "No after-hours results from AI chip or data-centre suppliers were found for tonight. Fed minutes and inflation data are still ahead this week."
+  ],
+  "names": [
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 189.23, "last_price": 234.69, "since_rated": 0.24, "catalyst": "Earnings 9 Feb", "take": "Up 24% since rated; the agents saw a much lower price, so wait for a pullback rather than chase." },
+    { "ticker": "CIEN", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-15", "rated_price": 249.96, "last_price": 266.31, "since_rated": 0.065, "catalyst": "Earnings 11 Mar", "take": "Holds, small; optical fell 8.7% in five days and the segment is only neutral." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 93.34, "since_rated": -0.129, "catalyst": "Earnings 3 Mar", "take": "Down 12.9% since rated and still falling with optical; wait for it to stop before adding." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 336.07, "since_rated": 0.002, "catalyst": "Earnings 2 Feb", "take": "Holds: flat since rated, in an overweight segment whose thesis strengthened today." },
+    { "ticker": "JBL", "segment": "servers", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 311.46, "last_price": 297.9, "since_rated": -0.043, "catalyst": "Earnings 17 Mar", "take": "Small only; servers fell 2.0% Monday on Dell and pending legislation." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-28", "rated_price": 138.6, "last_price": 141.76, "since_rated": 0.023, "catalyst": "Earnings 28 Jan", "take": "Rating and worldview disagree (segment underweight). Trust the worldview until the 3.0% bounce holds a second day." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 633.54, "since_rated": 0.005, "catalyst": "Earnings 2 Feb", "take": "Wait: the Marvell deal is exposed to a Beijing response to the export law." },
+    { "ticker": "NVDA", "segment": "compute", "rating": "Overweight", "rated_on": "2026-12-29", "rated_price": 141.85, "last_price": 141.85, "since_rated": 0.0, "catalyst": "Event 5 Jan; earnings 24 Feb", "take": "Rated today at 8.5x forward earnings, but the Blackwell ban is fresh and 5 January is a named risk; small or wait for that date." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 166.14, "since_rated": 0.113, "catalyst": "Earnings 2 Feb", "take": "Thesis holds but it is up 11.3% since rated; use a limit below the last close." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 669.14, "since_rated": 0.025, "catalyst": "Earnings 18 Feb", "take": "Holds: the electrician shortage and buyer-funded grid work both favour it." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 601.03, "last_price": 606.51, "since_rated": 0.009, "catalyst": "Earnings 26 Jan", "take": "Rating and worldview disagree (segment underweight, supply rising). Trust the worldview; wait." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 422.12, "last_price": 444.7, "since_rated": 0.053, "catalyst": "Earnings 25 Feb", "take": "Holds in an overweight segment; up 5.3% since rated and 8.7% in five days, so do not chase a strong open." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 348.03, "since_rated": -0.02, "catalyst": "Earnings 14 Jan", "take": "Segment is underweight, but the reported 10% price rise is TSMC's own pricing power; small is reasonable, with earnings two weeks out." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 393.79, "since_rated": -0.005, "catalyst": "Earnings 28 Jan", "take": "Holds, small; flat since rated, segment neutral after a 20% month." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-14", "rated_price": 172.29, "last_price": 187.58, "since_rated": 0.089, "catalyst": "Earnings 10 Feb", "take": "Up 8.9% since rated; demand intact but the easy part of the entry has gone. Small." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 148.74, "last_price": 147.99, "since_rated": -0.005, "catalyst": "Earnings 25 Feb", "take": "Holds: flat since rated in an overweight segment, though merchant generators lagged this year." }
+  ],
+  "trust": "55 ratings are graded so far. Picks rated Buy or Overweight average +0.9% against QQQ, ahead of the screen's top name without AI (-9.0%) and a random shortlist pick (-2.9%), but all 139 picks together are -0.3%; the edge is small.",
+  "if_buying": [
+    "Overweight means start a small position, not a full one; every name here is Overweight, none is Buy.",
+    "Prefer the grid and power names (ETN, PWR, VST), where the rating and the worldview agree and the price has not run.",
+    "Wait on ANET (up 24%), CRDO (still falling), LITE, STX and KLAC; for NVDA, 5 January is the nearer test.",
+    "Use limit orders: volume is thin in the last week of the year and the Cuba and export headlines can move the open."
+  ],
+  "sources": [
+    { "title": "U.S. Stock Futures Hold Steady as Markets Enter Final Week of 2026", "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/" },
+    { "title": "Premarket Stock Trading Data: Dow, S&P, NASDAQ Futures", "url": "https://www.cnbc.com/markets/pre-markets/" },
+    { "title": "Micron Technology, Inc. (MU) - Yahoo Finance", "url": "https://finance.yahoo.com/quote/MU/" }
+  ]
+}

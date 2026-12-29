@@ -1348,7 +1348,7 @@ The 0.7% alpha over five days is insufficient to validate or invalidate a 3-6 mo
 
 <!-- ENTRY_END -->
 
-[2026-12-17 | LITE | Overweight | pending]
+[2026-12-17 | LITE | Overweight | -8.3% | -9.9% | 5d | resolved:2026-12-28]
 
 DECISION:
 **Rating**: Overweight
@@ -1361,9 +1361,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of -9.9% marks a poor start to the directional call, though the window is too short to invalidate a 3-6 month thesis. This immediate price collapse undercuts the claim that the stock was in a bottoming process and highlights that momentum signals can be deceptive when overhead resistance is heavy. For future entries, I will mandate a higher threshold for technical confirmation before risking capital, rather than relying on projected stabilizing macro factors.
+
 <!-- ENTRY_END -->
 
-[2026-12-17 | NVT | Underweight | pending]
+[2026-12-17 | NVT | Underweight | +0.3% | -1.2% | 5d | resolved:2026-12-28]
 
 DECISION:
 **Rating**: Underweight
@@ -1375,6 +1378,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The -1.2% alpha relative to the SPY suggests the underweight call was directionally correct in the short term, though this five-day window is far too narrow to validate the long-term thesis. This result supports the view that the stock lacks immediate upward momentum, reinforcing the wisdom of avoiding bottom-fishing during a technical downtrend. Moving forward, I will prioritize incorporating short-term relative strength metrics to better time entry points even when the structural bias remains defensive.
 
 <!-- ENTRY_END -->
 
@@ -1581,6 +1587,36 @@ DECISION:
 **Executive Summary**: Maintain the current cash position of 10,000.00 USD without immediate entry into BWXT. Wait for a decisive breakout above the upper Bollinger Band resistance at 143.34 or a pull-back toward the 50-day SMA at 127.41 before deploying capital. The holding period is 3-6 months to assess structural trend confirmation.
 
 **Investment Thesis**: The evidence remains finely balanced between strong structural long-term growth and severe near-term valuation hurdles. On one hand, the aggressive case highlights BWXT's entrenched position as the backbone of U.S. nuclear infrastructure, bolstered by TRISO fuel expansion and guaranteed defense contracts. On the other hand, the conservative and neutral stances appropriately caution against a stretched PEG ratio of 3.98, a high debt-to-equity ratio of 142.6%, and technical proximity to the upper Bollinger Band resistance at 143.34. The current price of 141.05 sitting just below major overhead resistance makes a blind entry asymmetric in the wrong direction, while the elevated valuation leaves the stock vulnerable to multiple compression in a high-interest-rate environment. Consequently, a Hold is justified until price action confirms a sustainable breakout or provides a low-risk pullback to moving average supports.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-29 | NVDA | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a phased accumulation of NVDA utilizing a split-entry strategy with a scaled-down 0.75x position to balance aggressive momentum with conservative macro risk. Phase entries near current levels around $141.85, retaining cash to average down near structural support or scale upon breaking the 50-day moving average. Time horizon is 3-6 months.
+
+**Investment Thesis**: The debate demonstrates a tension between robust fundamental cash generation—highlighted by $130.4 billion in operating income and $102.7 billion in operating cash flow—and genuine macroeconomic headwinds featuring a 5.04% 10-year Treasury yield and heavy overhead supply below the 50-day and 200-day SMAs. While the conservative analyst correctly notes that interest rate pressure and high volatility create a falling knife risk, the neutral analyst's balanced synthesis prevails: waiting for a complete macro normalization risks missing a violent recovery in a cash-printing powerhouse with a dominant CUDA moat. To reconcile the risk of a stop-out due to the 8.30 ATR, a reduced 0.75x allocation with a scaled-entry approach captures near-term tactical momentum reclaimed at the 10-day EMA while maintaining adequate dry powder for deeper pullbacks or confirmed breakouts.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-29 | ALAB | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain a Hold stance on ALAB with a 0% allocation of our 10,000 USD cash, refraining from entering while the stock remains range-bound. We will wait for either a confirmed reversal pattern near the 185-190 support zone or a volume-backed close above the 50-day SMA before committing capital over a 3-6 month horizon.
+
+**Investment Thesis**: The debate reflects an intractable conflict between elite fundamental growth—highlighted by an 8.03 current ratio, a 2.25% debt-to-equity ratio, scaling revenue, and robust net income—and severe structural headwinds, specifically a 331-0 bipartisan House vote imposing regulatory export curbs, a high 5.04% 10-year Treasury rate, persistent insider selling, and technical weakness beneath the 50-day and 200-day SMAs. While the aggressive analyst points to strong operating margins and positive MACD momentum, the conservative and neutral perspectives correctly emphasize that regulatory constraints and macro headwinds threaten addressable market access and multiple expansion. Because the fundamental strength offsets regulatory pressures just enough to prevent a bearish exit, but technical resistance and volatility caution against aggressive accumulation, the evidence remains balanced and warrants a Hold. This thesis would change upon a decisive volume-backed breakout above moving average resistance or stabilization regarding export curb developments.
 
 **Price Target**: not provided
 

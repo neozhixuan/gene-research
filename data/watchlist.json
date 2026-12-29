@@ -31,14 +31,21 @@
   "ALAB": {
     "segment": "networking_optical",
     "added": "2026-12-14",
-    "status": "active",
+    "status": "dropped",
     "checks": [
       {
         "date": "2026-12-14",
         "rating": "Overweight",
         "kind": "new"
+      },
+      {
+        "date": "2026-12-29",
+        "rating": "Hold",
+        "kind": "recheck"
       }
-    ]
+    ],
+    "dropped": "2026-12-29",
+    "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "AMAT": {
     "segment": "foundry_equipment",
@@ -297,16 +304,16 @@
   },
   "LRCX": {
     "segment": "foundry_equipment",
-    "added": "2026-12-11",
+    "added": "2026-12-29",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-29",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-11",
+    "dropped": "2026-12-29",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "MRVL": {
@@ -381,17 +388,15 @@
   },
   "NVDA": {
     "segment": "compute",
-    "added": "2026-12-11",
-    "status": "dropped",
+    "added": "2026-12-29",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-12-11",
-        "rating": "Hold",
+        "date": "2026-12-29",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-12-11",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "NVT": {
     "segment": "grid_electrical",
