@@ -1630,3 +1630,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-30 | ASML | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a staged accumulation strategy in ASML to balance long-term fundamental strength with near-term technical volatility. Deploy capital in calibrated tranches, starting with a conservative 25% initial allocation while holding cash reserves to manage downside risk or add upon a confirmed trend breakout. Maintain a medium-to-long term horizon of 3-6 months.
+
+**Investment Thesis**: The neutral and aggressive analyses provide the superior synthesis by weighing ASML's undeniable fundamental moat—such as its EUV monopoly, 34% profit margins, pristine balance sheet with a 0.09x debt-to-equity ratio, and strong SK Hynix demand—against real macroeconomic headwinds like the 5.04% 10-year yield and geopolitical export controls. While the conservative analyst correctly notes the risks of trading below the 200-day SMA, waiting passively for a complete trend clearance risks missing the recovery in a deeply discounted asset sitting 30% below June highs at a forward PE of 21.47. A scaled entry of 25% allows the portfolio to capture mispricing and weaken MACD bearish momentum while mitigating high volatility indicated by the 55.37 ATR. The thesis would strengthen upon reclaiming the 50-day SMA at 1427.97 and weaken if structural foundry CapEx retrenchment or severe regulatory friction compromises long-term demand.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-30 | VRT | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a phased accumulation in VRT with a reduced exploratory tranche representing 25% of total allocation near the current consolidation level around 183.45. Manage downside risk with a strict stop-loss and watch for a confirmed break above the 10 EMA (185.05) to deploy the remaining 25% allocation over a 3-6 month holding horizon.
+
+**Investment Thesis**: The investment thesis balances VRT's undeniable fundamental strength—highlighted by an exceptional 46.57% ROE, a 0.53 PEG ratio, a 21% operating margin, and unmatched structural exposure to the AI data center power bottleneck—with the valid technical and macro risks raised by the conservative and neutral analysts. While the stock trades below its 50 SMA and 200 SMA amidst high interest rate friction and reporting opacity, the aggressive and neutral arguments correctly recognize that the heavy correction and an RSI of 47.61 reflect selling exhaustion rather than structural business failure. By adopting the neutral analyst's recommendation to scale back the initial entry to a 25% exploratory tranche instead of a full 50%, we appropriately manage the high 10.89 ATR volatility and 'falling knife' risk without abandoning the multi-year secular growth story. This thesis would be invalidated if the stock experiences a confirmed weekly close below the lower Bollinger Band or breaks the defined stop-loss, signaling sustained institutional distribution and structural demand destruction.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+

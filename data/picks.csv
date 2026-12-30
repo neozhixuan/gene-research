@@ -138,3 +138,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-29,NVDA,new,compute,141.85,678.67,451.88,Overweight,Buy,Overweight
 2026-12-29,ALAB,recheck,networking_optical,208.85,678.67,451.88,Hold,Hold,Hold
 2026-12-29,LRCX,new,foundry_equipment,185.93,678.67,451.88,,,
+2026-12-30,ASML,new,foundry_equipment,1375.28,674.72,444.03,Overweight,Buy,Overweight
+2026-12-30,VRT,recheck,cooling_thermal,183.45,674.72,444.03,Overweight,Buy,Overweight
+2026-12-30,MRVL,new,compute,159.62,674.72,444.03,,,

@@ -90,17 +90,15 @@
   },
   "ASML": {
     "segment": "foundry_equipment",
-    "added": "2026-12-07",
-    "status": "dropped",
+    "added": "2026-12-30",
+    "status": "active",
     "checks": [
       {
-        "date": "2026-12-07",
-        "rating": null,
+        "date": "2026-12-30",
+        "rating": "Overweight",
         "kind": "new"
       }
-    ],
-    "dropped": "2026-12-07",
-    "dropped_reason": "watchlist over 8; stalest non-positive name"
+    ]
   },
   "AVGO": {
     "segment": "compute",
@@ -318,16 +316,16 @@
   },
   "MRVL": {
     "segment": "compute",
-    "added": "2026-12-14",
+    "added": "2026-12-30",
     "status": "dropped",
     "checks": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-30",
         "rating": null,
         "kind": "new"
       }
     ],
-    "dropped": "2026-12-14",
+    "dropped": "2026-12-30",
     "dropped_reason": "watchlist over 8; stalest non-positive name"
   },
   "MTZ": {
@@ -602,6 +600,11 @@
       },
       {
         "date": "2026-12-14",
+        "rating": "Overweight",
+        "kind": "recheck"
+      },
+      {
+        "date": "2026-12-30",
         "rating": "Overweight",
         "kind": "recheck"
       }
