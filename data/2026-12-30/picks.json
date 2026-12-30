@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "ticker": "ASML",
+      "segment": "foundry_equipment",
+      "why": "SK Hynix's $7bn order arrived while the stock sits 31% off its high at 21.5x forward earnings, with revenue up 55% and a 39% operating margin. A lithography monopoly with real orders is the Buffett-style way to own the compute shortage after a de-rating.",
+      "risk": "Export rules tighten further on China sales, or memory makers cut tool orders if the price cycle turns in 2027.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "nvidia-key-person-and-export-risk"]
+    },
+    {
+      "ticker": "MRVL",
+      "segment": "compute",
+      "why": "Custom AI chips moved to centre stage with Oracle funding OpenAI's hardware build, and Marvell is 52% off its high at 18.4x forward earnings with revenue up 52%. It gives the watchlist a second compute name tied to funded hyperscaler buyers and not to Nvidia's export exposure.",
+      "risk": "Broadcom keeps winning the custom-chip designs, and an 18% operating margin with a 1% free cash flow yield leaves little cushion if a hyperscaler programme slips.",
+      "thesis_ids": ["funded-buyers-take-share", "ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Cheapest on the screen but small and 57% off its high in a segment still falling; ASML is the stronger franchise." },
+    { "ticker": "TER", "reason": "Second foundry-equipment name; growth depends on two hyperscalers' spending timelines." },
+    { "ticker": "PRIM", "reason": "Overweight segment, but revenue is down 10% on a 3% margin and the watchlist already holds three grid names." },
+    { "ticker": "DLR", "reason": "Best free cash flow yield at 6%, but 57x forward earnings in an underweight segment." },
+    { "ticker": "SMR", "reason": "Burns cash, lost projects and faces a class action; trading below cash is not a margin of safety." },
+    { "ticker": "EQIX", "reason": "5% off its high at 52x forward earnings; no price that limits the downside." }
+  ]
+}

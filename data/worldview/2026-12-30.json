@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-30",
+  "previous": "2026-12-29",
+  "headline": "The chip chain fell again and Monday's equipment bounce failed, while the day's two big deals showed the split in AI funding: Amazon signed 20 years of nuclear power with its own cash, and Oracle is borrowing about $16bn from its chip supplier Broadcom to buy chips for OpenAI.",
+  "regime": "The S&P slipped 0.3% to 7,393 and the Nasdaq 0.6%, with the Semis ETF down 1.7% on the day and 4.7% over five. Foundry equipment gave back Monday's bounce (-2.6% on the day, -6.7% over five days) and optical is the worst group at -9.2%, while grid (-0.8%) and power (-1.0%) barely moved over five days. VIX at 15.67 shows no panic, but the 10-year rose to 5.06% and the Dow and S&P printed their first death crosses since April 2025. This is a year-end rotation out of chips in thin volume, not a broad sell-off.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 81,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "Amazon signed a 20-year nuclear power contract, with electricity described as the scarcest input for AI data centres (fd6b8d32ad29)",
+        "ERCOT is rationing base-load status: Cipher won it for two sites (876d8c9bfbb1) while IREN's 150 MW expansion was left out and it has complained to the regulator (5ca467966264)",
+        "Baird expects data centres to race to secure their own power in 2027 (7eedc104cca2); Quanta's backlog is $63.7bn (6a8938851a1a)",
+        "Tape: grid_electrical -0.8% and power_nuclear -1.0% over five days against -5% to -9% across the chip chain",
+        "Against: Tepper trimmed two AI-power names (6bde64dbeb7f); Caterpillar is 45% off its high with GE Vernova and Vertiv (d24812a76a17); GE Vernova needs 8 GW more orders to hit its target (25f99fd0c6db); NuScale trades below cash (035d5ae4020e)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a 20-year contract from a cash-rich buyer and a grid operator rationing connections are hard evidence of the constraint. Small because power equipment stocks are still far below their highs and a large fund is trimming."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 58,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "SK Hynix placed a $7bn order with ASML for lithography tools (19f6972baf93)",
+        "Lumentum holds more than $5bn of purchase commitments (63c0c49482f7); Super Micro's sales rose 298% (6b303ea96e4c); Astera's revenue rose 154% (c66e9a009b42)",
+        "Apollo sees US AI computing power more than quintupling by 2028 (8bff1521fbf0)",
+        "Against: OpenAI is reported to be missing its targets (3a3839c6919c); Mizuho put Nvidia and Micron on its caution list (8ff6450a48cf); Semis ETF -4.7% over five days and Monday's equipment bounce reversed"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 58. A $7bn equipment order is real supplier-side evidence, but the tape rejected Monday's bounce and the OpenAI miss is still not denied."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 95,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "Cipher agreed to pay the first $359.3m of cost overruns at its site, and insiders are selling (37782377677c, 2356a6709cf1)",
+        "Applied Digital has lost about three-quarters of its value since May (69256bb8c64c); Nebius is 61% below where big funds bought and fell 8.3% over five days (9f21502dd811)",
+        "Soluna needed up to $40m of note financing (6bb2d1c026aa)",
+        "Against: Altimeter is back in CoreWeave, which shrugged off the OpenAI headline (9aff96b5da01, 3a3839c6919c); IREN +4.6% over five days"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 95. Cost overruns landing on the developer confirm the thesis, but it has no room to rise and one well-known fund is buying CoreWeave again."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: an analyst calls fears of a 20% quarterly NAND price fall overdone (36b92f51dd81); SK Hynix is still buying $7bn of tools (19f6972baf93)",
+        "Against: Micron risks its longest losing streak of the year (36b92f51dd81, 95c43ec93593); CXMT and YMTC are expanding aggressively (66641fcbdd74)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. Micron fell 10.9% over five days on the question of how long the shortage lasts; nothing today separates DRAM from NAND well enough to reopen it."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 78,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Amazon faces a cash flow swing and a record spending plan, and this year's profit includes investment gains that may not repeat (6232cab47c3e, abb23ae19a6a)",
+        "Oracle's balance sheet is being questioned as it borrows about $16bn from Broadcom (f90cc70e73e7, 7116ef50711c); ORCL -4.7% over five days",
+        "Against: AWS growth backs the Amazon bull case and AMZN is +1.6% over five days (6232cab47c3e)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 78. Amazon's flattered earnings and Oracle's borrowing fit the claim, but neither is a new reported figure."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "The 10-year rose to 5.06% and the Dow and S&P printed death crosses (abd18a61d03f)",
+        "BofA cut its Nvidia target by $100 (17d308f8e44d) and Micron is among the most-sold stocks into year-end (9c95e54d71f8)",
+        "Software outside cybersecurity is being sold: Salesforce and ServiceNow (2222853d5d6c); Anthropic is up 69% in a month (b34597ec09e2)",
+        "Against: VIX 15.67; strategists see the Fed finished hiking and neutral in 2027 (47f4c73b30a2, 5ef296c70429)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 88. Chips are de-rating as the thesis expects, which also lowers the crowding; calm volatility and talk of a Fed pause balance the higher 10-year."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 96,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Oracle is to borrow about $16bn from Broadcom, the chip supplier, to buy chips for OpenAI, and may own them and lease them back (7116ef50711c, 6bea92a3a970)",
+        "Nvidia may rent Vera Rubin systems instead of selling them to regional clouds (826fd4c79e23, 3eb895e5b374)",
+        "OpenAI is reported to be missing its targets while its capital commitments grow (3a3839c6919c, 11a5192b9714)",
+        "Against: Amazon's 20-year power contract is funded from its own cash flow (fd6b8d32ad29)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: a supplier lending its customer $16bn to buy the supplier's chips for a third party that is missing targets is the clearest example yet."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "Amazon commits to 20 years of nuclear power (fd6b8d32ad29); Meta and Amazon are moving to modular, factory-built data centres (bfcbee8f86ec)",
+        "Nvidia is said to sell only to highly trusted American partners while everyone else rents (826fd4c79e23)",
+        "Tape: ANET +0.9% and AVGO -0.4% were the best of their groups over five days; AMZN +1.6%",
+        "Against: Oracle, a large buyer, is paying with its supplier's money (7116ef50711c); hyperscalers -1.0% on the day"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 66. Amazon's contract supports it and Oracle's loan cuts against it; the suppliers to funded buyers held up best but still fell."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 91,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "Singapore brought criminal charges against Megaspeed, the company at the centre of Nvidia's China scandal (27c1fbc2edf4)",
+        "Huawei reports record $150bn sales and more investment; CXMT and YMTC are expanding (66641fcbdd74); Micron faces a China deadline (36b92f51dd81)",
+        "OpenAI wants to sell its own Jalapeno chip (88dc5d5b8b39); Coherent fell 12.8% in five sessions on export concerns (5f082ed9e44e)",
+        "Against: BofA still sees 27% upside for Nvidia (17d308f8e44d); expectations are low before 5 January (c067ad4f7679)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 91. The Megaspeed charges and Huawei's figures extend the story without adding a new rule, and yesterday's rise already counted the Blackwell ban."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "-4.9% in five days; custom chips are the bright spot as Oracle funds OpenAI's Broadcom build, while Nvidia faces export and rental-model questions before 5 January." },
+    "foundry_equipment": { "stance": "underweight", "note": "Monday's bounce failed (-2.6%, -6.7% over five days), but SK Hynix's $7bn ASML order shows orders are intact while prices fall." },
+    "memory_storage": { "stance": "underweight", "note": "Micron -10.9% in five days on doubts about how long the shortage lasts; Chinese makers are expanding." },
+    "networking_optical": { "stance": "neutral", "note": "Worst group at -9.2% over five days with Coherent -12.8%; Arista held; the watchlist already holds five names." },
+    "servers": { "stance": "neutral", "note": "-1.9% in five days, the best of the hardware chain; Dell's backlog is intact after a 180% year." },
+    "power_nuclear": { "stance": "overweight", "note": "Amazon's 20-year nuclear contract favours contracted generators; NuScale below cash shows developers are a different bet." },
+    "grid_electrical": { "stance": "overweight", "note": "ERCOT is rationing connections and Quanta's backlog is $63.7bn; held up at -0.8% over five days." },
+    "cooling_thermal": { "stance": "neutral", "note": "-2.8% in five days after +19% in a month; Vertiv is half its May high with sales still accelerating." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "Cost overruns land on developers and Nebius fell 8.3%; cash-generating landlords such as Digital Realty stand apart." },
+    "hyperscalers": { "stance": "neutral", "note": "Amazon buys power with its own cash; Oracle borrows from its chip supplier and trades with the neoclouds." },
+    "ai_software": { "stance": "underweight", "note": "Up 0.8% on the day on cybersecurity alone; Salesforce and ServiceNow are being sold." }
+  },
+  "risks": [
+    "OpenAI's reported miss is confirmed and Oracle, Broadcom and AMD reprice commitments now tied together by vendor loans.",
+    "Nvidia disappoints on 5 January after target cuts and a caution call from Mizuho.",
+    "The 10-year stays above 5% into January and the death crosses draw systematic selling when volume returns.",
+    "Export rules widen after the Megaspeed charges, or Beijing retaliates as Huawei and CXMT expand.",
+    "Year-end selling in chips continues into January instead of reversing, taking power and cooling names down with it."
+  ],
+  "watch": [
+    "Fed minutes and the 10-year against 5.00%; VIX against 20.",
+    "Whether the Semis ETF holds its one-month low on the last session of the year.",
+    "Any OpenAI statement on its targets, and terms of the Oracle-Broadcom loan.",
+    "Applied Digital's results on 7 January and Nvidia on 5 January.",
+    "ASML and Marvell after today's TradingAgents runs."
+  ]
+}

@@ -1384,7 +1384,7 @@ The -1.2% alpha relative to the SPY suggests the underweight call was directiona
 
 <!-- ENTRY_END -->
 
-[2026-12-18 | CRDO | Overweight | pending]
+[2026-12-18 | CRDO | Overweight | -11.2% | -11.9% | 5d | resolved:2026-12-29]
 
 DECISION:
 **Rating**: Overweight
@@ -1397,9 +1397,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -11.9% alpha indicates an immediate failure of the directional call, though this 5-day window remains too short to fully judge a 3-6 month growth-oriented thesis. This sharp drawdown undercuts the assumption that structural fundamentals would provide an immediate floor against technical resistance, as momentum sentiment clearly outweighed valuation metrics in the short term. For future entries, I will mandate a requirement that price must reclaim the 50-day moving average before initiating a position, rather than relying on technical indicators like MACD to front-run a confirmed breakout.
+
 <!-- ENTRY_END -->
 
-[2026-12-18 | PWR | Overweight | pending]
+[2026-12-18 | PWR | Overweight | +1.0% | +0.3% | 5d | resolved:2026-12-29]
 
 DECISION:
 **Rating**: Overweight
@@ -1411,6 +1414,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 0.3% alpha over five days is negligible, making the window too short to validate the long-term structural thesis. While the stock maintained its footing, the data neither confirms nor undermines the belief that grid modernization will decouple the company from cyclical volatility. Future analyses should prioritize identifying a specific catalyst for the first tranche entry rather than relying on a generalized scaling strategy to mitigate high ATR-driven risk.
 
 <!-- ENTRY_END -->
 
