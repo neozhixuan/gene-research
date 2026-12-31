@@ -1666,3 +1666,33 @@ DECISION:
 
 <!-- ENTRY_END -->
 
+[2026-12-31 | HUBB | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Maintain the current cash position of 10,000 USD without immediate deployment. Wait for a decisive breakout above the 200-day moving average at 472.42 or a confirmed stabilization near support levels before committing capital. Keep a medium-term horizon of 3-6 months.
+
+**Investment Thesis**: The decision to maintain a Hold rating is driven by the ongoing tension between HUBB's exceptional fundamental strength and severe macroeconomic and technical headwinds. The aggressive analyst correctly points to robust fundamental metrics, such as revenue growth to $5.85 billion, operating cash flow exceeding $1 billion, and strong positioning within the grid modernization and AI infrastructure wave. However, the conservative and neutral analysts correctly highlight that the stock remains trapped below its 200-day moving average at 472.42, weighed down by a restrictive 5.07% 10-year Treasury yield and rising input costs like copper. The RSI at 52.02 and lack of structural volume conviction indicate that a full commitment of capital is premature. Building upon prior lessons that emphasize waiting for confirmed trend reversals rather than attempting to catch momentum without macro alignment, a Hold is maintained until technical resistance is cleared or clear support is validated.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-31 | ANET | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Initiate a measured Overweight position in ANET by scaling in with a reduced 1% portfolio allocation rather than an aggressive full size. Deploy the remaining 1% cash reserve on potential pullbacks toward structural moving average support, while protecting capital with an ATR-based stop-loss set at 215.7.
+
+**Investment Thesis**: The investment thesis is driven by the undeniable secular tailwinds of the AI networking supercycle, robust operating fundamentals with margins near 44%, and a resilient technical structure trading above all major moving averages. While the conservative analyst correctly highlights valid risks—including a demanding 62.5 P/E ratio at a ten-year valuation peak, persistent insider selling, and macroeconomic pressure from a 5.07% 10-year Treasury yield—these are effectively reconciled by the neutral analyst's staged-entry approach. Rather than going all-in or remaining entirely in cash, a phased accumulation strategy captures the structural growth while mitigating near-term volatility and multiple compression risks. The thesis would change to bearish if the stock breaks decisively below its key moving average support and triggers the stop loss.
+
+**Price Target**: not provided
+
+**Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+

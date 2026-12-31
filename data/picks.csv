@@ -141,3 +141,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-30,ASML,new,foundry_equipment,1375.28,674.72,444.03,Overweight,Buy,Overweight
 2026-12-30,VRT,recheck,cooling_thermal,183.45,674.72,444.03,Overweight,Buy,Overweight
 2026-12-30,MRVL,new,compute,159.62,674.72,444.03,,,
+2026-12-31,HUBB,new,grid_electrical,440.29,669.63,437.14,Hold,Hold,Hold
+2026-12-31,ANET,recheck,networking_optical,233.24,669.63,437.14,Overweight,Buy,Overweight
+2026-12-31,SNDK,new,memory_storage,85.55,669.63,437.14,,,
