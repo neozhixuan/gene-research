@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-31",
+  "previous": "2026-12-30",
+  "headline": "The year ends with chips and neoclouds sold again, oil up 6% on Iran and the 10-year still above 5%, while new chip export curbs and a Super Micro smuggling lawsuit add to Nvidia's troubles and Wall Street's capex forecast for big tech reaches about $1.9 trillion.",
+  "regime": "The S&P and Nasdaq each fell 0.8% and the Semis ETF 1.6% to 437, a new one-month low (-2.4% over the month). Neoclouds were the worst group at -4.7% on the day and power fell 2.4%, while AI software rose 2.3% on cybersecurity alone. VIX rose 5.8% to 17.79, crude jumped 6.2% to $81 and the 10-year held at 5.06%. This is still thin year-end selling of AI hardware, now with an oil shock on top, and not yet a broad sell-off: the S&P is +0.2% over five days.",
+  "theses": [
+    {
+      "id": "power-is-the-binding-constraint",
+      "title": "Power, grid and cooling, not chips, limit the AI build-out",
+      "stance": "bullish",
+      "confidence": 81,
+      "segments": ["power_nuclear", "grid_electrical", "cooling_thermal"],
+      "evidence": [
+        "NRG signed an AI data centre power deal worth $500m of annual EBITDA and will build a $3.2bn, 1.2 GW Texas gas plant for it (c6f096096823, b1a22f7847da)",
+        "VanEck names power as AI's biggest bottleneck in 2027, with debt costs deciding who gains (188c17fc78b8); GE Vernova nearly doubled this year on the same demand (0cdeede64014)",
+        "Eaton launched a solid-state transformer platform for data centre power (344f2b98a444)",
+        "Tape: grid_electrical +0.8% over five days and +7.8% over the month against foundry_equipment -9.3%",
+        "Against: power_nuclear -2.4% on the day and CEG -2.8% (7de1e9a5204b); Vistra is down 14% in a year on a political backlash against data centres (3f3b5bd70b97); GE Vernova drew a downgrade (525dda6927d6); the NRG plant does not run until late 2029; NuScale is 87% off its high (d142339f2a8f)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 81. NRG's contract is another long-dated deal that supports the claim, but power stocks fell harder than the market today and the backlash against data centres is a real cost for generators."
+    },
+    {
+      "id": "ai-demand-exceeds-supply",
+      "title": "AI compute demand still outruns supply",
+      "stance": "bullish",
+      "confidence": 58,
+      "segments": ["compute", "servers", "networking_optical", "foundry_equipment"],
+      "evidence": [
+        "A shortage of optical DSP chips is opening Marvell's market to Credo (c3d5d6918945)",
+        "Capex consensus for big tech rose $800bn this year to about $1.9tn (597dec1466c7); SK Hynix's $7bn ASML order stands (21de5aede233)",
+        "Micron's CEO does not see when supply catches up (e3de5f050044); TrendForce sees DRAM prices rising up to 8% (dc926e1f3a37)",
+        "Against: Super Micro's backlog is waiting on customers' buildings (c727d40bba92); memory costs are cutting gadget sales (77bd8b65e318); Semis ETF -1.6% to a one-month low; Nvidia called dead money for two quarters (679de0aeb3b9)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 58. A component shortage and a higher capex forecast support it, but the tape made a new low and Super Micro's backlog shows the limit is buildings and power, not chip demand."
+    },
+    {
+      "id": "leveraged-neoclouds-under-credit-stress",
+      "title": "Debt-funded neoclouds are where the AI cycle breaks first",
+      "stance": "bearish",
+      "confidence": 93,
+      "segments": ["datacenter_neocloud"],
+      "evidence": [
+        "The group fell 4.7% on the day; Cipher -6.4% (60b6c60c2c42) and is down about three-quarters in six months (065f72fcad08); Nebius -5.2% over five days",
+        "IREN fell 12% in a month on how AI cloud builders pay for data centres, still needs billions and has a 150 MW dispute (ae58774a47ca, dab69643eaa5); TeraWulf's CEO sold shares (fff715a04f3f)",
+        "CoreWeave's unsecured bonds yield more than twice the 7% it pays on contract-backed loans (d581a683ae44)",
+        "Against: CoreWeave raised $7.3bn in December and its credit spreads narrowed (f14031cf00f3); at least four neocloud takeovers are forecast for 2027 (aaf2df4606f0); Cipher has $16.6bn of rent signed (065f72fcad08)"
+      ],
+      "change": "weaker",
+      "change_note": "-2: CoreWeave's spreads narrowing after a $7.3bn raise is the first credit evidence against the thesis, and takeover talk puts a floor under the weaker names. The equity tape still agrees with the thesis."
+    },
+    {
+      "id": "memory-supercycle-priced-as-peak",
+      "title": "Memory is priced as if this is the peak of the cycle",
+      "stance": "bullish",
+      "confidence": 40,
+      "segments": ["memory_storage"],
+      "evidence": [
+        "For: TrendForce sees DRAM up as much as 8% (dc926e1f3a37); Goldman calls Micron a buy after the slide (cebb3035e3bb); Sandisk has $10.5bn of buybacks left (ac59a7965cf0)",
+        "Against: NAND prices are forecast to fall by a similar amount (dc926e1f3a37, 5cec38d83228); Micron fell for an eighth day on a Chinese rival (e772a2b81222); another Goldman unit cut memory (cebb3035e3bb)"
+      ],
+      "change": "retired",
+      "change_note": "Stays retired. Today's forecasts do separate DRAM (rising) from NAND (falling), which is the first step to reopening it, but Micron's eight-day slide says the market is not yet ready to pay for that difference."
+    },
+    {
+      "id": "hyperscaler-capex-squeezes-cash-flow",
+      "title": "Hyperscaler capex is eating their free cash flow",
+      "stance": "bearish",
+      "confidence": 79,
+      "segments": ["hyperscalers"],
+      "evidence": [
+        "Capex consensus for the big spenders climbed $800bn this year to about $1.9tn (597dec1466c7)",
+        "Oracle is borrowing $15.7bn from Broadcom (448d699b327c); ORCL -3.9% over five days and the group -2.0%",
+        "Against: Google's search query growth hit a five-year high, so the core cash engine is not shrinking (80d860850d75); MSFT +0.7% over five days"
+      ],
+      "change": "stronger",
+      "change_note": "+1: an $800bn rise in the capex forecast in one year is a number, not an opinion, and it has to come out of cash flow or debt. Small because Google's search strength shows the cash to pay for it is still growing."
+    },
+    {
+      "id": "ai-trade-crowded-at-high-rates",
+      "title": "The AI trade is crowded and rates are high",
+      "stance": "bearish",
+      "confidence": 88,
+      "segments": ["compute", "memory_storage", "ai_software"],
+      "evidence": [
+        "Nvidia, Micron and a few others are about two-thirds of the S&P's expected earnings growth (46476b70c800)",
+        "The 10-year is 5.06%, oil rose 6.2% on Iran and VIX rose 5.8% to 17.79 (e5c746f4f5d4, f1950cc052e6)",
+        "The market became more overvalued this year despite a modest gain (675727747de2); value beat growth in 2026 (8fad90a43c6c)",
+        "Against: Nvidia is already down 27% this year (d030dddc843e); Citi and Evercore target 8,300 and 8,800 for the S&P (fbfa22a3e83d, f6379b6bc33a)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 88. Oil adds an inflation risk to high yields, but the leaders have already fallen a long way, which reduces the crowding the thesis is about."
+    },
+    {
+      "id": "vendor-financed-ai-demand",
+      "title": "Vendor and off-balance-sheet financing is propping up AI demand",
+      "stance": "bearish",
+      "confidence": 96,
+      "segments": ["compute", "datacenter_neocloud", "memory_storage"],
+      "evidence": [
+        "Oracle's $15.7bn borrowing from Broadcom for OpenAI's chip is confirmed in size (448d699b327c)",
+        "CoreWeave's $4.3bn loan is secured on customer contracts, not on its own credit (d581a683ae44); Applied Digital depends on $11bn of CoreWeave leases (f62ddfe7ba2f)",
+        "An $820m deal between Nvidia and Megaspeed is under scrutiny (8502c39ff5ab)",
+        "Against: NRG's and Amazon's power deals are funded by cash-rich counterparties (c6f096096823)"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 96. Today's items repeat the structure already counted; no new deal and no room to rise."
+    },
+    {
+      "id": "funded-buyers-take-share",
+      "title": "AI spending is moving to buyers who can pay for it, and to their suppliers",
+      "stance": "bullish",
+      "confidence": 66,
+      "segments": ["networking_optical", "hyperscalers", "cooling_thermal"],
+      "evidence": [
+        "IREN's wins are with Microsoft and Nvidia (dab69643eaa5); NRG's plant is backed by a data centre contract (c6f096096823)",
+        "Arista is the highest-rated data centre stock for 2027 and rose 3.1% over five days (6b36c0f0bbc7); Broadcom has about $45bn of annual free cash flow (83b05ca7b82d)",
+        "Vertiv raised guidance with a larger order book while 50% off its high (c06d009e103f, e0b3e6bfe33e)",
+        "Against: hyperscalers -2.0% over five days; networking_optical -3.2% with Astera -6.4%"
+      ],
+      "change": "unchanged",
+      "change_note": "Held at 66. Arista and Microsoft held up best in their groups, as the thesis expects, but the groups themselves still fell."
+    },
+    {
+      "id": "nvidia-key-person-and-export-risk",
+      "title": "Governance probes and export rules put Nvidia and China-exposed chip names at risk",
+      "stance": "bearish",
+      "confidence": 92,
+      "segments": ["compute", "foundry_equipment", "networking_optical"],
+      "evidence": [
+        "Washington tightened AI chip export curbs again and the MATCH Act will add service rules for chipmaking tools (e187e7fb3d3b, 5f7759d79f90)",
+        "A Super Micro lawsuit alleges a $2.5bn scheme to smuggle restricted Nvidia chips to China, with an Nvidia employee paid to pass inspections (ac4891dc72ed)",
+        "Export controls slowed AMD's AI opportunity (ea869c393083); a Chinese rival is pressuring Micron (e772a2b81222); Nvidia's CEO has resigned and probes are mounting (a7f3b00eef2b, bc15ea1478eb)",
+        "Against: history says fallen market leaders usually rebound (185cfeb53dc3); OpenAI's own chip is seen as unlikely to dent Nvidia's lead (448d699b327c)"
+      ],
+      "change": "stronger",
+      "change_note": "+1: new curbs are a new rule, and the lawsuit's bribery allegation takes the smuggling story inside Nvidia itself."
+    }
+  ],
+  "segments": {
+    "compute": { "stance": "neutral", "note": "-1.6% on the day with ARM -6.3% over five; new export curbs hit Nvidia and AMD, and Nvidia reports on 5 January under probes." },
+    "foundry_equipment": { "stance": "underweight", "note": "-9.3% over the month, the worst group, with the MATCH Act about to restrict tool servicing; orders such as SK Hynix's $7bn are intact." },
+    "memory_storage": { "stance": "underweight", "note": "Micron down eight days running; DRAM prices are forecast up 8% and NAND down by a similar amount, so the group is splitting." },
+    "networking_optical": { "stance": "neutral", "note": "-3.2% over five days; a DSP chip shortage helps Credo and Arista held, but the watchlist already has five names here." },
+    "servers": { "stance": "neutral", "note": "+10.4% over the month and flat on the week; Super Micro's backlog waits on customers' buildings and it faces a smuggling lawsuit." },
+    "power_nuclear": { "stance": "overweight", "note": "NRG's $500m-EBITDA contract supports contracted generators; -2.4% on the day and a political backlash against data centres are the costs." },
+    "grid_electrical": { "stance": "overweight", "note": "+0.8% over five days and +7.8% over the month; Eaton's new transformer platform and copper tariffs both point to tight electrical supply." },
+    "cooling_thermal": { "stance": "neutral", "note": "+18.2% over the month, -1.4% on the week; Vertiv raised guidance but is still half its high." },
+    "datacenter_neocloud": { "stance": "underweight", "note": "-4.7% on the day; CoreWeave's credit improved after a $7.3bn raise, but Cipher and IREN show equity holders still pay." },
+    "hyperscalers": { "stance": "neutral", "note": "Capex consensus is about $1.9tn; Google's search growth and Microsoft's tape show the funded buyers, Oracle the borrower." },
+    "ai_software": { "stance": "neutral", "note": "Raised from underweight: +11.1% over the month and +2.3% today, but the gain is cybersecurity after the Google and Anthropic incidents, not AI software broadly." }
+  },
+  "risks": [
+    "Oil stays above $80 on Iran and pushes the 10-year further above 5% when volume returns in January.",
+    "Nvidia disappoints on 5 January with a new chief executive, new export curbs and a smuggling lawsuit in the background.",
+    "Year-end selling in chips and neoclouds continues into January instead of reversing, and takes power names with it as it did today.",
+    "NAND prices fall faster than forecast and pull the whole memory group down, DRAM included.",
+    "The backlash against data centres turns into state or federal limits on power contracts."
+  ],
+  "watch": [
+    "The first session of 2027 on Monday 4 January (US markets are closed on 1 January): whether the Semis ETF recovers 437 or breaks lower.",
+    "Crude against $80 and the 10-year against 5.00%; VIX against 20.",
+    "Nvidia on 5 January and Applied Digital's results on 7 January.",
+    "Detail of the new chip export curbs and the MATCH Act's effect on ASML, KLA and Lam.",
+    "Hubbell and Sandisk after today's TradingAgents runs."
+  ]
+}

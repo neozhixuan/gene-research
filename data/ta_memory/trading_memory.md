@@ -1420,7 +1420,7 @@ The 0.3% alpha over five days is negligible, making the window too short to vali
 
 <!-- ENTRY_END -->
 
-[2026-12-21 | TSM | Overweight | pending]
+[2026-12-21 | TSM | Overweight | -1.6% | -1.8% | 5d | resolved:2026-12-30]
 
 DECISION:
 **Rating**: Overweight
@@ -1433,9 +1433,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -1.8% alpha over the five-day window indicates a failed short-term entry, though this period is too brief to judge a three-to-six-month thesis. The immediate pullback undercuts the reliance on near-term technical support, highlighting that macro headwinds may outweigh the valuation appeal in the short run. Future analyses should prioritize macro-volatility filters over valuation alone to avoid catching falling knives during periods of technical resistance.
+
 <!-- ENTRY_END -->
 
-[2026-12-21 | ETN | Overweight | pending]
+[2026-12-21 | ETN | Overweight | +0.5% | +0.4% | 5d | resolved:2026-12-30]
 
 DECISION:
 **Rating**: Overweight
@@ -1447,6 +1450,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of +0.4% provides insufficient data to judge a thesis built on a 3-to-6-month horizon, though the positive return aligns with the bullish outlook. The performance underscores the resilience of the fundamental demand story despite the prevailing technical fragility highlighted in the initial report. Future analyses should better distinguish between entry-point volatility and structural thesis validation to avoid over-interpreting short-term price fluctuations.
 
 <!-- ENTRY_END -->
 

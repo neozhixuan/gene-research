@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "picks": [
+    {
+      "ticker": "HUBB",
+      "segment": "grid_electrical",
+      "why": "Hubbell sells the utility and electrical components that every grid connection needs, with revenue up 25%, a 20% operating margin and positive free cash flow at 19 times forward earnings. It is 22% off its high and only 7% below its 200-day average, so it gives exposure to the power bottleneck with less damage than the rest of the list.",
+      "risk": "The watchlist already has three grid names, and at a 2% free cash flow yield the price is not cheap if utility spending slows or copper tariffs squeeze margins.",
+      "thesis_ids": ["power-is-the-binding-constraint", "funded-buyers-take-share"]
+    },
+    {
+      "ticker": "SNDK",
+      "segment": "memory_storage",
+      "why": "Sandisk trades at 2.4 times forward earnings with a 12% free cash flow yield, a 73% operating margin and $10.5bn of buybacks left, after falling 71% from its high. That is a price which assumes profits collapse, so it tests whether memory is priced for the peak while the watchlist holds only one memory name.",
+      "risk": "TrendForce forecasts NAND prices falling by up to 8% and Chinese makers are expanding, so forward earnings may be far too high and the low multiple a trap.",
+      "thesis_ids": ["memory-supercycle-priced-as-peak", "ai-demand-exceeds-supply"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Cheap at 13 times earnings with 88% growth, but foundry equipment is underweight, the worst group this month and already has three watchlist names." },
+    { "ticker": "TER", "reason": "Same underweight segment as Onto, at a higher multiple." },
+    { "ticker": "CAMT", "reason": "No free cash flow figure, 64% off its high and the worst of its group over five days." },
+    { "ticker": "PRIM", "reason": "Revenue down 10% and a 3% operating margin; $450m of solar revenue slipped into 2027." },
+    { "ticker": "SMR", "reason": "Burns cash, revenue down 97% and 87% off its high; a developer, not a contracted generator." },
+    { "ticker": "MOD", "reason": "Negative free cash flow at 24 times earnings and 20% above its 200-day average: the price does not limit the downside." }
+  ]
+}
