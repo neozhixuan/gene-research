@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "session": "US open Mon 4 Jan, 22:30 SGT (markets are closed Fri 1 Jan for New Year's Day)",
+  "written_at": "2027-01-01T20:05:00+08:00",
+  "lean": "wait",
+  "bottom_line": "There is nothing to buy tonight: US stocks and index futures are closed for New Year's Day and reopen on Monday 4 January. The ratings are not broken, but 13 of the 16 Overweight names are below the price at which they were rated and the 10-year rose to 5.2% at the last close, which is the worldview's first named risk. No company news after the 31 December close was found.",
+  "what_changed": [
+    "US markets are shut on Friday 1 January; futures reopen Sunday evening New York time and stocks on Monday 4 January, so the first read on 2027 comes in Monday's pre-market.",
+    "The last session of 2026 was down across the board: S&P -0.9%, Nasdaq -1.0%, Semis ETF -1.4% to a new one-month low, with the 10-year up to 5.2% and crude +5.9%. This is the 'AI trade is crowded and rates are high' thesis (bearish 89, stronger).",
+    "A bill barring the most powerful AI chips from China is becoming law. It touches the Nvidia and export-risk thesis (bearish 93) and the Overweight ratings on NVDA, ASML, KLAC and TSM.",
+    "Texas's governor-elect pledged to block data centre permits, a new risk to the power and grid names (VST, TLN, PWR, ETN, POWL); the power thesis was cut one point to 80.",
+    "Today's new runs added no buy-side names: nVent was rated Hold and the Ciena re-check came back Hold."
+  ],
+  "names": [
+    { "ticker": "ANET", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-31", "rated_price": 233.24, "last_price": 228.02, "since_rated": -0.022, "catalyst": "Earnings 9 Feb", "take": "Rated Overweight five times and fell least in its group; segment is neutral, so a small start on Monday at most." },
+    { "ticker": "ASML", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-30", "rated_price": 1375.28, "last_price": 1354.29, "since_rated": -0.015, "catalyst": "Earnings 27 Jan", "take": "The worldview rates its segment underweight on export rules; SK Hynix's $15bn of orders backs the rating, but wait for Monday's tape." },
+    { "ticker": "CRDO", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 107.14, "last_price": 87.68, "since_rated": -0.182, "catalyst": "", "take": "Down 18% since it was rated, on a single two-week-old rating; the rating is stale, wait for the re-check." },
+    { "ticker": "ETN", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 335.34, "last_price": 324.49, "since_rated": -0.032, "catalyst": "Earnings 2 Feb", "take": "Rating and worldview agree (segment overweight) and it is 3% cheaper than when rated; one of the cleaner names for Monday." },
+    { "ticker": "JBL", "segment": "servers", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 311.46, "last_price": 286.92, "since_rated": -0.079, "catalyst": "", "take": "Down 8% since rated with the segment at neutral; wait for it to stop falling." },
+    { "ticker": "KLAC", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-28", "rated_price": 138.6, "last_price": 134.24, "since_rated": -0.031, "catalyst": "Earnings 28 Jan", "take": "Segment is underweight and the China ban is now law; I would trust the worldview over the rating until earnings." },
+    { "ticker": "LITE", "segment": "networking_optical", "rating": "Overweight", "rated_on": "2026-12-17", "rated_price": 630.44, "last_price": 605.44, "since_rated": -0.04, "catalyst": "Earnings 2 Feb", "take": "Google's chip ramp helps it, but optical was the worst group of the week (-7.3%); small or wait." },
+    { "ticker": "NVDA", "segment": "compute", "rating": "Overweight", "rated_on": "2026-12-29", "rated_price": 141.85, "last_price": 134.85, "since_rated": -0.049, "catalyst": "The worldview is watching Nvidia on 5 Jan; Yahoo shows earnings 24 Feb", "take": "A new chief executive, a China ban in statute and a smuggling lawsuit; wait until after 5 January." },
+    { "ticker": "POWL", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-16", "rated_price": 149.27, "last_price": 153.31, "since_rated": 0.027, "catalyst": "Earnings 2 Feb", "take": "Up 3% since rated but fell 9.4% over the last five days; volatile, use a limit." },
+    { "ticker": "PWR", "segment": "grid_electrical", "rating": "Overweight", "rated_on": "2026-12-18", "rated_price": 652.51, "last_price": 659.3, "since_rated": 0.01, "catalyst": "", "take": "Rated Overweight four times, $63.7bn backlog, segment overweight and ahead of QQQ since rated; the rating holds." },
+    { "ticker": "STX", "segment": "memory_storage", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 601.03, "last_price": 599.93, "since_rated": -0.002, "catalyst": "Earnings 26 Jan", "take": "Segment is underweight as memory prices cool, but hard drives held up best in the group; small at most before earnings." },
+    { "ticker": "TLN", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-23", "rated_price": 422.12, "last_price": 432.75, "since_rated": 0.025, "catalyst": "", "take": "Rating and worldview agree and it is the best performer against QQQ since rated (+4.8 points); holds." },
+    { "ticker": "TSM", "segment": "foundry_equipment", "rating": "Overweight", "rated_on": "2026-12-21", "rated_price": 355.06, "last_price": 339.09, "since_rated": -0.045, "catalyst": "Earnings 14 Jan", "take": "Reports in two weeks and sits in an underweight segment; wait for the results." },
+    { "ticker": "TT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-22", "rated_price": 395.77, "last_price": 380.43, "since_rated": -0.039, "catalyst": "Earnings 28 Jan", "take": "Cooling is neutral after a strong month that is now giving ground; small." },
+    { "ticker": "VRT", "segment": "cooling_thermal", "rating": "Overweight", "rated_on": "2026-12-30", "rated_price": 183.45, "last_price": 176.13, "since_rated": -0.04, "catalyst": "Earnings 10 Feb", "take": "Rated Overweight six times and 4% cheaper than two days ago; the most consistent rating on the list, small." },
+    { "ticker": "VST", "segment": "power_nuclear", "rating": "Overweight", "rated_on": "2026-12-25", "rated_price": 148.74, "last_price": 138.68, "since_rated": -0.068, "catalyst": "", "take": "Down 7% since rated and the most exposed to a Texas permit block; wait for detail from Texas." }
+  ],
+  "trust": "61 ratings are graded. The picks trail QQQ by 2.0 points on average and those rated Buy or Overweight by 1.1; that beats the screen's top name (-10.0) and chip stocks (-6.5) but not simply holding QQQ, so treat an Overweight as a mild tilt, not a strong signal.",
+  "if_buying": [
+    "No order can fill tonight; decide on Monday 4 January after seeing pre-market futures and the 10-year against 5.2%.",
+    "Overweight means a small starting position, not a full one. The names where rating and worldview agree are ETN, PWR and TLN.",
+    "Wait on NVDA until after 5 January, on TSM until its 14 January results, and on CRDO and VST until they are re-checked.",
+    "Use limit orders on Monday: the first session after a holiday and a losing month can gap either way."
+  ],
+  "sources": [
+    { "title": "US Stock Market Holiday On New Year's Day, January 1, 2027: When Will Dow Jones, Nasdaq & S&P 500 Reopen? Are Futures Open?", "url": "https://www.goodreturns.in/news/us-stock-market-holiday-on-new-years-day-january-1-2027-when-dow-jones-nasdaq-sp-500-futures-reopen-1557527.html" },
+    { "title": "Is the Stock Market Open on New Year's Day 2027? CME Futures Hours", "url": "https://www.financecalendar.com/event/cme-futures-new-year-s-day-2027/" }
+  ]
+}

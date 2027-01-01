@@ -144,3 +144,6 @@ date,ticker,kind,segment,price,qqq,smh,rating,trader,research_manager
 2026-12-31,HUBB,new,grid_electrical,440.29,669.63,437.14,Hold,Hold,Hold
 2026-12-31,ANET,recheck,networking_optical,233.24,669.63,437.14,Overweight,Buy,Overweight
 2026-12-31,SNDK,new,memory_storage,85.55,669.63,437.14,,,
+2027-01-01,NVT,new,grid_electrical,115.95,662.52,431.04,Hold,Hold,Hold
+2027-01-01,CIEN,recheck,networking_optical,254.4,662.52,431.04,Hold,Hold,Hold
+2027-01-01,WDC,new,memory_storage,346.05,662.52,431.04,,,
