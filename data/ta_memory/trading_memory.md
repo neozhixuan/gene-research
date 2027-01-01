@@ -1456,7 +1456,7 @@ The 5-day alpha of +0.4% provides insufficient data to judge a thesis built on a
 
 <!-- ENTRY_END -->
 
-[2026-12-22 | HPE | Hold | pending]
+[2026-12-22 | HPE | Hold | -2.5% | -1.0% | 5d | resolved:2026-12-31]
 
 DECISION:
 **Rating**: Hold
@@ -1469,9 +1469,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The -1.0% alpha against SPY over this window is insufficient to judge the 3-6 month thesis, as the stock simply remained range-bound without testing the defined support or resistance levels. This period confirms the neutral bias, as the lack of momentum justifies avoiding a position while operational headwinds persist. Moving forward, I will explicitly define a time-weighted price floor to trigger a trade, preventing analysis paralysis when the stock drifts sideways within a resistance-heavy zone.
+
 <!-- ENTRY_END -->
 
-[2026-12-22 | TT | Overweight | pending]
+[2026-12-22 | TT | Overweight | -4.3% | -2.8% | 5d | resolved:2026-12-31]
 
 DECISION:
 **Rating**: Overweight
@@ -1483,6 +1486,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The -2.8% alpha over the five-day window indicates a poor start to the directional call, though the timeframe is too narrow to invalidate the long-term structural growth thesis. The immediate drawdown highlights that the reliance on technical support levels was premature and failed to account for the stock's underlying momentum weakness. For future staged entries, I will require a confirmed price floor or a positive divergence indicator before initiating the first tranche to avoid catching a falling knife.
 
 <!-- ENTRY_END -->
 

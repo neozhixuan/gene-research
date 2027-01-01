@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "picks": [
+    {
+      "ticker": "NVT",
+      "segment": "grid_electrical",
+      "why": "nVent sells electrical enclosures and liquid-cooling connections, grew revenue 44% with an 18% operating margin and a 3% free cash flow yield, and trades at 16.5x forward earnings after falling 37% from its high. That is the power-and-grid scarcity thesis in a profitable supplier at a price the sell-off has made more reasonable.",
+      "risk": "A Texas-style block on data centre permits or a hyperscaler capex cut would slow orders, and at 20% below its 200-day average the stock is still falling with chips.",
+      "thesis_ids": ["power-is-the-binding-constraint", "funded-buyers-take-share"]
+    },
+    {
+      "ticker": "WDC",
+      "segment": "memory_storage",
+      "why": "Western Digital trades at 8.7x forward earnings with 56% revenue growth and a 41% operating margin after falling 57% from its high, and hard drives have held up better than DRAM this week. The watchlist has only one storage name, and this price already assumes a cycle peak, which limits the downside if AI storage demand merely holds.",
+      "risk": "Memory and storage prices are cooling and the China ban removes a buyer, so the low multiple may be right about peak earnings.",
+      "thesis_ids": ["ai-demand-exceeds-supply", "ai-trade-crowded-at-high-rates"]
+    }
+  ],
+  "passed_on": [
+    { "ticker": "ONTO", "reason": "Cheap at 12.7x with 88% growth, but foundry equipment is underweight on export rules and the watchlist has three names there." },
+    { "ticker": "TER", "reason": "Same segment as ONTO and AMAT at a higher multiple (17.7x)." },
+    { "ticker": "AMAT", "reason": "11.5x forward earnings is attractive, but it is the most China-exposed toolmaker just as the chip ban becomes law." },
+    { "ticker": "PRIM", "reason": "Revenue down 10% with a 3% operating margin; NVT is the better grid pick." },
+    { "ticker": "DLR", "reason": "56x forward earnings in an underweight segment, and a REIT's debt is exposed to a 5.2% 10-year." },
+    { "ticker": "SMR", "reason": "No revenue to speak of and a -20% free cash flow yield; fails the cash-flow test." }
+  ]
+}
